@@ -3,7 +3,6 @@
 
   const MAX_PHOTOS = 4;
   const MAX_FILE_SIZE = 30 * 1024 * 1024;
-  const HANDOFF_KEY = 'ASBESTOS_CHECK_HANDOFF_V1';
   const UNKNOWN_VALUES = new Set(['', 'unknown', '不明', 'わからない']);
   const SCORE_LABELS = ['最低', '低', '中', '高', '最高'];
   const SCORE_MESSAGES = [
@@ -46,7 +45,6 @@
     const resetButton = query('[data-check-reset]');
     const progress = query('[data-check-progress]');
     const detailsForm = query('[data-check-details]');
-    const lpLink = query('[data-check-lp-link]');
     const steps = queryAll('[data-check-step]');
     const stepNavItems = queryAll('[data-check-step-indicator], [data-check-indicator]');
     const resultScore = query('[data-result-score]');
@@ -57,15 +55,8 @@
     const state = {
       analyzing: false,
       photos: [],
-      activeStep: 'upload',
-      lastResult: null
+      activeStep: 'upload'
     };
-
-    try {
-      sessionStorage.removeItem(HANDOFF_KEY);
-    } catch {
-      // Storage can be unavailable in private browsing. The checker still works.
-    }
 
     initializeStartControls();
     initializePhotoControls();
@@ -204,7 +195,6 @@
       if (index < 0) return;
       URL.revokeObjectURL(state.photos[index].url);
       state.photos.splice(index, 1);
-      state.lastResult = null;
       updatePhotoView();
       if (!state.photos.length && state.activeStep !== 'upload') showStep('upload');
     }
@@ -301,19 +291,6 @@
       backButton?.addEventListener('click', () => showStep('upload'));
       analyzeButton?.addEventListener('click', runAnalysis);
       resetButton?.addEventListener('click', resetCheck);
-
-      lpLink?.addEventListener('click', (event) => {
-        if (!state.lastResult) {
-          event.preventDefault();
-          showError('先に調査推奨度を確認してください。');
-          return;
-        }
-        saveHandoff();
-        if (!lpLink.getAttribute('href')) {
-          event.preventDefault();
-          window.location.assign(`${window.location.origin}/#contact`);
-        }
-      });
     }
 
     function initializeAIProgress() {
@@ -359,7 +336,6 @@
       }
 
       state.analyzing = true;
-      state.lastResult = null;
       clearError();
       analyzeButton?.setAttribute('aria-busy', 'true');
       updatePhotoView();
@@ -381,7 +357,6 @@
         updateProgress(86, '入力情報と照合しています');
         const details = collectDetails();
         const result = buildAssessment(analyses, details);
-        state.lastResult = { ...result, details };
         renderResult(result);
         releaseAllObjectUrls();
         state.photos = [];
@@ -964,46 +939,9 @@
       return grouped.filter((value) => !isUnknown(value)).length / grouped.length;
     }
 
-    function saveHandoff() {
-      const { details, ...result } = state.lastResult;
-      const now = Date.now();
-      const productInfo = [
-        details.manufacturer,
-        details.productName,
-        details.productNumber
-      ].filter((value) => !isUnknown(value)).join('・').slice(0, 120);
-
-      const payload = {
-        version: 1,
-        source: 'asbestos-check',
-        createdAt: now,
-        result: {
-          recommendationScore: result.score || null,
-          similarity: result.similarity,
-          confidence: result.confidence === '判定不能' ? '低' : result.confidence,
-          summary: String(result.message || '').slice(0, 160)
-        },
-        inputs: {
-          constructionYear: details.constructionYearLabel || '',
-          renovationYear: details.renovationYearLabel || '',
-          location: details.locationLabel || '',
-          environment: details.environmentLabel || '',
-          workPlan: details.workPlanLabel || '',
-          productInfo
-        }
-      };
-
-      try {
-        sessionStorage.setItem(HANDOFF_KEY, JSON.stringify(payload));
-      } catch (error) {
-        console.warn('[Asbestos check] The inquiry handoff could not be saved.', error);
-      }
-    }
-
     function resetCheck() {
       releaseAllObjectUrls();
       state.photos = [];
-      state.lastResult = null;
       detailsForm?.reset();
       queryAll('[data-detail-row]').forEach((row) => {
         closeDetailRowWithoutFocus(row);
