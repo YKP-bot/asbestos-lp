@@ -295,6 +295,7 @@ const readConsultationContext = () => {
 };
 
 const contactForm = document.querySelector(".contact-form");
+const allowNaviMessagePrefill = contactForm?.dataset.naviMessagePrefill === "on";
 const consultationContext = readConsultationContext();
 if (consultationContext) {
   window.setTimeout(
@@ -477,6 +478,10 @@ if (contactForm) {
 // inquiry form. sessionStorage keeps the handoff in the current tab only.
 (() => {
   const storageKey = consultationDiagnosticStorageKey;
+  if (!allowNaviMessagePrefill) {
+    clearSessionValue(storageKey);
+    return;
+  }
   const maxRawLength = 8192;
   const maxAgeMilliseconds = 10 * 60 * 1000;
   const allowedSimilarity = new Set(["低", "中", "高", "判定不能"]);
@@ -643,7 +648,7 @@ if (contactForm) {
 // Use only an allow-listed topic to provide a short, editable starting point.
 // The article slug remains in hidden attribution fields and is never rendered.
 (() => {
-  if (!contactForm || !consultationContext) return;
+  if (!allowNaviMessagePrefill || !consultationContext) return;
   const messageField = contactForm.querySelector("textarea[name='message']");
   if (!messageField || messageField.value.trim()) return;
   const inquiryByIntent = {
