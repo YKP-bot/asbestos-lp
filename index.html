@@ -33,13 +33,17 @@
   <meta name="twitter:description" content="アスベスト（石綿）の事前調査は税込12,000円〜、建材分析は別料金で1検体13,000円〜。建物を拝見し、調査箇所と費用を無料でお見積もりします。工場の設備更新や病院の改修、店舗の内装工事・原状回復から住宅の解体まで全国対応。東京・神奈川・千葉・埼玉は空き状況に応じて最短即日訪問。" />
   <meta name="twitter:image" content="https://lp.sakuraigr.co.jp/images/ogp/sakurai-survey-estimate.jpg" />
   <meta name="twitter:image:alt" content="株式会社SAKURAIのアスベスト調査。お見積もり無料、調査費は税込12,000円〜。全国対応。東京・神奈川・千葉・埼玉は空き状況により最短即日訪問。" />
-  <link rel="preload" as="image" href="images/hero/sakurai-helmet-portrait-complete-mobile.webp" type="image/webp" media="(max-width:640px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="images/hero/sakurai-helmet-portrait-complete.webp" type="image/webp" media="(min-width:641px)" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&amp;display=swap" />
   <link rel="stylesheet" href="style.css?v=sakurai-estimate-fonts-20261211" />
   <link rel="stylesheet" href="estimate.css?v=sakurai-estimate-privacy-20261211" />
+  <link rel="preload" as="image" href="images/hero/optimized/sakurai-helmet-portrait-complete-mobile.c41a8551a710.avif" type="image/avif" media="(max-width:640px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/hero/optimized/sakurai-helmet-portrait-complete.5fc1812f01bd.avif" type="image/avif" media="not all and (max-width:640px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/hero/optimized/sakurai-beam-site-wide-mobile.afdccb801bb8.avif" type="image/avif" media="(max-width:640px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/hero/optimized/sakurai-beam-site-wide.aebeecfad4db.avif" type="image/avif" media="not all and (max-width:640px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/hero/optimized/sakurai-site-scaffold.9f61da665f7c.avif" type="image/avif" media="(max-width:640px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/hero/optimized/sakurai-site-structure.fa6e6a4ff0d7.avif" type="image/avif" media="not all and (max-width:640px)" fetchpriority="high" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -127,15 +131,21 @@
     <section class="visit-hero" aria-labelledby="visit-title">
       <div class="visit-wrap visit-cover">
         <picture class="visit-cover-setting" aria-hidden="true">
+          <source type="image/avif" media="(max-width:640px)" srcset="images/hero/optimized/sakurai-site-scaffold.9f61da665f7c.avif" width="620" height="1004">
           <source media="(max-width:640px)" srcset="images/hero/sakurai-site-scaffold.webp" width="620" height="1004">
-          <img src="images/hero/sakurai-site-structure.webp" alt="" width="865" height="1086">
+          <source type="image/avif" srcset="images/hero/optimized/sakurai-site-structure.fa6e6a4ff0d7.avif">
+          <img fetchpriority="high" src="images/hero/sakurai-site-structure.webp" alt="" width="865" height="1086">
         </picture>
         <picture class="visit-cover-photo">
+          <source type="image/avif" media="(max-width:640px)" srcset="images/hero/optimized/sakurai-beam-site-wide-mobile.afdccb801bb8.avif" width="960" height="720">
           <source media="(max-width:640px)" srcset="images/hero/sakurai-beam-site-wide-mobile.webp" width="960" height="720">
-          <img src="images/hero/sakurai-beam-site-wide.webp" alt="梁と足場が見える施工現場で作業する様子" width="1448" height="1086">
+          <source type="image/avif" srcset="images/hero/optimized/sakurai-beam-site-wide.aebeecfad4db.avif">
+          <img fetchpriority="high" src="images/hero/sakurai-beam-site-wide.webp" alt="梁と足場が見える施工現場で作業する様子" width="1448" height="1086">
         </picture>
         <picture class="visit-cover-portrait">
+          <source type="image/avif" media="(max-width:640px)" srcset="images/hero/optimized/sakurai-helmet-portrait-complete-mobile.c41a8551a710.avif" width="780" height="892">
           <source media="(max-width:640px)" srcset="images/hero/sakurai-helmet-portrait-complete-mobile.webp" width="780" height="892">
+          <source type="image/avif" srcset="images/hero/optimized/sakurai-helmet-portrait-complete.5fc1812f01bd.avif">
           <img src="images/hero/sakurai-helmet-portrait-complete.webp" alt="SAKURAIのロゴ入りヘルメットと青い作業着を着用した人物" width="1184" height="1354" fetchpriority="high">
         </picture>
         <img class="visit-cover-symbol" src="images/sakurai-logo-white.webp" width="1035" height="1332" aria-hidden="true" alt="">
@@ -333,9 +343,10 @@
 
     <section class="visit-section reasons" id="reason" aria-labelledby="reason-title">
       <div class="patrons">
-        <div class="patrons-art" aria-hidden="true">
+        <picture class="patrons-art" aria-hidden="true">
+          <source type="image/avif" srcset="images/hero/optimized/sakurai-beam-site-wide.aebeecfad4db.avif">
           <img src="images/hero/sakurai-beam-site-wide.webp" alt="" width="1448" height="1086" loading="lazy" decoding="async">
-        </div>
+        </picture>
         <div class="visit-wrap patrons-inner">
           <div class="patrons-audience">
             <p>工事を手がける方も、<span class="word-keep">建物を所有・管理する方も</span></p>
@@ -417,7 +428,7 @@
     </div></section>
 
         <section class="offer-repeat" aria-labelledby="cases-contact"><div class="visit-wrap repeat-sheet">
-      <div class="repeat-hero"><picture><source media="(max-width:640px)" srcset="images/hero/sakurai-beam-site-wide-mobile.webp" width="960" height="720"><img src="images/hero/sakurai-beam-site-wide.webp" alt="足場から梁に工具を当てる作業員" width="1448" height="1086" loading="lazy" decoding="async"></picture><div><p>株式会社SAKURAI</p><h2 id="cases-contact">アスベスト調査の<br>ご相談・お見積もり<em>無料</em></h2></div></div>
+      <div class="repeat-hero"><picture><source type="image/avif" media="(max-width:640px)" srcset="images/hero/optimized/sakurai-beam-site-wide-mobile.afdccb801bb8.avif" width="960" height="720"><source media="(max-width:640px)" srcset="images/hero/sakurai-beam-site-wide-mobile.webp" width="960" height="720"><source type="image/avif" srcset="images/hero/optimized/sakurai-beam-site-wide.aebeecfad4db.avif"><img src="images/hero/sakurai-beam-site-wide.webp" alt="足場から梁に工具を当てる作業員" width="1448" height="1086" loading="lazy" decoding="async"></picture><div><p>株式会社SAKURAI</p><h2 id="cases-contact">アスベスト調査の<br>ご相談・お見積もり<em>無料</em></h2></div></div>
       <div class="repeat-summary"><div class="repeat-rate"><span>調査費用</span><p><b>12,000</b><span class="price-suffix"><small>（税込）</small><span>円〜</span></span></p></div><div class="repeat-proof"><span>環境配慮工事の施工実績</span><strong><b>3,000</b>件以上</strong></div></div>
       <div class="repeat-subsidy"><a href="#subsidy">調査・除去の補助金もご相談いただけます <span aria-hidden="true">↓</span></a></div>
       <div class="repeat-area"><h3>対応エリア</h3><div><strong>全国対応</strong><p>東京・神奈川・千葉・埼玉は<span class="word-keep">最短即日で訪問</span></p></div></div>
@@ -469,7 +480,7 @@
     </div></section>
 
         <section class="offer-repeat" aria-labelledby="subsidy-contact"><div class="visit-wrap repeat-sheet">
-      <div class="repeat-hero"><picture><source media="(max-width:640px)" srcset="images/hero/sakurai-beam-site-wide-mobile.webp" width="960" height="720"><img src="images/hero/sakurai-beam-site-wide.webp" alt="足場から梁に工具を当てる作業員" width="1448" height="1086" loading="lazy" decoding="async"></picture><div><p>株式会社SAKURAI</p><h2 id="subsidy-contact">アスベスト調査の<br>ご相談・お見積もり<em>無料</em></h2></div></div>
+      <div class="repeat-hero"><picture><source type="image/avif" media="(max-width:640px)" srcset="images/hero/optimized/sakurai-beam-site-wide-mobile.afdccb801bb8.avif" width="960" height="720"><source media="(max-width:640px)" srcset="images/hero/sakurai-beam-site-wide-mobile.webp" width="960" height="720"><source type="image/avif" srcset="images/hero/optimized/sakurai-beam-site-wide.aebeecfad4db.avif"><img src="images/hero/sakurai-beam-site-wide.webp" alt="足場から梁に工具を当てる作業員" width="1448" height="1086" loading="lazy" decoding="async"></picture><div><p>株式会社SAKURAI</p><h2 id="subsidy-contact">アスベスト調査の<br>ご相談・お見積もり<em>無料</em></h2></div></div>
       <div class="repeat-summary"><div class="repeat-rate"><span>調査費用</span><p><b>12,000</b><span class="price-suffix"><small>（税込）</small><span>円〜</span></span></p></div><div class="repeat-proof"><span>環境配慮工事の施工実績</span><strong><b>3,000</b>件以上</strong></div></div>
       <div class="repeat-subsidy"><a href="#subsidy">調査・除去の補助金もご相談いただけます <span aria-hidden="true">↓</span></a></div>
       <div class="repeat-area"><h3>対応エリア</h3><div><strong>全国対応</strong><p>東京・神奈川・千葉・埼玉は<span class="word-keep">最短即日で訪問</span></p></div></div>
