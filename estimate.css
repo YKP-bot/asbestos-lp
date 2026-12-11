@@ -743,13 +743,10 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
   .visit-cover-setting, .visit-cover-photo, .visit-cover-portrait { grid-area: scene; inset: 0; }
   .visit-cover-portrait { clip-path: inset(0); }
   .visit-cover .visit-cover-symbol { display: none; }
-  .visit-cover-setting {
-    grid-area: 1 / 1 / -1 / -1;
-    inset-inline: var(--outside-edge);
-    clip-path: inset(0 max(0px, calc((100vw - 100cqw) / 2)));
-  }
+  .visit-cover-setting { grid-area: 1 / 1 / -1 / -1; inset-inline: var(--outside-edge); }
   .visit-cover-setting img { object-position: 50% 76%; }
-  .visit-cover-photo { overflow: hidden; }
+  /* Continue the scene into the left gutter without shifting its crop or the centred cards. */
+  .visit-cover-photo { overflow: visible; clip-path: inset(0 0 0 var(--outside-edge)); }
   .visit-cover-photo img { width: 100%; left: 29%; top: clamp(76px,24cqw,142px); }
   .visit-cover-portrait img { left: auto; right: 5px; top: calc(clamp(10px,2.5cqw,15px) + var(--mobile-portrait-offset,0px)); width: 67cqw; height: auto; transform: none; }
   .visit-cover-copy { grid-area: scene; width: 100%; min-height: clamp(325px,91vw,444px); margin: 0; padding: calc(clamp(116px,35cqw,218px) + var(--mobile-portrait-offset,0px)) 7px 18px; display: grid; align-content: start; justify-items: center; text-align: center; }
