@@ -1,5 +1,3 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap');
-
 :root{
   --navy:#0b2f4f;
   --blue:#1266a8;
@@ -57,10 +55,6 @@ a{text-decoration:none;color:inherit}
   color:#fff;
   background:var(--logo-blue);
   border-radius:12px;
-  box-shadow:
-    0 16px 34px rgba(0,19,134,.26),
-    0 5px 12px rgba(0,0,0,.14),
-    0 0 0 1px rgba(0,19,134,.10);
 }
 .sakurai-logo-symbol{
   display:block;
@@ -1579,7 +1573,7 @@ linear-gradient(
   display:grid;
   gap:12px;
 }
-details{
+.faq-grid details{
   background:rgba(255,255,255,.82);
   border:1px solid rgba(19,181,170,.14);
   border-radius:18px;
@@ -1592,7 +1586,7 @@ details{
   overflow:hidden;
   transition:height .32s cubic-bezier(.22,1,.36,1), border-color .28s ease, box-shadow .28s ease;
 }
-summary{
+.faq-grid summary{
   position:relative;
   list-style:none;
   cursor:pointer;
@@ -1604,8 +1598,8 @@ summary{
   font-weight:800;
   color:var(--navy);
 }
-summary::-webkit-details-marker{display:none}
-summary::before{
+.faq-grid summary::-webkit-details-marker{display:none}
+.faq-grid summary::before{
   content:"Q";
   display:inline-flex;
   align-items:center;
@@ -1622,7 +1616,7 @@ summary::before{
   box-sizing:border-box;
   padding-bottom:4px;
 }
-summary::after{
+.faq-grid summary::after{
   content:"+";
   position:absolute;
   right:24px;
@@ -1646,13 +1640,13 @@ summary::after{
   padding:0 0 3px;
   transition:transform .32s cubic-bezier(.22,1,.36,1), background .32s ease, color .32s ease;
 }
-details[open]{
+.faq-grid details[open]{
   border-color:rgba(19,181,170,.28);
   box-shadow:
     0 18px 42px rgba(11,47,79,.08),
     inset 0 1px 0 rgba(255,255,255,.95);
 }
-details[open] summary::after{
+.faq-grid details[open] summary::after{
   content:"-";
   transform:translateY(-50%) rotate(180deg);
   background:var(--teal);
@@ -1664,7 +1658,7 @@ details[open] summary::after{
   border-radius:50%;
   padding:0 0 4px;
 }
-details p{
+.faq-grid details p{
   margin:0;
   padding:0 72px 24px 74px;
   color:#5d7085;
@@ -1674,11 +1668,11 @@ details p{
   transform:translateY(-6px);
   transition:opacity .28s ease, transform .28s cubic-bezier(.22,1,.36,1);
 }
-details[open] p{
+.faq-grid details[open] p{
   opacity:1;
   transform:translateY(0);
 }
-details.is-closing p{
+.faq-grid details.is-closing p{
   opacity:0;
   transform:translateY(-6px);
 }
@@ -1892,10 +1886,12 @@ details.is-closing p{
   cursor:pointer;
   transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease;
 }
-.contact-methods label:hover{
-  transform:translateY(-1px);
-  border-color:rgba(19,181,170,.42);
-  box-shadow:0 12px 24px rgba(11,47,79,.06);
+@media (min-width: 641px) and (hover: hover) and (pointer: fine){
+  .contact-methods label:hover{
+    transform:translateY(-1px);
+    border-color:rgba(19,181,170,.42);
+    box-shadow:0 12px 24px rgba(11,47,79,.06);
+  }
 }
 .contact-form input[type="radio"],
 .contact-form input[type="checkbox"]{
@@ -1979,9 +1975,11 @@ details.is-closing p{
   box-shadow:0 14px 30px rgba(19,181,170,.25);
   transition:transform .22s ease, box-shadow .22s ease;
 }
-.contact-form button:hover{
-  transform:translateY(-2px);
-  box-shadow:0 20px 42px rgba(19,181,170,.32);
+@media (min-width: 641px) and (hover: hover) and (pointer: fine){
+  .contact-form button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 20px 42px rgba(19,181,170,.32);
+  }
 }
 .contact-form small{
   color:#60748a;
@@ -2538,12 +2536,13 @@ inset 0 1px 1px rgba(255,255,255,.85);
   transition:.25s ease;
 }
 
-.global-nav a:hover{
-  color:var(--navy);
-}
-
-.global-nav a:hover::after{
-  transform:scaleX(1);
+@media (min-width: 641px) and (hover: hover) and (pointer: fine){
+  .global-nav a:hover{
+    color:var(--navy);
+  }
+  .global-nav a:hover::after{
+    transform:scaleX(1);
+  }
 }
 
 .btn{
@@ -3269,15 +3268,15 @@ inset 0 1px 1px rgba(255,255,255,.85);
     gap:calc(12 * var(--pc));
   }
 
-  summary{
+  .faq-grid summary{
     gap:calc(14 * var(--pc));
     min-height:calc(72 * var(--pc));
     padding:calc(22 * var(--pc)) calc(72 * var(--pc)) calc(22 * var(--pc)) calc(26 * var(--pc));
     font-size:calc(16 * var(--pc));
   }
 
-  summary::before,
-  summary::after{
+  .faq-grid summary::before,
+  .faq-grid summary::after{
     width:calc(34 * var(--pc));
     height:calc(34 * var(--pc));
     min-width:calc(34 * var(--pc));
@@ -3285,13 +3284,13 @@ inset 0 1px 1px rgba(255,255,255,.85);
     font-size:calc(15 * var(--pc));
   }
 
-  summary::after{
+  .faq-grid summary::after{
     right:calc(24 * var(--pc));
     font-size:calc(24 * var(--pc));
     line-height:calc(34 * var(--pc));
   }
 
-  details p{
+  .faq-grid details p{
     padding:0 calc(72 * var(--pc)) calc(24 * var(--pc)) calc(74 * var(--pc));
     font-size:calc(16 * var(--pc));
   }

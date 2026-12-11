@@ -1,139 +1,190 @@
-// ======================================================
-// SAKURAI LP JavaScript
-// ヘッダー制御・スクロールアニメーション
-// ======================================================
-
-// Header scroll effect
+// Keep the brand header, the mobile menu and the contact dock in sync.
 const header = document.querySelector(".site-header");
-const mobileMenuButton = document.querySelector(".mobile-menu-button");
-const mobileMenu = document.querySelector(".global-nav");
+const menuButton = header.querySelector(".mobile-menu-button");
+const menu = header.querySelector(".global-nav");
+const phoneLayout = window.matchMedia("(max-width:640px)");
+const dock = document.querySelector(".visit-dock");
+const footerActions = document.querySelector(".visit-footer .visit-actions");
+const cover = document.querySelector(".visit-hero");
+const inquiry = document.getElementById("contact");
+let formInView = false;
 
-window.addEventListener("scroll", () => {
-  if (window.scrollY > 40) {
-    header.classList.add("is-scrolled");
-  } else {
-    header.classList.remove("is-scrolled");
+// Some touch browsers apply :active only after the finger has lifted.
+let currentPress;
+function clearPress() {
+  currentPress?.element.removeAttribute("data-pressed");
+  currentPress = null;
+}
+document.addEventListener("pointerdown", event => {
+  if (!phoneLayout.matches || !event.isPrimary || event.button !== 0) return;
+  const element = event.target.closest("a[href], button:enabled, .contact-methods label");
+  if (!element) return;
+  clearPress();
+  currentPress = { element, pointerId: event.pointerId, x: event.clientX, y: event.clientY };
+  element.setAttribute("data-pressed", "");
+}, { passive: true });
+window.addEventListener("pointermove", event => {
+  if (currentPress?.pointerId !== event.pointerId) return;
+  if (Math.hypot(event.clientX - currentPress.x, event.clientY - currentPress.y) > 10) clearPress();
+}, { passive: true });
+function finishPress(event) {
+  if (currentPress?.pointerId === event.pointerId) clearPress();
+}
+window.addEventListener("pointerup", finishPress, true);
+window.addEventListener("pointercancel", finishPress, true);
+window.addEventListener("blur", clearPress);
+window.addEventListener("pagehide", clearPress);
+
+// Crop only the foreground person. The worksite continues behind the price cards.
+const portraitLayer = cover.querySelector(".visit-cover-portrait");
+const heroPrices = cover.querySelector(".hero-bottom");
+function alignPortraitWithPrices() {
+  const bottomCrop = Math.max(0, portraitLayer.getBoundingClientRect().bottom - heroPrices.getBoundingClientRect().top);
+  portraitLayer.style.setProperty("--portrait-bottom-crop", bottomCrop + "px");
+}
+const heroLayout = new ResizeObserver(alignPortraitWithPrices);
+[cover, heroPrices, cover.querySelector(".visit-cover-copy")].forEach(element => heroLayout.observe(element));
+alignPortraitWithPrices();
+
+function syncDock() {
+  const headerBottom = header.getBoundingClientRect().bottom;
+  const pastHero = cover.getBoundingClientRect().bottom <= headerBottom;
+  const footerBounds = footerActions?.getBoundingClientRect();
+  const footerContactVisible = footerBounds && footerBounds.top >= headerBottom
+    && footerBounds.bottom <= document.documentElement.clientHeight - dock.offsetHeight;
+  dock.hidden = !pastHero || formInView || footerContactVisible || header.classList.contains("is-menu-open");
+}
+function onScroll() {
+  header.classList.toggle("is-scrolled", window.scrollY > 40);
+  syncDock();
+}
+function measureHeader() {
+  const height = header.getBoundingClientRect().height + "px";
+  document.documentElement.style.setProperty("--visit-header-height", height);
+  if (!header.classList.contains("is-scrolled")) {
+    document.documentElement.style.setProperty("--visit-header-start", height);
+  }
+  syncDock();
+}
+menu.id = menu.id || "global-nav";
+menuButton.setAttribute("aria-controls", menu.id);
+function setMenu(open) {
+  header.classList.toggle("is-menu-open", open);
+  menuButton.setAttribute("aria-expanded", String(open));
+  menuButton.setAttribute("aria-label", open ? "メニューを閉じる" : "メニューを開く");
+  if (phoneLayout.matches) menu.setAttribute("aria-hidden", String(!open));
+  else menu.removeAttribute("aria-hidden");
+  syncDock();
+}
+setMenu(false);
+onScroll();
+measureHeader();
+new ResizeObserver(measureHeader).observe(header);
+window.addEventListener("scroll", onScroll, {passive: true});
+window.addEventListener("resize", syncDock);
+phoneLayout.addEventListener("change", () => setMenu(false));
+menuButton.addEventListener("click", () => setMenu(!header.classList.contains("is-menu-open")));
+document.addEventListener("click", event => {
+  if (header.classList.contains("is-menu-open") && (!header.contains(event.target) || event.target.closest(".global-nav a, .header-form"))) {
+    setMenu(false);
   }
 });
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && header.classList.contains("is-menu-open")) {
+    setMenu(false);
+    menuButton.focus();
+  }
+});
+const formObserver = new IntersectionObserver(([entry]) => {
+  formInView = entry.isIntersecting;
+  syncDock();
+}, { rootMargin: "-8% 0px -6% 0px" });
+formObserver.observe(inquiry);
+document.querySelectorAll('a[href="#contact"]').forEach(link => {
+  link.addEventListener("click", event => {
+    if (!event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+      inquiry.focus({preventScroll: true});
+    }
+  });
+});
 
-if (header && mobileMenuButton && mobileMenu) {
-  mobileMenu.id = mobileMenu.id || "global-nav";
-  mobileMenuButton.setAttribute("aria-controls", mobileMenu.id);
-  mobileMenuButton.setAttribute("aria-expanded", "false");
-  mobileMenuButton.setAttribute("aria-label", "メニューを開く");
-  mobileMenu.setAttribute("aria-hidden", "true");
-
-  const closeMobileMenu = () => {
-    header.classList.remove("is-menu-open");
-    mobileMenuButton.setAttribute("aria-expanded", "false");
-    mobileMenuButton.setAttribute("aria-label", "メニューを開く");
-    mobileMenu.setAttribute("aria-hidden", "true");
+const faqSelector = "#faq .faq-rows > details";
+const faqQuestions = [...document.querySelectorAll(faqSelector)];
+if (faqQuestions.length) {
+  function linkedQuestion() {
+    const target = document.getElementById(location.hash.slice(1)) || document.querySelector(":target");
+    return target?.closest(faqSelector);
+  }
+  const openQuestions = {
+    mobile: new Set([linkedQuestion() || faqQuestions[0]]),
+    desktop: new Set(faqQuestions.filter(question => question.open)),
   };
-
-  mobileMenuButton.addEventListener("click", (event) => {
-    event.stopPropagation();
-    const isOpen = header.classList.toggle("is-menu-open");
-    mobileMenuButton.setAttribute("aria-expanded", String(isOpen));
-    mobileMenuButton.setAttribute("aria-label", isOpen ? "メニューを閉じる" : "メニューを開く");
-    mobileMenu.setAttribute("aria-hidden", String(!isOpen));
+  let layout = phoneLayout.matches ? "mobile" : "desktop";
+  function restoreFaqLayout() {
+    faqQuestions.forEach(question => { question.open = openQuestions[layout].has(question); });
+  }
+  restoreFaqLayout();
+  phoneLayout.addEventListener("change", ({matches}) => {
+    openQuestions[layout] = new Set(faqQuestions.filter(question => question.open));
+    layout = matches ? "mobile" : "desktop";
+    restoreFaqLayout();
   });
-
-  mobileMenu.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", closeMobileMenu);
-  });
-
-  document.addEventListener("click", (event) => {
-    if (
-      window.matchMedia("(max-width:640px)").matches &&
-      header.classList.contains("is-menu-open") &&
-      !header.contains(event.target)
-    ) {
-      closeMobileMenu();
-    }
-  });
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      closeMobileMenu();
-    }
-  });
-
-  window.addEventListener("resize", () => {
-    if (!window.matchMedia("(max-width:640px)").matches) {
-      closeMobileMenu();
-    }
+  window.addEventListener("hashchange", () => {
+    const question = linkedQuestion();
+    if (!question) return;
+    question.open = true;
+    openQuestions.mobile.add(question);
+    openQuestions.desktop.add(question);
   });
 }
 
+// Buttons and arrow keys share the same scroll position as native touch gestures.
+const caseTrack = document.getElementById("case-track");
+if (caseTrack && caseTrack.children.length > 1) {
+  const slides = [...caseTrack.children];
+  const gallery = caseTrack.closest(".case-gallery");
+  const controls = gallery.querySelector(".case-controls");
+  const previous = controls.querySelector("[data-case-prev]");
+  const next = controls.querySelector("[data-case-next]");
+  const status = controls.querySelector(".case-status");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion:reduce)");
+  let active = 0;
 
-// Scroll reveal animation
-const revealItems = document.querySelectorAll(
-  ".law-box, .section-heading, .problem-grid, .problem-list li, .solution-card, .reason-heading, .reason-card, .reason-cta, .flow-layout, .flow-card, .cost-panel, .cost-info, .works-layout, .works-intro, .stat-card, .faq-grid, .contact-grid"
-);
-
-revealItems.forEach((item) => {
-  item.classList.add("reveal-item");
-});
-
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("is-visible");
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, {
-  threshold:0.14
-});
-
-revealItems.forEach((item) => {
-  revealObserver.observe(item);
-});
-
-// FAQ accordion animation
-document.querySelectorAll(".faq-grid details").forEach((details) => {
-  const summary = details.querySelector("summary");
-
-  summary.addEventListener("click", (event) => {
-    event.preventDefault();
-
-    if (details.dataset.animating === "true") return;
-    details.dataset.animating = "true";
-
-    const startHeight = `${details.offsetHeight}px`;
-
-    if (details.open) {
-      const endHeight = `${summary.offsetHeight}px`;
-      details.style.height = startHeight;
-
-      requestAnimationFrame(() => {
-        details.style.height = endHeight;
-        details.classList.add("is-closing");
-      });
-
-      window.setTimeout(() => {
-        details.open = false;
-        details.style.height = "";
-        details.classList.remove("is-closing");
-        details.dataset.animating = "false";
-      }, 320);
-      return;
-    }
-
-    details.open = true;
-    const endHeight = `${details.offsetHeight}px`;
-    details.style.height = startHeight;
-
-    requestAnimationFrame(() => {
-      details.style.height = endHeight;
+  function distanceFromCenter(slide) {
+    const card = slide.getBoundingClientRect();
+    const track = caseTrack.getBoundingClientRect();
+    return card.left + card.width / 2 - track.left - track.width / 2;
+  }
+  function syncGallery() {
+    active = slides.reduce((nearest, slide, index) =>
+      Math.abs(distanceFromCenter(slide)) < Math.abs(distanceFromCenter(slides[nearest]))
+        ? index : nearest, 0);
+    previous.disabled = active === 0;
+    next.disabled = active === slides.length - 1;
+    const title = slides[active].querySelector("h3")?.textContent || "相談例";
+    const message = slides.length + "件中" + (active + 1) + "件目、" + title;
+    if (status.textContent !== message) status.textContent = message;
+  }
+  function goTo(index) {
+    const slide = slides[Math.max(0, Math.min(slides.length - 1, index))];
+    caseTrack.scrollTo({
+      left: caseTrack.scrollLeft + distanceFromCenter(slide),
+      behavior: reducedMotion.matches ? "instant" : "smooth"
     });
-
-    window.setTimeout(() => {
-      details.style.height = "";
-      details.dataset.animating = "false";
-    }, 320);
+  }
+  previous.addEventListener("click", () => goTo(active - 1));
+  next.addEventListener("click", () => goTo(active + 1));
+  gallery.addEventListener("keydown", event => {
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      goTo(active + (event.key === "ArrowRight" ? 1 : -1));
+    }
   });
-});
+  caseTrack.addEventListener("scroll", syncGallery, {passive: true});
+  new ResizeObserver(syncGallery).observe(caseTrack);
+  controls.hidden = false;
+  syncGallery();
+}
 
 const consultationContextStorageKey = "ASBESTOS_CONSULTATION_CONTEXT_V1";
 const consultationDiagnosticStorageKey = "ASBESTOS_CHECK_HANDOFF_V1";
@@ -267,7 +318,7 @@ if (contactForm) {
     if (!input || !statusNode) return;
     input.required = required;
     input.setAttribute("aria-required", String(required));
-    statusNode.textContent = label;
+    if (statusNode.textContent !== label) statusNode.textContent = label;
     statusNode.classList.toggle("optional", optional);
   };
 
@@ -287,24 +338,22 @@ if (contactForm) {
       setRequiredStatus(emailInput, emailStatus, true, "必須");
       return;
     }
-    if (method === "どちらでも可") {
-      setRequiredStatus(telInput, telStatus, false, "どちらか必須");
-      setRequiredStatus(emailInput, emailStatus, false, "どちらか必須");
-      if (!telInput.value.trim() && !emailInput.value.trim()) {
-        telInput.setCustomValidity("電話番号またはメールアドレスのどちらか一方をご入力ください。");
-      }
-      return;
+    setRequiredStatus(telInput, telStatus, false, "どちらか必須");
+    setRequiredStatus(emailInput, emailStatus, false, "どちらか必須");
+    if (method === "どちらでも可" && !telInput.value.trim() && !emailInput.value.trim()) {
+      telInput.setCustomValidity("電話番号またはメールアドレスのどちらか一方をご入力ください。");
     }
-
-    // Progressive-enhancement fallback: before a method is selected, retain
-    // the original conservative requirement on both fields.
-    setRequiredStatus(telInput, telStatus, true, "必須");
-    setRequiredStatus(emailInput, emailStatus, true, "必須");
   };
 
   contactMethodInputs.forEach((input) => input.addEventListener("change", syncContactRequirements));
-  telInput?.addEventListener("input", syncContactRequirements);
-  emailInput?.addEventListener("input", syncContactRequirements);
+  for (const input of [telInput, emailInput]) {
+    input?.addEventListener("input", syncContactRequirements);
+    input?.addEventListener("change", syncContactRequirements);
+  }
+  // The browser resets/restores control values after dispatching these events.
+  const syncRestoredContact = () => window.setTimeout(syncContactRequirements, 0);
+  contactForm.addEventListener("reset", syncRestoredContact);
+  window.addEventListener("pageshow", syncRestoredContact);
   syncContactRequirements();
 
   if (consultationContext) {
@@ -424,170 +473,6 @@ if (contactForm) {
   });
 }
 
-// Smartphone navigation: align each section heading below the fixed header.
-const mobileAnchorHeadings = {
-  "#flow": ".flow-copy .section-kicker",
-  "#reason": ".reason-heading .section-kicker",
-  "#cost": ".cost-copy .section-kicker",
-  "#works": ".works-intro .section-kicker",
-  "#faq": ".faq-section .section-heading h2"
-};
-
-document.querySelectorAll(".global-nav a[href^='#'], .footer-nav a[href^='#']").forEach((link) => {
-  link.addEventListener("click", (event) => {
-    if (!window.matchMedia("(max-width:640px)").matches) return;
-
-    const hash = link.getAttribute("href");
-    const headingSelector = mobileAnchorHeadings[hash];
-    const section = headingSelector ? document.querySelector(hash) : null;
-    const heading = section ? section.querySelector(headingSelector) : null;
-
-    if (!heading) return;
-
-    event.preventDefault();
-
-    const scrolledHeaderHeight = 68;
-    const headingGap = 36;
-    let headingDocumentTop = 0;
-    let offsetElement = heading;
-
-    while (offsetElement) {
-      headingDocumentTop += offsetElement.offsetTop;
-      offsetElement = offsetElement.offsetParent;
-    }
-
-    const targetTop = Math.max(
-      0,
-      headingDocumentTop - scrolledHeaderHeight - headingGap
-    );
-
-    window.history.pushState(null, "", hash);
-    window.scrollTo({ top:targetTop, behavior:"smooth" });
-  });
-});
-
-// Smartphone CTA navigation: use separate stops for the contact intro and form.
-const getLayoutDocumentTop = (element) => {
-  let documentTop = 0;
-  let offsetElement = element;
-
-  while (offsetElement) {
-    documentTop += offsetElement.offsetTop;
-    offsetElement = offsetElement.offsetParent;
-  }
-
-  return documentTop;
-};
-
-const setupMobileCtaScroll = (selector, targetSelector, targetGap) => {
-  document.querySelectorAll(selector).forEach((link) => {
-    link.addEventListener("click", (event) => {
-      if (!window.matchMedia("(max-width:640px)").matches) return;
-
-      const target = document.querySelector(targetSelector);
-      if (!target) return;
-
-      event.preventDefault();
-
-      const scrolledHeaderHeight = 68;
-      const targetTop = Math.max(
-        0,
-        getLayoutDocumentTop(target) - scrolledHeaderHeight - targetGap
-      );
-
-      window.history.pushState(null, "", "#contact");
-      window.scrollTo({ top:targetTop, behavior:"smooth" });
-    });
-  });
-};
-
-setupMobileCtaScroll(
-  "a[href='#contact']:not(.mobile-contact-primary):not(.footer-cta)",
-  ".contact-copy",
-  24
-);
-
-setupMobileCtaScroll(
-  ".contact-section .mobile-contact-primary[href='#contact'], .footer-contact .footer-cta[href='#contact']",
-  ".contact-form",
-  12
-);
-
-let cancelInitialMobileContactHashAlignment = () => {};
-
-// Native cross-page fragment navigation places #contact behind the fixed
-// mobile header. Align the contact intro exactly like same-page CTA clicks,
-// and keep it aligned while responsive assets finish laying out.
-const alignInitialMobileContactHash = () => {
-  if (
-    window.location.hash !== "#contact" ||
-    !window.matchMedia("(max-width:640px)").matches
-  ) {
-    return;
-  }
-
-  const target = document.querySelector(".contact-copy");
-  if (!target) return;
-
-  let userInterrupted = false;
-  let layoutObserver = null;
-  const stopAutomaticAlignment = () => {
-    userInterrupted = true;
-    if (layoutObserver) layoutObserver.disconnect();
-  };
-  cancelInitialMobileContactHashAlignment = stopAutomaticAlignment;
-
-  ["touchstart", "pointerdown", "wheel", "keydown"].forEach((eventName) => {
-    window.addEventListener(eventName, stopAutomaticAlignment, {
-      once: true,
-      passive: true
-    });
-  });
-
-  const align = () => {
-    if (userInterrupted || window.location.hash !== "#contact") return;
-
-    const scrolledHeaderHeight = 68;
-    const targetGap = 24;
-    const targetTop = Math.max(
-      0,
-      getLayoutDocumentTop(target) - scrolledHeaderHeight - targetGap
-    );
-
-    window.scrollTo({ top: targetTop, behavior: "auto" });
-  };
-
-  const alignAfterLayout = () => {
-    window.requestAnimationFrame(() => {
-      window.requestAnimationFrame(align);
-    });
-
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(align).catch(() => {});
-    }
-
-    window.setTimeout(() => {
-      if (layoutObserver) layoutObserver.disconnect();
-    }, 500);
-  };
-
-  // Keep the destination pinned while responsive images settle, then stop
-  // observing as soon as loading is complete (or the visitor interacts).
-  align();
-  if ("ResizeObserver" in window) {
-    layoutObserver = new ResizeObserver(align);
-    layoutObserver.observe(document.body);
-  }
-
-  if (document.readyState === "complete") {
-    alignAfterLayout();
-  } else {
-    window.addEventListener("load", alignAfterLayout, { once: true });
-  }
-};
-
-alignInitialMobileContactHash();
-
 // Carry a short-lived assessment summary from /asbestos/check/ into the
 // inquiry form. sessionStorage keeps the handoff in the current tab only.
 (() => {
@@ -688,9 +573,6 @@ alignInitialMobileContactHash();
     maxAgeMilliseconds - (Date.now() - handoffCreatedAt) + 1000
   ));
 
-  // A valid check result intentionally lands on the form, not the intro.
-  cancelInitialMobileContactHashAlignment();
-
   const messageField = contactForm.querySelector("textarea[name='message']");
   if (!messageField) return;
 
@@ -733,20 +615,12 @@ alignInitialMobileContactHash();
   messageField.dispatchEvent(new Event("input", { bubbles:true }));
 
   const moveToForm = () => {
-    const headerOffset = window.matchMedia("(max-width:640px)").matches ? 80 : 24;
-    const targetTop = Math.max(
-      0,
-      window.scrollY + contactForm.getBoundingClientRect().top - headerOffset
-    );
     const prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
 
     window.history.replaceState(null, "", "#contact");
-    window.scrollTo({
-      top:targetTop,
-      behavior:prefersReducedMotion ? "auto" : "smooth"
-    });
+    contactForm.scrollIntoView({ block: "start", behavior: prefersReducedMotion ? "instant" : "smooth" });
 
     window.requestAnimationFrame(() => {
       try {
