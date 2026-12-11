@@ -1,19 +1,4 @@
 /* SAKURAI's enquiry landing page. The corporate header uses style.css. */
-@font-face {
-  font-family: "Barlow Condensed"; font-style: normal; font-weight: 400; font-display: swap;
-  src: url("fonts/barlow-condensed/barlow-condensed-latin-400-normal.woff2") format("woff2");
-  unicode-range: U+0025, U+002B-003A;
-}
-@font-face {
-  font-family: "Barlow Condensed"; font-style: normal; font-weight: 600; font-display: swap;
-  src: url("fonts/barlow-condensed/barlow-condensed-latin-600-normal.woff2") format("woff2");
-  unicode-range: U+0025, U+002B-003A;
-}
-@font-face {
-  font-family: "Barlow Condensed"; font-style: normal; font-weight: 700; font-display: swap;
-  src: url("fonts/barlow-condensed/barlow-condensed-latin-700-normal.woff2") format("woff2");
-  unicode-range: U+0025, U+002B-003A;
-}
 :root {
   /* Scale content widths smoothly between the 1440px and 1920px desktop layouts. */
   --desktop-spread: clamp(0px, calc((100vw - 1440px) / 4), 120px);

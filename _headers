@@ -1,2 +1,5 @@
 /images/hero/optimized/*
   Cache-Control: public, max-age=31536000, immutable
+
+/fonts/lp/*
+  Cache-Control: public, max-age=31536000, immutable
