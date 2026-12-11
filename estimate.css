@@ -742,8 +742,12 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
   .visit-cover { grid-template-columns: minmax(0,1fr); grid-template-areas: "scene" "prices"; background: #fff; }
   .visit-cover-setting, .visit-cover-photo, .visit-cover-portrait { grid-area: scene; inset: 0; }
   .visit-cover-portrait { clip-path: inset(0); }
-  .visit-cover-symbol { width:clamp(15px,4.2vw,25px); height:clamp(43px,11vw,66px); }
-  .visit-cover-setting { grid-area: 1 / 1 / -1 / -1; inset-inline: var(--outside-edge); }
+  .visit-cover-symbol { display: none; }
+  .visit-cover-setting {
+    grid-area: 1 / 1 / -1 / -1;
+    inset-inline: var(--outside-edge);
+    clip-path: inset(0 0 0 max(0px, calc((100vw - 100cqw) / 2)));
+  }
   .visit-cover-setting img { object-position: 50% 76%; }
   .visit-cover-photo { overflow: hidden; }
   .visit-cover-photo img { width: 100%; left: 29%; top: clamp(76px,24cqw,142px); }
