@@ -742,7 +742,7 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
   .visit-cover { grid-template-columns: minmax(0,1fr); grid-template-areas: "scene" "prices"; background: #fff; }
   .visit-cover-setting, .visit-cover-photo, .visit-cover-portrait { grid-area: scene; inset: 0; }
   .visit-cover-portrait { clip-path: inset(0); }
-  .visit-cover-symbol { display: none; }
+  .visit-cover .visit-cover-symbol { display: none; }
   .visit-cover-setting {
     grid-area: 1 / 1 / -1 / -1;
     inset-inline: var(--outside-edge);
