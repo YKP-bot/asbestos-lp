@@ -98,11 +98,6 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
   position: absolute; top: 0; left: min(clamp(64%,calc(82% - 126px),71.3%),calc(100% - 46.2cqh - 7px));
   width: auto; max-width: none; height: 100%; transform: translateX(-47.213%);
 }
-.visit-cover-symbol {
-  position: absolute; z-index: -1; top: 0; left: var(--outside-edge); pointer-events: none;
-  width: clamp(68px,7.3vw,130px); height: clamp(104px,12.6vw,200px); object-fit: cover; object-position: right center;
-  opacity: .51; mix-blend-mode: multiply; filter: brightness(0) saturate(100%) invert(17%) sepia(60%) saturate(880%) hue-rotate(177deg);
-}
 .visit-cover-copy { grid-area: scene; position: relative; z-index: 1; width: 64%; margin-left: var(--cover-inset); padding: clamp(40px,3.7vw,62px) 0 26px; color: white; }
 .service-rail { display: flex; align-items: center; width: max-content; color: var(--deep); background: #fff; box-shadow: 0 2px 8px #152c3920; font-size: clamp(15px,1.3vw,21px); font-weight: 750; line-height: 1.45; }
 .service-rail li { padding: .28em .74em; letter-spacing: .06em; }
@@ -698,7 +693,6 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
   .header-form { grid-column: 2; grid-row: 1; }
   .visit-wrap { width: calc(100% - 46px); }
   .visit-cover { --cover-inset: 5%; }
-  .visit-cover-symbol { width:clamp(30px,4.6vw,49px); height:clamp(68px,8.5vw,88px); }
   .visit-page .visit-cover h1 { font-size: clamp(40px,5.2vw,55px); }
   .hero-bottom { width: 90%; }
   .rate-caption { font-size: 12px; }
@@ -742,7 +736,6 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
   .visit-cover { grid-template-columns: minmax(0,1fr); grid-template-areas: "scene" "prices"; background: #fff; }
   .visit-cover-setting, .visit-cover-photo, .visit-cover-portrait { grid-area: scene; inset: 0; }
   .visit-cover-portrait { clip-path: inset(0); }
-  .visit-cover .visit-cover-symbol { display: none; }
   .visit-cover-setting { grid-area: 1 / 1 / -1 / -1; inset-inline: var(--outside-edge); }
   .visit-cover-setting img { object-position: 50% 76%; }
   /* Continue the scene into the left gutter without shifting its crop or the centred cards. */
