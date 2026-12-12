@@ -2701,7 +2701,7 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
 .faq-rows details > p::before { content:"A"; position:absolute; top:15px; left:14px; }
 
 @media (min-width:641px) and (max-width:1024px) {
-  :root { --visit-header-start: 101px; }
+  :root { --visit-header-start: 99px; }
   .header-form { grid-column: 2; grid-row: 1; }
   .visit-wrap { width: calc(100% - 46px); }
   .visit-cover { --cover-inset: 5%; }
@@ -2725,7 +2725,7 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
 }
 @media (max-width:640px) {
   :root {
-    --visit-header-start: 80px;
+    --visit-header-start: 85px;
     --mobile-page-gutter: clamp(16px, 5.2vw, 28px);
     --mobile-card-inset: clamp(18px, 5vw, 24px);
   }
@@ -3112,4 +3112,8 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
 @media (prefers-reduced-motion:reduce) {
   html:has(.visit-page) { scroll-behavior: auto; }
   .visit-action, .visit-dock a { transition: none; }
+}
+/* The compact header is 82px tall with a 1px border at this breakpoint. */
+@media (max-width:390px) {
+  :root { --visit-header-start: 83px; }
 }
