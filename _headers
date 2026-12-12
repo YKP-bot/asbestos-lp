@@ -9,3 +9,18 @@
 
 /images/lp-responsive/*
   Cache-Control: public, max-age=31536000, immutable
+
+/images/materials/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/images/phone-consultation.webp
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/images/subsidy-documents.webp
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/images/kanto-visit-area.svg
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/images/japan-map-accurate.svg
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
