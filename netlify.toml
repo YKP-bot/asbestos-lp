@@ -1,2 +1,2 @@
 [build]
-  command = "npm run build:seo && npm run check"
+  command = "npm run build"

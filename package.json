@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node tools/seo-maintenance.mjs --write",
+    "build": "npm run build:seo && npm run check && node tools/prepare-lp-assets.mjs",
     "build:seo": "node tools/seo-maintenance.mjs --write",
     "check": "node tools/seo-maintenance.mjs --check",
     "preview": "node tools/serve.mjs"

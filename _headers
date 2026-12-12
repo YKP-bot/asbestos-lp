@@ -3,3 +3,9 @@
 
 /fonts/lp/*
   Cache-Control: public, max-age=31536000, immutable
+
+/assets/lp/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/lp-responsive/*
+  Cache-Control: public, max-age=31536000, immutable

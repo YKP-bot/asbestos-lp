@@ -33,21 +33,22 @@
   <meta name="twitter:description" content="アスベスト（石綿）の事前調査は税込12,000円〜、建材分析は別料金で1検体13,000円〜。建物を拝見し、調査箇所と費用を無料でお見積もりします。工場の設備更新や病院の改修、店舗の内装工事・原状回復から住宅の解体まで全国対応。東京・神奈川・千葉・埼玉は空き状況に応じて最短即日訪問。" />
   <meta name="twitter:image" content="https://lp.sakuraigr.co.jp/images/ogp/sakurai-survey-estimate.jpg" />
   <meta name="twitter:image:alt" content="株式会社SAKURAIのアスベスト調査。お見積もり無料、調査費は税込12,000円〜。全国対応。東京・神奈川・千葉・埼玉は空き状況により最短即日訪問。" />
-  <link rel="stylesheet" href="fonts/lp/type-5455f0f5abe2.css" />
-  <script>
-    // Decode the embedded fonts before laying out the first text.
-    if (document.fonts) {
-      for (const face of document.fonts) face.load().catch(() => {});
-    }
-  </script>
-  <link rel="stylesheet" href="style.css?v=sakurai-estimate-fonts-20261211" />
-  <link rel="stylesheet" href="estimate.css?v=sakurai-local-type-20261211" />
+  <link rel="preconnect" href="https://www.google.com" />
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin />
   <link rel="preload" as="image" href="images/hero/optimized/sakurai-helmet-portrait-complete-mobile.c41a8551a710.avif" type="image/avif" media="(max-width:640px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/hero/optimized/sakurai-helmet-portrait-complete.5fc1812f01bd.avif" type="image/avif" media="not all and (max-width:640px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/hero/optimized/sakurai-beam-site-wide-mobile.afdccb801bb8.avif" type="image/avif" media="(max-width:640px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/hero/optimized/sakurai-beam-site-wide.aebeecfad4db.avif" type="image/avif" media="not all and (max-width:640px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/hero/optimized/sakurai-site-scaffold.9f61da665f7c.avif" type="image/avif" media="(max-width:640px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/hero/optimized/sakurai-site-structure.fa6e6a4ff0d7.avif" type="image/avif" media="not all and (max-width:640px)" fetchpriority="high" />
+  <link rel="stylesheet" href="fonts/lp/type-9c5fa7bafbd0.css" />
+  <script>
+    // The page fonts include ASCII. Extra Japanese glyphs for visitor input load on demand.
+    for (const face of document.fonts) {
+      if (face.family.includes('Barlow') || /^U\+0*20-0*7E(?:,|$)/i.test(face.unicodeRange)) face.load().catch(() => {});
+    }
+  </script>
+  <link rel="stylesheet" href="estimate.css?v=lp-speed-20261212" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -107,7 +108,7 @@
     <div class="container header-inner">
       <a href="#" class="logo">
         <span class="logo-mark" aria-hidden="true">
-          <img class="sakurai-logo-symbol" src="images/sakurai-logo-white.webp" alt="">
+          <img class="sakurai-logo-symbol" crossorigin="anonymous" src="images/lp-responsive/sakurai-logo-white.ef4d0aaf0b76.webp" alt="">
         </span>
         <span>
           株式会社SAKURAI
@@ -138,19 +139,19 @@
           <source type="image/avif" media="(max-width:640px)" srcset="images/hero/optimized/sakurai-site-scaffold.9f61da665f7c.avif" width="620" height="1004">
           <source media="(max-width:640px)" srcset="images/hero/sakurai-site-scaffold.webp" width="620" height="1004">
           <source type="image/avif" srcset="images/hero/optimized/sakurai-site-structure.fa6e6a4ff0d7.avif">
-          <img fetchpriority="high" src="images/hero/sakurai-site-structure.webp" alt="" width="865" height="1086">
+          <img fetchpriority="high" decoding="sync" src="images/hero/sakurai-site-structure.webp" alt="" width="865" height="1086">
         </picture>
         <picture class="visit-cover-photo">
           <source type="image/avif" media="(max-width:640px)" srcset="images/hero/optimized/sakurai-beam-site-wide-mobile.afdccb801bb8.avif" width="960" height="720">
           <source media="(max-width:640px)" srcset="images/hero/sakurai-beam-site-wide-mobile.webp" width="960" height="720">
           <source type="image/avif" srcset="images/hero/optimized/sakurai-beam-site-wide.aebeecfad4db.avif">
-          <img fetchpriority="high" src="images/hero/sakurai-beam-site-wide.webp" alt="梁と足場が見える施工現場で作業する様子" width="1448" height="1086">
+          <img fetchpriority="high" decoding="sync" src="images/hero/sakurai-beam-site-wide.webp" alt="梁と足場が見える施工現場で作業する様子" width="1448" height="1086">
         </picture>
         <picture class="visit-cover-portrait">
           <source type="image/avif" media="(max-width:640px)" srcset="images/hero/optimized/sakurai-helmet-portrait-complete-mobile.c41a8551a710.avif" width="780" height="892">
           <source media="(max-width:640px)" srcset="images/hero/sakurai-helmet-portrait-complete-mobile.webp" width="780" height="892">
           <source type="image/avif" srcset="images/hero/optimized/sakurai-helmet-portrait-complete.5fc1812f01bd.avif">
-          <img src="images/hero/sakurai-helmet-portrait-complete.webp" alt="SAKURAIのロゴ入りヘルメットと青い作業着を着用した人物" width="1184" height="1354" fetchpriority="high">
+          <img src="images/hero/sakurai-helmet-portrait-complete.webp" alt="SAKURAIのロゴ入りヘルメットと青い作業着を着用した人物" width="1184" height="1354" fetchpriority="high" decoding="sync">
         </picture>
         <div class="visit-cover-copy">
           <ul class="service-rail" aria-label="対応サービス"><li>調査</li><li>分析</li><li>除去</li><li>解体</li></ul>
@@ -424,9 +425,9 @@
           <button data-case-next type="button" aria-controls="case-track" aria-label="次の相談例を表示"></button>
         </div>
         <div class="case-track" id="case-track" tabindex="0" role="region" aria-label="建物別の相談例">
-            <figure class="case-slide"><div class="case-image"><img src="/asbestos/assets/images/articles/thumb-detached-house.webp" alt="住宅の調査をイメージした写真" width="1200" height="675" loading="lazy" decoding="async"></div><figcaption class="example-caption"><h3>戸建て住宅の外壁改修</h3><p class="example-question">外壁を張り替える前に、どの建材を調べればいい？</p><p>工事範囲と既存の仕上げを確認し、必要な採取箇所をご案内します。</p><dl><dt>調査箇所の例</dt><dd>外壁材・下地材・仕上塗材</dd></dl></figcaption></figure>
+            <figure class="case-slide"><div class="case-image"><img sizes="(max-width:640px) max(100vw, 320px), max(65vw, 512px)" srcset="images/lp-responsive/thumb-detached-house-384.2669e904fe42.webp 384w, /asbestos/assets/images/articles/thumb-detached-house.webp 1200w" src="/asbestos/assets/images/articles/thumb-detached-house.webp" alt="住宅の調査をイメージした写真" width="1200" height="675" loading="lazy" decoding="async"></div><figcaption class="example-caption"><h3>戸建て住宅の外壁改修</h3><p class="example-question">外壁を張り替える前に、どの建材を調べればいい？</p><p>工事範囲と既存の仕上げを確認し、必要な採取箇所をご案内します。</p><dl><dt>調査箇所の例</dt><dd>外壁材・下地材・仕上塗材</dd></dl></figcaption></figure>
             <figure class="case-slide"><div class="case-image"><img src="/asbestos/assets/images/articles/thumb-office-restoration.webp" alt="テナントの内装をイメージした写真" width="1200" height="675" loading="lazy" decoding="async"></div><figcaption class="example-caption"><h3>店舗・事務所の原状回復</h3><p class="example-question">退去日が決まっている。天井や床の調査を間に合わせたい。</p><p>撤去する内装の範囲と入室可能日を伺い、調査日と報告書のお渡し予定をご案内します。</p><dl><dt>調査箇所の例</dt><dd>天井板・床材・接着剤</dd></dl></figcaption></figure>
-            <figure class="case-slide"><div class="case-image"><img src="/asbestos/assets/images/articles/thumb-factory-equipment.webp" alt="工場の設備調査をイメージした写真" width="1200" height="675" loading="lazy" decoding="async"></div><figcaption class="example-caption"><h3>工場の設備更新</h3><p class="example-question">配管を交換する前に、保温材の石綿の有無を知りたい。</p><p>設備を止められる時期と図面を確認し、採取や分析の進め方をお伝えします。</p><dl><dt>調査箇所の例</dt><dd>配管の保温材・設備まわりの断熱材</dd></dl></figcaption></figure>
+            <figure class="case-slide"><div class="case-image"><img sizes="(max-width:640px) max(100vw, 320px), max(65vw, 512px)" srcset="images/lp-responsive/thumb-factory-equipment-384.5d3cb947315b.webp 384w, /asbestos/assets/images/articles/thumb-factory-equipment.webp 1200w" src="/asbestos/assets/images/articles/thumb-factory-equipment.webp" alt="工場の設備調査をイメージした写真" width="1200" height="675" loading="lazy" decoding="async"></div><figcaption class="example-caption"><h3>工場の設備更新</h3><p class="example-question">配管を交換する前に、保温材の石綿の有無を知りたい。</p><p>設備を止められる時期と図面を確認し、採取や分析の進め方をお伝えします。</p><dl><dt>調査箇所の例</dt><dd>配管の保温材・設備まわりの断熱材</dd></dl></figcaption></figure>
       </div></div>
     </div></section>
 
@@ -446,7 +447,7 @@
       <div class="visit-heading"><h2 id="materials-title">建材の危険度と<em>除去方法</em></h2><p>レベル1・2・3は、建材から粉じんが<br class="sp-line">どれだけ飛び散りやすいかを表します。</p></div>
       <div class="material-grid">
         <article><img src="images/materials/sakurai-level1-sprayed-ceiling.webp" alt="SAKURAIの施工現場で撮影した天井と梁の吹付け材" width="1120" height="630" loading="lazy" decoding="async"><div><div class="risk-label"><span>レベル1</span><strong>粉じんが非常に飛散しやすい</strong></div><h3>吹付け石綿など</h3><p>鉄骨の柱・梁や機械室の天井などで使われました。除去では作業場所の隔離や負圧管理など、周囲に粉じんを広げない対策を講じます。</p></div></article>
-        <article><img src="images/materials/sakurai-level2-boiler.webp" alt="解体前のボイラー本体と周囲の配管" width="1120" height="630" loading="lazy" decoding="async"><div><div class="risk-label"><span>レベル2</span><strong>粉じんが飛散しやすい</strong></div><h3>保温材・断熱材・耐火被覆材</h3><p>ボイラーの配管、煙突の断熱材、鉄骨の耐火被覆材などが該当します。切断の有無や取り外し方に応じて、隔離を含む対策を選びます。</p></div></article>
+        <article><img sizes="(max-width:640px) max(100vw, 320px), max(65vw, 512px)" srcset="images/lp-responsive/sakurai-level2-boiler-384.1ea294c1a15d.webp 384w, images/materials/sakurai-level2-boiler.webp 1120w" src="images/materials/sakurai-level2-boiler.webp" alt="解体前のボイラー本体と周囲の配管" width="1120" height="630" loading="lazy" decoding="async"><div><div class="risk-label"><span>レベル2</span><strong>粉じんが飛散しやすい</strong></div><h3>保温材・断熱材・耐火被覆材</h3><p>ボイラーの配管、煙突の断熱材、鉄骨の耐火被覆材などが該当します。切断の有無や取り外し方に応じて、隔離を含む対策を選びます。</p></div></article>
         <article><img src="images/materials/sakurai-level3-soffit-board.webp" alt="外壁に沿って並ぶ施工前の軒天ボード" width="1120" height="630" loading="lazy" decoding="async"><div><div class="risk-label"><span>レベル3</span><strong>粉じんの飛散性は比較的低い</strong></div><h3>スレート・成形板・外壁塗材など</h3><p>屋根材や内装ボード、外壁の仕上塗材（リシンなど）には、石綿を含むものがあります。成形板は原則として割らずに取り外し、塗材は工法に応じて粉じんの飛散を防ぎます。</p></div></article>
       </div><p class="section-source"><a class="text-link navi-link" href="/asbestos/column/asbestos-containing-materials/#section-3">アスベスト調査ナビで建材のレベルと飛散対策を見る →</a></p>
     </div></section>
@@ -459,14 +460,14 @@
     <section class="building-types" id="buildings" aria-labelledby="buildings-title"><div class="visit-wrap">
       <div class="visit-heading"><h2 id="buildings-title">建物別のアスベスト事前調査</h2><p>工事で取り外す壁・天井・設備を図面や現場で確認し、調べる箇所をご案内します。</p></div>
       <ul class="building-list">
-        <li><img src="/asbestos/assets/images/articles/thumb-detached-house.webp" alt="戸建て住宅の調査イメージ" width="1200" height="675" loading="lazy" decoding="async"><h3>戸建て住宅</h3><p>屋根の葺き替えや外壁改修では、屋根材や外壁の仕上塗材を確認します。</p></li>
-        <li><img src="/asbestos/assets/images/articles/thumb-condominium.webp" alt="集合住宅の改修を打ち合わせる様子" width="1200" height="675" loading="lazy" decoding="async"><h3>マンション・アパート</h3><p>大規模修繕なら共用部、リフォームなら専有部を中心に工事範囲を確認します。</p></li>
-        <li><img src="/asbestos/assets/images/articles/thumb-office-restoration.webp" alt="事務所の内装のイメージ" width="1200" height="675" loading="lazy" decoding="async"><h3>オフィス</h3><p>間仕切りや天井を撤去する範囲を、内装図面と照らし合わせます。</p></li>
-        <li><img src="/asbestos/assets/images/articles/thumb-renovation.webp" alt="内装改修のイメージ" width="1200" height="675" loading="lazy" decoding="async"><h3>店舗・テナント</h3><p>店舗の改修や原状回復では、撤去する床・壁・天井を確認します。営業時間と退去日を伺い、売場やバックヤードに入れる時間に合わせて調査日を調整します。</p></li>
-        <li id="factory-survey"><img src="/asbestos/assets/images/articles/inline-factory-inspection.webp" alt="工業施設で設備を点検する様子" width="1200" height="675" loading="lazy" decoding="async"><h3>工場・倉庫</h3><p>工場の設備更新では、配管の保温材など調べる箇所を図面と現場で確認します。生産ラインの停止予定を伺い、設備に近づける時間に合わせて採取の日程をご提案します。</p></li>
-        <li id="school-survey"><img src="/asbestos/assets/images/articles/thumb-school-facility.webp" alt="学校の教室" width="1200" height="675" loading="lazy" decoding="async"><h3>学校・公共施設</h3><p>校舎や体育館の改修では、授業で使う区画と工事区画、休校期間を伺います。</p></li>
-        <li id="hospital-survey"><img src="/asbestos/assets/images/articles/thumb-hospital-asbestos-management.webp" alt="医療施設の改修をイメージした写真" width="1200" height="675" loading="lazy" decoding="async"><h3>病院・クリニック</h3><p>病院の改修や空調更新では、診療を続ける区画と工事区画を確認します。病棟や診察室に立ち入れる時間帯を担当者に伺い、建材を採取する日程を調整します。</p></li>
-        <li><img src="/asbestos/assets/images/articles/thumb-asbestos-chimney-insulation.webp" alt="煙突周辺の断熱材を確認するイメージ" width="1200" height="675" loading="lazy" decoding="async"><h3>煙突・ボイラー室</h3><p>ボイラーや煙突の撤去前に、断熱材・配管の保温材を調べる範囲をご案内します。</p></li>
+        <li><img sizes="(max-width:360px) 50vw, (max-width:640px) 55vw, min(30vw, 350px)" srcset="images/lp-responsive/thumb-detached-house-256.fdb1583b06fc.webp 256w, images/lp-responsive/thumb-detached-house-384.2669e904fe42.webp 384w, /asbestos/assets/images/articles/thumb-detached-house.webp 1200w" src="/asbestos/assets/images/articles/thumb-detached-house.webp" alt="戸建て住宅の調査イメージ" width="1200" height="675" loading="lazy" decoding="async"><h3>戸建て住宅</h3><p>屋根の葺き替えや外壁改修では、屋根材や外壁の仕上塗材を確認します。</p></li>
+        <li><img sizes="(max-width:360px) 50vw, (max-width:640px) 55vw, min(30vw, 350px)" srcset="images/lp-responsive/thumb-condominium-256.40be6c967b67.webp 256w, /asbestos/assets/images/articles/thumb-condominium.webp 1200w" src="/asbestos/assets/images/articles/thumb-condominium.webp" alt="集合住宅の改修を打ち合わせる様子" width="1200" height="675" loading="lazy" decoding="async"><h3>マンション・アパート</h3><p>大規模修繕なら共用部、リフォームなら専有部を中心に工事範囲を確認します。</p></li>
+        <li><img sizes="(max-width:360px) 50vw, (max-width:640px) 55vw, min(30vw, 350px)" srcset="images/lp-responsive/thumb-office-restoration-256.ab2c3fc40d97.webp 256w, /asbestos/assets/images/articles/thumb-office-restoration.webp 1200w" src="/asbestos/assets/images/articles/thumb-office-restoration.webp" alt="事務所の内装のイメージ" width="1200" height="675" loading="lazy" decoding="async"><h3>オフィス</h3><p>間仕切りや天井を撤去する範囲を、内装図面と照らし合わせます。</p></li>
+        <li><img sizes="(max-width:360px) 50vw, (max-width:640px) 55vw, min(30vw, 350px)" srcset="images/lp-responsive/thumb-renovation-256.71273870d3fa.webp 256w, /asbestos/assets/images/articles/thumb-renovation.webp 1200w" src="/asbestos/assets/images/articles/thumb-renovation.webp" alt="内装改修のイメージ" width="1200" height="675" loading="lazy" decoding="async"><h3>店舗・テナント</h3><p>店舗の改修や原状回復では、撤去する床・壁・天井を確認します。営業時間と退去日を伺い、売場やバックヤードに入れる時間に合わせて調査日を調整します。</p></li>
+        <li id="factory-survey"><img sizes="(max-width:360px) 50vw, (max-width:640px) 55vw, min(30vw, 350px)" srcset="images/lp-responsive/inline-factory-inspection-256.e29befb272a8.webp 256w, /asbestos/assets/images/articles/inline-factory-inspection.webp 1400w" src="/asbestos/assets/images/articles/inline-factory-inspection.webp" alt="工業施設で設備を点検する様子" width="1200" height="675" loading="lazy" decoding="async"><h3>工場・倉庫</h3><p>工場の設備更新では、配管の保温材など調べる箇所を図面と現場で確認します。生産ラインの停止予定を伺い、設備に近づける時間に合わせて採取の日程をご提案します。</p></li>
+        <li id="school-survey"><img sizes="(max-width:360px) 50vw, (max-width:640px) 55vw, min(30vw, 350px)" srcset="images/lp-responsive/thumb-school-facility-256.7802356a224c.webp 256w, /asbestos/assets/images/articles/thumb-school-facility.webp 1200w" src="/asbestos/assets/images/articles/thumb-school-facility.webp" alt="学校の教室" width="1200" height="675" loading="lazy" decoding="async"><h3>学校・公共施設</h3><p>校舎や体育館の改修では、授業で使う区画と工事区画、休校期間を伺います。</p></li>
+        <li id="hospital-survey"><img sizes="(max-width:360px) 50vw, (max-width:640px) 55vw, min(30vw, 350px)" srcset="images/lp-responsive/thumb-hospital-asbestos-management-256.76da1c0ccf4b.webp 256w, /asbestos/assets/images/articles/thumb-hospital-asbestos-management.webp 1200w" src="/asbestos/assets/images/articles/thumb-hospital-asbestos-management.webp" alt="医療施設の改修をイメージした写真" width="1200" height="675" loading="lazy" decoding="async"><h3>病院・クリニック</h3><p>病院の改修や空調更新では、診療を続ける区画と工事区画を確認します。病棟や診察室に立ち入れる時間帯を担当者に伺い、建材を採取する日程を調整します。</p></li>
+        <li><img sizes="(max-width:360px) 50vw, (max-width:640px) 55vw, min(30vw, 350px)" srcset="images/lp-responsive/thumb-asbestos-chimney-insulation-256.0e4de07f2500.webp 256w, /asbestos/assets/images/articles/thumb-asbestos-chimney-insulation.webp 1200w" src="/asbestos/assets/images/articles/thumb-asbestos-chimney-insulation.webp" alt="煙突周辺の断熱材を確認するイメージ" width="1200" height="675" loading="lazy" decoding="async"><h3>煙突・ボイラー室</h3><p>ボイラーや煙突の撤去前に、断熱材・配管の保温材を調べる範囲をご案内します。</p></li>
       </ul>
       <p class="source-links"><a class="text-link" href="#contact" data-cta-location="buildings">工事予定の建物について無料で相談する →</a></p>
     </div></section>
@@ -499,10 +500,10 @@
       <div class="visit-heading"><h2 id="flow-title">ご相談から調査・工事までの流れ</h2></div>
       <ol class="step-list">
         <li><img src="images/phone-consultation.webp" alt="電話で相談を受けながらメモを取る担当者" width="960" height="576" loading="lazy" decoding="async"><h3>お問い合わせ</h3><p>お電話かフォームで、建物の場所と工事の予定をお知らせください。</p></li>
-        <li><img src="/asbestos/assets/images/articles/thumb-survey-obligation.webp" alt="建物を確認して見積もりを作る様子" width="1200" height="675" loading="lazy" decoding="async"><h3>無料のお見積もり</h3><p>建物を拝見し、調査箇所・必要な検体数・合計金額をご説明します。</p></li>
-        <li><img src="/asbestos/assets/images/articles/thumb-analysis-methods.webp" alt="検体を扱う分析室" width="1200" height="675" loading="lazy" decoding="async"><h3>採取・分析</h3><p>ご依頼後に必要な箇所を採取します。条件が整えば、訪問当日の採取も可能です。</p></li>
-        <li><img src="/asbestos/assets/images/articles/thumb-report-checklist.webp" alt="調査報告書と図面を確認する様子" width="1200" height="675" loading="lazy" decoding="async"><h3>調査結果のご報告</h3><p>採取箇所と分析結果を報告書でご説明します。調査のみのご依頼はここで完了です。</p></li>
-        <li><img src="/asbestos/assets/images/articles/thumb-asbestos-removal-contractor-selection.webp" alt="工事の手順を相談する様子" width="1200" height="675" loading="lazy" decoding="async"><h3>ご希望に応じて工事へ</h3><p>石綿が見つかった場合は、除去・解体の計画、工事後の確認や処分までご相談いただけます。</p></li>
+        <li><img sizes="(max-width:640px) min(100vw, 470px), (max-width:900px) 38vw, min(24vw, 256px)" srcset="images/lp-responsive/thumb-survey-obligation-256.f0e8957eb4dc.webp 256w, /asbestos/assets/images/articles/thumb-survey-obligation.webp 1200w" src="/asbestos/assets/images/articles/thumb-survey-obligation.webp" alt="建物を確認して見積もりを作る様子" width="1200" height="675" loading="lazy" decoding="async"><h3>無料のお見積もり</h3><p>建物を拝見し、調査箇所・必要な検体数・合計金額をご説明します。</p></li>
+        <li><img sizes="(max-width:640px) min(100vw, 470px), (max-width:900px) 38vw, min(24vw, 256px)" srcset="images/lp-responsive/thumb-analysis-methods-256.24bfdf4a24b7.webp 256w, /asbestos/assets/images/articles/thumb-analysis-methods.webp 1200w" src="/asbestos/assets/images/articles/thumb-analysis-methods.webp" alt="検体を扱う分析室" width="1200" height="675" loading="lazy" decoding="async"><h3>採取・分析</h3><p>ご依頼後に必要な箇所を採取します。条件が整えば、訪問当日の採取も可能です。</p></li>
+        <li><img sizes="(max-width:640px) min(100vw, 470px), (max-width:900px) 38vw, min(24vw, 256px)" srcset="images/lp-responsive/thumb-report-checklist-256.13af149c7a32.webp 256w, /asbestos/assets/images/articles/thumb-report-checklist.webp 1200w" src="/asbestos/assets/images/articles/thumb-report-checklist.webp" alt="調査報告書と図面を確認する様子" width="1200" height="675" loading="lazy" decoding="async"><h3>調査結果のご報告</h3><p>採取箇所と分析結果を報告書でご説明します。調査のみのご依頼はここで完了です。</p></li>
+        <li><img sizes="(max-width:640px) min(100vw, 470px), (max-width:900px) 38vw, min(24vw, 256px)" srcset="images/lp-responsive/thumb-asbestos-removal-contractor-selection-256.6fcd7f776a6b.webp 256w, /asbestos/assets/images/articles/thumb-asbestos-removal-contractor-selection.webp 1200w" src="/asbestos/assets/images/articles/thumb-asbestos-removal-contractor-selection.webp" alt="工事の手順を相談する様子" width="1200" height="675" loading="lazy" decoding="async"><h3>ご希望に応じて工事へ</h3><p>石綿が見つかった場合は、除去・解体の計画、工事後の確認や処分までご相談いただけます。</p></li>
       </ol>
     </div></section>
     <section class="visit-section visit-faq" id="faq" aria-labelledby="faq-title"><div class="visit-wrap faq-layout">
@@ -535,7 +536,7 @@
     <div class="visit-wrap visit-footer-main">
       <div class="visit-footer-brand">
         <a class="visit-footer-logo" href="#top">
-          <img src="images/sakurai-logo-white.webp" alt="" width="1035" height="1332">
+          <img crossorigin="anonymous" src="images/lp-responsive/sakurai-logo-white.ef4d0aaf0b76.webp" alt="" width="1035" height="1332">
           <span><strong>株式会社SAKURAI</strong><small>アスベスト調査・除去・環境配慮工事</small></span>
         </a>
         <p><span>有資格者によるアスベスト調査から、必要に応じた除去・解体工事まで。</span><span>建物の状況に合わせて、法令対応を丁寧にサポートします。</span></p>
@@ -616,7 +617,7 @@
 
 
 
-  <script src="script.js?v=sakurai-contact-20261211"></script>
-  <script src="/lp-analytics.js?v=20261211-1" data-analytics-policy="jp-notice" data-measurement-id="G-2PMJ2J4FD7" defer></script>
+  <script src="script.js?v=lp-speed-20261212" defer></script>
+  <script src="/lp-analytics.js?v=20261211-1" data-analytics-policy="jp-notice" data-measurement-id="G-2PMJ2J4FD7" defer fetchpriority="low"></script>
 </body>
 </html>

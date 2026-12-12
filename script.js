@@ -40,23 +40,37 @@ const portraitLayer = cover.querySelector(".visit-cover-portrait");
 const heroPrices = cover.querySelector(".hero-bottom");
 function alignPortraitWithPrices() {
   const bottomCrop = Math.max(0, portraitLayer.getBoundingClientRect().bottom - heroPrices.getBoundingClientRect().top);
-  portraitLayer.style.setProperty("--portrait-bottom-crop", bottomCrop + "px");
+  const value = bottomCrop + "px";
+  if (portraitLayer.style.getPropertyValue("--portrait-bottom-crop") !== value) {
+    portraitLayer.style.setProperty("--portrait-bottom-crop", value);
+  }
 }
 const heroLayout = new ResizeObserver(alignPortraitWithPrices);
 [cover, heroPrices, cover.querySelector(".visit-cover-copy")].forEach(element => heroLayout.observe(element));
-alignPortraitWithPrices();
 
 function syncDock() {
+  if (window.scrollY <= 0 || formInView || header.classList.contains("is-menu-open")) {
+    if (!dock.hidden) dock.hidden = true;
+    return;
+  }
   const headerBottom = header.getBoundingClientRect().bottom;
-  const pastHero = cover.getBoundingClientRect().bottom <= headerBottom;
+  if (cover.getBoundingClientRect().bottom > headerBottom) {
+    if (!dock.hidden) dock.hidden = true;
+    return;
+  }
   const footerBounds = footerActions?.getBoundingClientRect();
-  const footerContactVisible = footerBounds && footerBounds.top >= headerBottom
+  const footerContactVisible = !!footerBounds && footerBounds.top >= headerBottom
     && footerBounds.bottom <= document.documentElement.clientHeight - dock.offsetHeight;
-  dock.hidden = !pastHero || formInView || footerContactVisible || header.classList.contains("is-menu-open");
+  if (dock.hidden !== footerContactVisible) dock.hidden = footerContactVisible;
 }
+let viewportFrame = 0;
 function onScroll() {
+  viewportFrame = 0;
   header.classList.toggle("is-scrolled", window.scrollY > 40);
   syncDock();
+}
+function scheduleViewportUpdate() {
+  if (!viewportFrame) viewportFrame = requestAnimationFrame(onScroll);
 }
 function measureHeader() {
   const height = header.getBoundingClientRect().height + "px";
@@ -77,11 +91,10 @@ function setMenu(open) {
   syncDock();
 }
 setMenu(false);
-onScroll();
-measureHeader();
+scheduleViewportUpdate();
 new ResizeObserver(measureHeader).observe(header);
-window.addEventListener("scroll", onScroll, {passive: true});
-window.addEventListener("resize", syncDock);
+window.addEventListener("scroll", scheduleViewportUpdate, {passive: true});
+window.addEventListener("resize", scheduleViewportUpdate);
 phoneLayout.addEventListener("change", () => setMenu(false));
 menuButton.addEventListener("click", () => setMenu(!header.classList.contains("is-menu-open")));
 document.addEventListener("click", event => {
@@ -150,25 +163,27 @@ if (caseTrack && caseTrack.children.length > 1) {
   const reducedMotion = window.matchMedia("(prefers-reduced-motion:reduce)");
   let active = 0;
 
-  function distanceFromCenter(slide) {
+  function distanceFromCenter(slide, track) {
     const card = slide.getBoundingClientRect();
-    const track = caseTrack.getBoundingClientRect();
     return card.left + card.width / 2 - track.left - track.width / 2;
   }
-  function syncGallery() {
-    active = slides.reduce((nearest, slide, index) =>
-      Math.abs(distanceFromCenter(slide)) < Math.abs(distanceFromCenter(slides[nearest]))
-        ? index : nearest, 0);
+  function showActiveSlide(index) {
+    active = index;
     previous.disabled = active === 0;
     next.disabled = active === slides.length - 1;
     const title = slides[active].querySelector("h3")?.textContent || "相談例";
     const message = slides.length + "件中" + (active + 1) + "件目、" + title;
     if (status.textContent !== message) status.textContent = message;
   }
+  function syncGallery() {
+    const track = caseTrack.getBoundingClientRect();
+    const distances = slides.map(slide => Math.abs(distanceFromCenter(slide, track)));
+    showActiveSlide(distances.indexOf(Math.min(...distances)));
+  }
   function goTo(index) {
     const slide = slides[Math.max(0, Math.min(slides.length - 1, index))];
     caseTrack.scrollTo({
-      left: caseTrack.scrollLeft + distanceFromCenter(slide),
+      left: caseTrack.scrollLeft + distanceFromCenter(slide, caseTrack.getBoundingClientRect()),
       behavior: reducedMotion.matches ? "instant" : "smooth"
     });
   }
@@ -181,9 +196,14 @@ if (caseTrack && caseTrack.children.length > 1) {
     }
   });
   caseTrack.addEventListener("scroll", syncGallery, {passive: true});
-  new ResizeObserver(syncGallery).observe(caseTrack);
+  const galleryObserver = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    galleryObserver.disconnect();
+    new ResizeObserver(syncGallery).observe(caseTrack);
+  }, { rootMargin: "600px" });
+  galleryObserver.observe(caseTrack);
   controls.hidden = false;
-  syncGallery();
+  showActiveSlide(0);
 }
 
 const consultationContextStorageKey = "ASBESTOS_CONSULTATION_CONTEXT_V1";
