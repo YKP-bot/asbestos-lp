@@ -3086,3 +3086,50 @@ body.is-search-open .article-follow-cta--floating {
     border: 0;
   }
 }
+
+/* Annual grant deadlines in the prefecture and municipality guides. */
+.grant-timing { margin: 14px 0 0; }
+.grant-timing .grant-record { margin: 0 0 14px; font-weight: 600; }
+.grant-timing .grant-next { padding: 15px 18px; background: #fff; border-left: 4px solid #007b75; }
+.grant-timing .grant-next h3 { margin: 0; color: #006b65; font-size: clamp(16px,1.12vw,20px); line-height: 1.55; }
+.grant-timing .grant-next p { margin: 6px 0 0; color: #193852; }
+.grant-timing .grant-next .grant-note { font-size: .93em; color: #526777; }
+.grant-links { display: flex; align-items: baseline; flex-wrap: wrap; gap: 7px 18px; margin: 14px 0 6px; }
+.grant-links a { display: inline; color: #075f62; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; line-height: 1.8; }
+.grant-timing, .grant-timing .grant-links a, .area-subsidy-panel p, .municipality-subsidy :is(li,p,a,aside strong):not(.area-mini-kicker,.grant-note) { font-size: clamp(13px,.9vw,15px); }
+.area-subsidy-panel .grant-links a, .municipality-subsidy .grant-links a { color: #006862; }
+.grant-official { margin-top: 4px; }
+.area-guide-page .grant-directory { padding-block: 20px; }
+.area-guide-page .grant-directory a { color: #006862; font-weight: 700; text-underline-offset: 3px; text-decoration: underline; }
+.grant-period { display: inline-block; margin-left: .9em; color: #426177; font-size: .75em; font-weight: 600; }
+.article-page .grant-guide .article-header h1, .grant-guide .article-body h2, .grant-note, .area-subsidy-panel h2 { text-wrap: balance; }
+.grant-guide .article-title-main, .grant-guide .article-title-detail { display: block; }
+.grant-guide .article-title-divider { display: none; }
+.grant-guide .article-title-detail { margin-top: 4px; font-size: .88em; color: #154a6e; }
+.grant-guide .article-body > section:first-child .article-table { min-width: 0; }
+.grant-guide .article-body > section:first-child .article-table tbody th { width: 25%; }
+.grant-guide .article-body > section:first-child .article-table td:nth-child(2) { width: 28%; }
+@media (max-width: 720px) {
+  .grant-period { display: block; margin: 3px 0 0; }
+  .article-page .grant-guide .article-header h1 { font-size: clamp(16px,5.4vw,27px); }
+  .article-page .grant-guide .article-body > section:first-child h2 { font-size: clamp(16px,5vw,22px); }
+  .grant-guide .article-body > section:first-child .article-table-block > .table-scroll-hint,
+  .grant-guide .article-body > section:first-child .article-table-block > .article-table-scroll-hint { display: none; }
+  .grant-guide .article-body > section:first-child .article-table thead {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+  }
+  .article-page .grant-guide .article-body > section:first-child :is(.article-table,tbody,tbody tr,tbody th:first-child,tbody td:nth-child(n)) {
+    display: block; box-sizing: border-box; width: 100%; min-width: 0; position: static; box-shadow: none; border: 0;
+  }
+  .grant-guide .article-body > section:first-child .article-table tbody th:first-child { padding: 9px 14px; font-size: 14px; }
+  .grant-guide .article-body > section:first-child .article-table tbody td { padding: 9px 14px 0; font-size: 13px; line-height: 1.7; }
+  .grant-guide .article-body > section:first-child .article-table tbody td:last-child { padding-block: 4px 12px; }
+  .grant-guide .article-body > section:first-child .article-table tbody td::before { font-weight: 700; color: #006862; margin-right: .65em; }
+  .grant-guide .article-body > section:first-child .article-table tbody td:nth-child(2)::before { content: '発表・案内'; }
+  .grant-guide .article-body > section:first-child .article-table tbody td:nth-child(3)::before { content: '申込期間'; }
+  .grant-guide .article-body > section:first-child .article-table small { display: inline-block; margin-top: 5px; font-size: 12px; text-wrap: balance; }
+  .grant-timing .grant-next { padding: 13px 14px; }
+  .grant-links { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .grant-links a { padding-block: 4px; }
+  .municipality-subsidy .grant-timing .grant-record, .area-subsidy-panel .grant-timing .grant-record { font-weight: 500; }
+}

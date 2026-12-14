@@ -5,47 +5,351 @@
     <link>https://lp.sakuraigr.co.jp/asbestos/</link>
     <description>アスベスト・事前調査・費用・法令・建材に関する専門情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://lp.sakuraigr.co.jp/asbestos/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>アスベスト除去の費用｜見積もりで確かめる項目</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-cost-estimate/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-cost-estimate/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト除去費用は、建材の種類、施工範囲、養生、運搬・処分などで変わります。見積もりで比較する項目と、工場・店舗などの稼働中の工事で伝えておきたい条件を解説。調査済みの方も、除去工事の無料見積もりを全国からご依頼いただけます。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-cost-estimate.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト調査は何検体必要？｜採取箇所と検体数の決め方</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-sampling-plan/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-sampling-plan/</guid>
+      <title>アスベスト工事の大気濃度測定と漏えい監視｜測定の目的・位置・結果の見方</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-air-monitoring/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-air-monitoring/</guid>
       <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト調査で3か所から採取したら、分析も3検体分？ 採取箇所と検体数の違い、同じ建材として扱える範囲、改修跡や複数の層がある場合の考え方を解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-sampling-plan.webp" medium="image" />
+      <description>アスベスト除去工事の大気濃度測定と漏えい監視を、測定目的・位置・時機、集じん排気装置の点検との違い、1本/L・10本/L等の読み方、異常時対応、発注者が受け取る記録まで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-air-monitoring.webp" medium="image" />
     </item>
     <item>
-      <title>アスベスト調査の費用相場｜1検体の分析料金を5社で比較</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-cost/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-cost/</guid>
+      <title>アスベスト分析機関の選び方｜分析調査者の資格・JIS A 1481・品質管理を確認</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-analysis-lab-selection/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-analysis-lab-selection/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト分析機関を選ぶ際に確認したい分析調査者の資格、JIS A 1481、6種類の石綿、試料管理、報告書、精度管理を解説。見積比較から疑義時の再分析まで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-analysis-lab-selection.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト分析方法の違い｜定性・定量、JIS A 1481、結果報告書の読み方</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-analysis-methods/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-analysis-methods/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>建材中アスベスト分析の定性・定量とJIS A 1481の違いを整理し、6種類、0.1％基準、複層試料、報告書の読み方、判定が食い違う場合の確認手順を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-analysis-methods.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベストと資産除去債務｜調査範囲・除去費見積・会計担当への引継ぎ</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-asset-retirement-obligation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-asset-retirement-obligation/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベストを含む建物・設備の資産除去債務を、義務の有無、対象資産、技術調査、将来除去費、履行時期、割引、見積変更の順に解説。技術部門から会計担当へ渡す証拠と前提を整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-asset-retirement-obligation.webp" medium="image" />
+    </item>
+    <item>
+      <title>築年数で見るアスベスト規制の歴史｜1975年・1995年・2004年・2006年の意味</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-building-age-history/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-building-age-history/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト規制の節目となる1975年、1995年、2004年、2006年を、禁止行為、含有率、対象製品の違いから整理します。築年・着工日・改修履歴・古い報告書を調査計画へ正しく使う方法も解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-building-history.webp" medium="image" />
+    </item>
+    <item>
+      <title>解体工事の発注者が知るべきアスベスト実務｜契約前・着工前・完了時の確認</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-demolition-owner-guide/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-demolition-owner-guide/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>解体工事の発注者が契約前から完了時まで確認するアスベスト対応を実務順に解説します。調査費と工程の見積り、結果報告と作業届出、掲示、変更契約、未知の建材への対応、除去完了資料の受取りまで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-owner-demolition.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト工事の届出一覧｜事前調査結果報告・計画届・作業届・建設リサイクル法</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-filing-deadlines/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-filing-deadlines/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト工事の事前調査結果報告、労基署の計画届・作業届、自治体の特定粉じん届、建設リサイクル法を比較。提出者・期限・窓口を着工から逆算し、提出後の控え・掲示・変更対応まで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-filing-deadlines.webp" medium="image" />
+    </item>
+    <item>
+      <title>外壁の石綿含有仕上塗材｜調査・試料採取・除去工法・廃棄まで</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-finish-coating-material/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-finish-coating-material/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>外壁の石綿含有仕上塗材と下地調整塗材を、層別の事前調査・試料採取から専門業者による施工まで解説。電動工具、剥離剤、高圧水洗の対策、廃水・汚泥・廃棄物管理も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-finish-coating-material.webp" medium="image" />
+    </item>
+    <item>
+      <title>石綿含有ガスケット・パッキンの調査と交換｜配管・ボイラー・設備保全の実務</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-gasket-packing/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-gasket-packing/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>古い配管・ボイラー等の石綿含有ガスケット・パッキンを、設備台帳、交換履歴、工作物の資格要件から調査。専門作業での停止・開放、清掃、廃棄、代替品選定、保全記録まで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-gasket-packing.webp" medium="image" />
+    </item>
+    <item>
+      <title>配管保温材のグローブバッグ工法｜適用条件・作業手順・失敗防止</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-glove-bag-method/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-glove-bag-method/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>石綿含有配管保温材を専門業者が局所除去するグローブバッグ工法を解説。適用条件、気密試験、湿潤化、除去・清掃、HEPA排気、密封・廃棄、破損時の停止判断まで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-glove-bag-method.webp" medium="image" />
+    </item>
+    <item>
+      <title>石綿健康被害救済制度の申請ガイド｜対象疾病・必要書類・労災との違い</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-damage-relief/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-damage-relief/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>石綿健康被害救済制度の指定疾病、療養中の本人・遺族の申請区分、診断書や画像等の必要書類を解説。労災保険との違い、ばく露歴の整理、申請から認定・給付までの流れ、相談先も紹介します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-health-damage-relief.webp" medium="image" />
+    </item>
+    <item>
+      <title>過去にアスベスト作業をした人の健康管理｜健診・健康管理手帳・相談先</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-management-handbook/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-management-handbook/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>過去にアスベスト作業へ従事した人の職歴記録、石綿健康診断、離職後の健康管理手帳を解説。交付要件、申請資料、会社廃業時の職歴確認、症状がある場合の受診、目的別の相談先を整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-health-management-handbook.webp" medium="image" />
+    </item>
+    <item>
+      <title>隠蔽部のアスベスト追加調査｜天井裏・壁内・床下が工事中に現れたときの手順</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-hidden-area-additional-survey/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-hidden-area-additional-survey/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>天井裏・壁内・床下など未確認の隠蔽部が工事中に現れた場合の対応を解説。作業停止と保全、資格者による追加調査、分析、報告・届出・掲示の更新、再開承認まで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-hidden-area-additional-survey.webp" medium="image" />
+    </item>
+    <item>
+      <title>レベル3石綿含有成形板の除去ルール｜原形撤去・湿潤化・隔離養生が必要な場合</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-level-3-removal/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-level-3-removal/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>レベル3石綿含有成形板等の除去ルールを専門工事の実務として解説。事前調査、原形撤去、湿潤化、隔離養生が必要な例、保護具、清掃、廃棄物処理、完了記録まで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-level-3-removal.webp" medium="image" />
+    </item>
+    <item>
+      <title>石綿含有建材データベースの使い方｜メーカー・商品名・製造時期から調べる手順</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-material-database-guide/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-material-database-guide/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>石綿含有建材データベースをメーカー、商品名、型番、製造時期、施工部位から検索する手順を解説。検索結果の照合、該当なしの扱い、分析・含有みなしへの切替、報告書への記録まで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-material-database-guide.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト除去工事の負圧隔離と集じん・排気装置｜設計・点検・異常対応</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-negative-pressure-exhaust/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-negative-pressure-exhaust/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト除去工事の負圧隔離と集じん・排気装置を専門工事の管理者・発注者向けに解説。装置容量、給排気、気密・気流試験、漏えい確認、セキュリティゾーン、異常時の停止判断を整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-negative-pressure-exhaust.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト事前調査をしないとどうなる？書類送検された公式事例と石綿則第3条</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-no-pre-survey-referral-cases/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-no-pre-survey-referral-cases/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト事前調査の未実施で書類送検された東京・鹿児島の公式事例を基に、石綿則第3条の調査順序、結果報告・各種届出との違い、書類送検と有罪判決の違い、着工前の再発防止策を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-pre-survey-omission-case.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト調査に必要な期間｜着工から逆算する工程表と遅延防止</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-project-schedule/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-project-schedule/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト事前調査に必要な期間を、資料収集、現地調査、分析、報告書、工事計画、届出に分け、着工日から逆算する工程表を解説します。含有判明時に増える工程、遅延原因、短納期でも省けない確認も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-project-schedule.webp" medium="image" />
+    </item>
+    <item>
+      <title>不動産売買・賃貸とアスベスト調査｜重要事項説明・資料引継ぎ・改修履歴</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-real-estate-transaction/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-real-estate-transaction/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>不動産売買・賃貸で確認するアスベスト調査記録、重要事項説明、改修履歴、契約条件を解説。記録なしと非含有の違い、任意調査・工事前調査、共用部、引渡後の台帳管理まで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-real-estate-transaction.webp" medium="image" />
+    </item>
+    <item>
+      <title>石綿飛散で作業停止命令が出た公式事例｜茶石綿露出から命令解除まで</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-release-administrative-order-case/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-release-administrative-order-case/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>茶石綿吹付け材の露出・落下で行政命令が出た公式事例を基に、作業停止、隔離・固化、敷地境界150本/Lの読み方、再処分、命令解除までの時系列と、現行制度での再発防止策を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-administrative-order-case.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト除去後の完了確認｜取り残し・清掃・隔離解除・発注者報告</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-completion-inspection/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-completion-inspection/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト除去後の完了確認を、施工範囲との照合、取り残し確認、仕上清掃、工具除染、廃棄物梱包、隔離解除の順に解説。発注者が受け取る写真・点検記録・完了報告書も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-completion-inspection.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト除去業者の選び方｜施工計画・隔離管理・完了記録の確認項目</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-contractor-selection/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-contractor-selection/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト除去業者を選ぶ際の資格・教育・許可、施工計画、隔離・保護具、下請体制、廃棄物処理を解説。見積前から完了時まで、発注者が確認すべき書類と記録を整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-contractor-selection.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト除去・封じ込め・囲い込みの違い｜建材・劣化状態・工事条件で選ぶ</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-method-comparison/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-method-comparison/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト対策の除去、封じ込め、囲い込みについて、対象建材、劣化状態、工事目的、関係法令、施工中の飛散防止、完了確認、施工後の維持管理を比較。発注者が専門業者と工法を選ぶ際の確認点を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-removal-methods.webp" medium="image" />
+    </item>
+    <item>
+      <title>石綿除去の計画届・隔離・集じん排気を怠った疑いの送検事例｜元請と下請の役割</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-plan-containment-referral/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-plan-containment-referral/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>吹付け石綿除去で計画届、隔離、負圧、集じん・排気が問題とされた東京・鹿児島の書類送検事例を基に、14日前ルール、元請・下請・作業主任者の役割、着工を止める判断と監査記録を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-violation-case.webp" medium="image" />
+    </item>
+    <item>
+      <title>石綿事前調査結果報告システムの使い方｜対象工事・GビズID・入力・訂正</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-reporting-system-guide/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-reporting-system-guide/</guid>
+      <pubDate>Sun, 12 Jul 2026 00:00:00 GMT</pubDate>
+      <description>石綿事前調査結果報告システムについて、報告対象となる80㎡・税込100万円の基準、GビズIDの準備、入力・送信前の確認、一括申請、訂正・変更・取下げ、報告後の掲示と保存まで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-reporting-system.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト作業の呼吸用保護具・保護衣｜選定・装着確認・脱衣手順</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-respiratory-protection/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-respiratory-protection/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト調査・成形板作業・隔離内除去で用いる呼吸用保護具と保護衣を解説。全面形・半面形、PAPR、フィット確認、テープ固定、バディチェック、脱衣、記録を作業別に整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-respiratory-protection.webp" medium="image" />
+    </item>
+    <item>
+      <title>スレート屋根・外壁サイディングのアスベスト調査｜葺き替え・塗装・太陽光工事</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-roof-slate-solar-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-roof-slate-solar-renovation/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>スレート屋根・外壁サイディングのアスベスト調査を、葺き替え、カバー工法、塗装・洗浄、太陽光パネル設置ごとに解説。対象建材、原形撤去、穿孔、廃棄、残置後の台帳管理を整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-roof-slate-solar-renovation.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト工事の掲示・備付け・近隣周知｜記載事項と説明資料の作り方</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-site-signage-risk-communication/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-site-signage-risk-communication/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト工事で必要な事前調査結果の掲示、現場備付け、作業表示、近隣周知を解説。A3標識の記載事項・設置場所、説明資料、問い合わせ対応、変更時の更新記録まで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-site-signage-risk-communication.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト調査・除去の補助金｜2027年版 募集時期と申請の流れ</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-subsidy-guide/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-subsidy-guide/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト調査や除去の補助金はいつから申し込める？2026年度の上限額や受付期間、過去の募集発表日から、2027年度に向けて確認したい時期と申請の手順を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-subsidy-guide.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト調査の流れ完全ガイド｜相談・書面調査・採取・分析・報告書まで</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-flow/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-flow/</guid>
       <pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベストの分析費用はいくら？ 1検体あたりの公開料金を5社で比較。当ナビの事前調査は税込12,000円〜、定性分析は別料金で1検体税込13,000〜22,000円です。見積もりの内訳も確認できます。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-survey-cost.webp" medium="image" />
+      <description>アスベスト事前調査を工事範囲の確定、書面調査、現地目視、試料分析、総合判定、発注者説明、行政報告まで9工程で整理。各工程の必要資料、担当者、成果物、完了条件と施工への引継ぎを解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-survey-flow.webp" medium="image" />
     </item>
     <item>
-      <title>石綿作業主任者はいつ必要？｜選任する作業と事前調査者の違い</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-work-supervisor/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-work-supervisor/</guid>
+      <title>工作物石綿事前調査者とは？｜2027年の工事で確認する対象設備と資格</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-work-structure-surveyor-2026/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-work-structure-surveyor-2026/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>石綿を扱う作業では、どんなときに作業主任者を選任するのか。必要な技能講習、作業方法の決定や現場の指揮などの職務、工事前に建材を調べる事前調査者との違いを整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-work-supervisor.webp" medium="image" />
+      <description>工作物石綿事前調査者の役割と、2026年1月から資格者調査が必要な設備・作業を解説。特定工作物17種類、建築物との境界、資格区分、発注前の確認事項まで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-work-structure-surveyor-2026.webp" medium="image" />
     </item>
     <item>
-      <title>大阪市のアスベスト調査・届出｜24区の窓口と測定が必要な工事</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/osaka-city-asbestos-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/osaka-city-asbestos-renovation/</guid>
+      <title>石綿作業者の健康診断と記録｜40年保存・離職後管理の実務</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-worker-health-records/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-worker-health-records/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>石綿作業者に必要な6か月以内ごとの健康診断、月次作業記録、40年保存の起算日を解説。工事記録・特別教育の3年保存、離職後の健康管理手帳との違い、元請と雇用事業者の記録連携も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-worker-health-records.webp" medium="image" />
+    </item>
+    <item>
+      <title>千葉市のアスベスト調査・除去手続き｜四方向測定・完了報告と2027年度の補助に向けた準備</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/chiba-city-asbestos-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/chiba-city-asbestos-renovation/</guid>
       <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>大阪市で解体・改修する際の石綿の届出先を、工事場所の区から確認できます。外壁の仕上塗材や成形板の届出、吹付け材などの除去で敷地境界の測定が必要になる条件も解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-osaka.webp" medium="image" />
+      <description>千葉市のアスベスト工事の届出、四方向の濃度測定、完了後の報告を解説します。2026年度の補助対象と上限額、2027年度の募集に向けて市の案内を確認する時期も紹介します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-chiba.webp" medium="image" />
+    </item>
+    <item>
+      <title>工場・倉庫のアスベスト調査｜工作物・設備・建築物を分ける実務ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/factory-equipment-asbestos/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/factory-equipment-asbestos/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>工場・倉庫のアスベスト事前調査を、建築物・工作物・機械部品の区分、2026年施行の資格要件、設備停止、配管保温材・ガスケットの採取、台帳と施工への引継ぎまで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-factory-equipment.webp" medium="image" />
+    </item>
+    <item>
+      <title>病院・介護施設のアスベスト調査｜稼働中工事・患者動線・再開確認</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/hospital-asbestos-management/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/hospital-asbestos-management/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>病院・介護施設を稼働しながら行うアスベスト調査・改修を解説。建材台帳、患者・職員動線、設備停止、感染対策との調整、工区分け、工事中の監視、復旧後の再開確認を整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-hospital-asbestos-management.webp" medium="image" />
+    </item>
+    <item>
+      <title>川崎市のアスベスト調査・除去手続き｜市条例の届出・濃度測定・完了報告</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/kawasaki-asbestos-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/kawasaki-asbestos-renovation/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>川崎市のアスベスト事前調査と、市条例の石綿排出等作業実施届、住民周知、濃度測定計画・結果報告を解説。対象建材・規模による書類の違い、作業後30日以内の完了報告、事前相談も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-kawasaki-asbestos-renovation.webp" medium="image" />
+    </item>
+    <item>
+      <title>店舗・オフィス原状回復のアスベスト調査｜短工期でも漏らさない確認手順</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/office-store-restoration-asbestos/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/office-store-restoration-asbestos/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>店舗・オフィス原状回復のアスベスト調査手順を、内装解体・設備撤去の対象建材、貸主・借主・管理会社の役割、隠蔽部、短工期の追加調査・停止ルール、完了後の資料引継ぎまで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-office-restoration.webp" medium="image" />
+    </item>
+    <item>
+      <title>さいたま市のアスベスト調査・除去手続き｜濃度測定計画・近隣周知・30日完了報告</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/saitama-city-asbestos-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/saitama-city-asbestos-renovation/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>さいたま市のアスベスト手続きを、市条例の濃度測定計画と14日前届、50㎡以上で変わる測定地点、全解体等工事の近隣周知、1本/L・10本/Lの扱い、作業後30日以内の完了報告まで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-saitama.webp" medium="image" />
+    </item>
+    <item>
+      <title>札幌市のアスベスト調査・除去手続き｜完了届・市条例と2027年度の補助の確認時期</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/sapporo-asbestos-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/sapporo-asbestos-renovation/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>札幌市のアスベスト調査と工事の届出、完了報告を解説。2026年度の無料分析調査・除去等工事の申込期間と、2027年度の募集に備えて確認しておくことを紹介します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-sapporo-asbestos-renovation.webp" medium="image" />
+    </item>
+    <item>
+      <title>エアコン・配線・配管・壁紙の小規模工事にもアスベスト調査は必要？</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/small-renovation-asbestos/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/small-renovation-asbestos/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>エアコン穴あけ、配線・配管、アンカー、壁紙、床、塗装など小規模工事のアスベスト事前調査を解説。対象部位、書面・目視・分析、100万円の報告基準、見積、未調査材発見時の対応を整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-small-renovation-asbestos.webp" medium="image" />
+    </item>
+    <item>
+      <title>東京都環境確保条例のアスベスト実務｜15㎡・500㎡の計画届と四方向測定</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/tokyo-asbestos-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/tokyo-asbestos-renovation/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>東京都環境確保条例のアスベスト手続きを、吹付け石綿15㎡・建築物等500㎡の計画届、敷地境界四方向の工事前・中・後測定、2,000㎡による窓口分岐、区市別の完了報告まで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-tokyo.webp" medium="image" />
+    </item>
+    <item>
+      <title>隔離なし・集じん装置の目詰まり・天窓開放｜石綿除去で停止命令と送検に至った公式事例</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/tomakomai-asbestos-removal-stop-order-case/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/tomakomai-asbestos-removal-stop-order-case/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>苫小牧市の旧大型商業施設解体で公表された事例を基に、隔離なし、集じん・排気装置の目詰まり、天窓開放、石綿付着がれき、停止命令から書類送検までの経過と再発防止の確認項目を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-tomakomai-asbestos-stop-order.webp" medium="image" />
+    </item>
+    <item>
+      <title>横浜市のアスベスト調査・除去手続き｜7日前届・濃度測定・30日以内の完了届</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/yokohama-asbestos-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/yokohama-asbestos-renovation/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>横浜市条例の石綿排出作業を、開始7日前の届出、作業3日前までの掲示、濃度測定と1本/L超過時の連絡、作業後30日以内の完了届、県制度・市補助との違いまで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-yokohama.webp" medium="image" />
     </item>
     <item>
       <title>愛知県のアスベスト調査・届出ガイド</title>
@@ -2896,12 +3200,44 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
-      <title>アスベスト調査・除去の補助金まとめ【2026年版】対象・補助額・申請前の注意点</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-subsidy-guide/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-subsidy-guide/</guid>
+      <title>アスベスト除去の費用｜見積もりで確かめる項目</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-cost-estimate/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-cost-estimate/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベストの含有分析・除去・封じ込め・囲い込みに使える自治体補助金を、対象建材、補助率・上限、2026年度の制度例で比較し、着手前申請の手順と対象外になりやすい条件を解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-subsidy-guide.webp" medium="image" />
+      <description>アスベスト除去費用は、建材の種類、施工範囲、養生、運搬・処分などで変わります。見積もりで比較する項目と、工場・店舗などの稼働中の工事で伝えておきたい条件を解説。調査済みの方も、除去工事の無料見積もりを全国からご依頼いただけます。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-cost-estimate.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト調査は何検体必要？｜採取箇所と検体数の決め方</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-sampling-plan/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-sampling-plan/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト調査で3か所から採取したら、分析も3検体分？ 採取箇所と検体数の違い、同じ建材として扱える範囲、改修跡や複数の層がある場合の考え方を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-sampling-plan.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト調査の費用相場｜1検体の分析料金を5社で比較</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-cost/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-cost/</guid>
+      <pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベストの分析費用はいくら？ 1検体あたりの公開料金を5社で比較。当ナビの事前調査は税込12,000円〜、定性分析は別料金で1検体税込13,000〜22,000円です。見積もりの内訳も確認できます。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-survey-cost.webp" medium="image" />
+    </item>
+    <item>
+      <title>石綿作業主任者はいつ必要？｜選任する作業と事前調査者の違い</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-work-supervisor/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-work-supervisor/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>石綿を扱う作業では、どんなときに作業主任者を選任するのか。必要な技能講習、作業方法の決定や現場の指揮などの職務、工事前に建材を調べる事前調査者との違いを整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-work-supervisor.webp" medium="image" />
+    </item>
+    <item>
+      <title>大阪市のアスベスト調査・届出｜24区の窓口と測定が必要な工事</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/osaka-city-asbestos-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/osaka-city-asbestos-renovation/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>大阪市で解体・改修する際の石綿の届出先を、工事場所の区から確認できます。外壁の仕上塗材や成形板の届出、吹付け材などの除去で敷地境界の測定が必要になる条件も解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-osaka.webp" medium="image" />
     </item>
     <item>
       <title>アスベスト事前調査はいつ必要？対象工事・報告基準・発注者の確認事項</title>
@@ -2920,60 +3256,12 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-waste-disposal.webp" medium="image" />
     </item>
     <item>
-      <title>アスベスト調査に必要な期間｜着工から逆算する工程表と遅延防止</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-project-schedule/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-project-schedule/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト事前調査に必要な期間を、資料収集、現地調査、分析、報告書、工事計画、届出に分け、着工日から逆算する工程表を解説します。含有判明時に増える工程、遅延原因、短納期でも省けない確認も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-project-schedule.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト工事の大気濃度測定と漏えい監視｜測定の目的・位置・結果の見方</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-air-monitoring/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-air-monitoring/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト除去工事の大気濃度測定と漏えい監視を、測定目的・位置・時機、集じん排気装置の点検との違い、1本/L・10本/L等の読み方、異常時対応、発注者が受け取る記録まで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-air-monitoring.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト分析機関の選び方｜分析調査者の資格・JIS A 1481・品質管理を確認</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-analysis-lab-selection/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-analysis-lab-selection/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト分析機関を選ぶ際に確認したい分析調査者の資格、JIS A 1481、6種類の石綿、試料管理、報告書、精度管理を解説。見積比較から疑義時の再分析まで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-analysis-lab-selection.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト分析方法の違い｜定性・定量、JIS A 1481、結果報告書の読み方</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-analysis-methods/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-analysis-methods/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>建材中アスベスト分析の定性・定量とJIS A 1481の違いを整理し、6種類、0.1％基準、複層試料、報告書の読み方、判定が食い違う場合の確認手順を解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-analysis-methods.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベストと資産除去債務｜調査範囲・除去費見積・会計担当への引継ぎ</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-asset-retirement-obligation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-asset-retirement-obligation/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベストを含む建物・設備の資産除去債務を、義務の有無、対象資産、技術調査、将来除去費、履行時期、割引、見積変更の順に解説。技術部門から会計担当へ渡す証拠と前提を整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-asset-retirement-obligation.webp" medium="image" />
-    </item>
-    <item>
       <title>アスベストとは？6種類・健康影響・調査が必要な理由をわかりやすく解説</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-basics/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-basics/</guid>
       <pubDate>Sat, 25 Jul 2026 00:00:00 GMT</pubDate>
       <description>アスベストとは何か、規制対象となる6種類、使われた代表的な建材、飛散と吸入による健康影響を図解付きで解説します。見た目だけで判定できない理由、解体・改修前に事前調査が必要な理由も初心者向けに紹介します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-basics.webp" medium="image" />
-    </item>
-    <item>
-      <title>築年数で見るアスベスト規制の歴史｜1975年・1995年・2004年・2006年の意味</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-building-age-history/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-building-age-history/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト規制の節目となる1975年、1995年、2004年、2006年を、禁止行為、含有率、対象製品の違いから整理します。築年・着工日・改修履歴・古い報告書を調査計画へ正しく使う方法も解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-building-history.webp" medium="image" />
     </item>
     <item>
       <title>建築物石綿含有建材調査者の資格｜3区分の範囲と依頼時の確認</title>
@@ -3008,84 +3296,12 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-contractor.webp" medium="image" />
     </item>
     <item>
-      <title>解体工事の発注者が知るべきアスベスト実務｜契約前・着工前・完了時の確認</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-demolition-owner-guide/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-demolition-owner-guide/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>解体工事の発注者が契約前から完了時まで確認するアスベスト対応を実務順に解説します。調査費と工程の見積り、結果報告と作業届出、掲示、変更契約、未知の建材への対応、除去完了資料の受取りまで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-owner-demolition.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト工事の届出一覧｜事前調査結果報告・計画届・作業届・建設リサイクル法</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-filing-deadlines/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-filing-deadlines/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト工事の事前調査結果報告、労基署の計画届・作業届、自治体の特定粉じん届、建設リサイクル法を比較。提出者・期限・窓口を着工から逆算し、提出後の控え・掲示・変更対応まで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-filing-deadlines.webp" medium="image" />
-    </item>
-    <item>
-      <title>外壁の石綿含有仕上塗材｜調査・試料採取・除去工法・廃棄まで</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-finish-coating-material/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-finish-coating-material/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>外壁の石綿含有仕上塗材と下地調整塗材を、層別の事前調査・試料採取から専門業者による施工まで解説。電動工具、剥離剤、高圧水洗の対策、廃水・汚泥・廃棄物管理も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-finish-coating-material.webp" medium="image" />
-    </item>
-    <item>
-      <title>石綿含有ガスケット・パッキンの調査と交換｜配管・ボイラー・設備保全の実務</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-gasket-packing/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-gasket-packing/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>古い配管・ボイラー等の石綿含有ガスケット・パッキンを、設備台帳、交換履歴、工作物の資格要件から調査。専門作業での停止・開放、清掃、廃棄、代替品選定、保全記録まで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-gasket-packing.webp" medium="image" />
-    </item>
-    <item>
-      <title>配管保温材のグローブバッグ工法｜適用条件・作業手順・失敗防止</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-glove-bag-method/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-glove-bag-method/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>石綿含有配管保温材を専門業者が局所除去するグローブバッグ工法を解説。適用条件、気密試験、湿潤化、除去・清掃、HEPA排気、密封・廃棄、破損時の停止判断まで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-glove-bag-method.webp" medium="image" />
-    </item>
-    <item>
-      <title>石綿健康被害救済制度の申請ガイド｜対象疾病・必要書類・労災との違い</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-damage-relief/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-damage-relief/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>石綿健康被害救済制度の指定疾病、療養中の本人・遺族の申請区分、診断書や画像等の必要書類を解説。労災保険との違い、ばく露歴の整理、申請から認定・給付までの流れ、相談先も紹介します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-health-damage-relief.webp" medium="image" />
-    </item>
-    <item>
-      <title>過去にアスベスト作業をした人の健康管理｜健診・健康管理手帳・相談先</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-management-handbook/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-management-handbook/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>過去にアスベスト作業へ従事した人の職歴記録、石綿健康診断、離職後の健康管理手帳を解説。交付要件、申請資料、会社廃業時の職歴確認、症状がある場合の受診、目的別の相談先を整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-health-management-handbook.webp" medium="image" />
-    </item>
-    <item>
       <title>アスベストの健康影響を正しく理解する｜ばく露・潜伏期間・相談先の考え方</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-risk-basics/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-risk-basics/</guid>
       <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
       <description>アスベストの健康影響について、建材の存在と吸入ばく露の違い、関連疾患、長い潜伏期間、喫煙との関係を解説します。過去の作業歴の残し方、症状や心配がある場合の受診、健診・健康管理手帳・救済制度の相談先も整理します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-health-risk.webp" medium="image" />
-    </item>
-    <item>
-      <title>隠蔽部のアスベスト追加調査｜天井裏・壁内・床下が工事中に現れたときの手順</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-hidden-area-additional-survey/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-hidden-area-additional-survey/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>天井裏・壁内・床下など未確認の隠蔽部が工事中に現れた場合の対応を解説。作業停止と保全、資格者による追加調査、分析、報告・届出・掲示の更新、再開承認まで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-hidden-area-additional-survey.webp" medium="image" />
-    </item>
-    <item>
-      <title>レベル3石綿含有成形板の除去ルール｜原形撤去・湿潤化・隔離養生が必要な場合</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-level-3-removal/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-level-3-removal/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>レベル3石綿含有成形板等の除去ルールを専門工事の実務として解説。事前調査、原形撤去、湿潤化、隔離養生が必要な例、保護具、清掃、廃棄物処理、完了記録まで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-level-3-removal.webp" medium="image" />
     </item>
     <item>
       <title>アスベスト含有建材の維持管理｜工事をしない期間の点検・台帳・劣化対応</title>
@@ -3096,124 +3312,12 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-maintenance-management.webp" medium="image" />
     </item>
     <item>
-      <title>石綿含有建材データベースの使い方｜メーカー・商品名・製造時期から調べる手順</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-material-database-guide/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-material-database-guide/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>石綿含有建材データベースをメーカー、商品名、型番、製造時期、施工部位から検索する手順を解説。検索結果の照合、該当なしの扱い、分析・含有みなしへの切替、報告書への記録まで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-material-database-guide.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト除去工事の負圧隔離と集じん・排気装置｜設計・点検・異常対応</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-negative-pressure-exhaust/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-negative-pressure-exhaust/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト除去工事の負圧隔離と集じん・排気装置を専門工事の管理者・発注者向けに解説。装置容量、給排気、気密・気流試験、漏えい確認、セキュリティゾーン、異常時の停止判断を整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-negative-pressure-exhaust.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト事前調査をしないとどうなる？書類送検された公式事例と石綿則第3条</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-no-pre-survey-referral-cases/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-no-pre-survey-referral-cases/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト事前調査の未実施で書類送検された東京・鹿児島の公式事例を基に、石綿則第3条の調査順序、結果報告・各種届出との違い、書類送検と有罪判決の違い、着工前の再発防止策を解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-pre-survey-omission-case.webp" medium="image" />
-    </item>
-    <item>
-      <title>不動産売買・賃貸とアスベスト調査｜重要事項説明・資料引継ぎ・改修履歴</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-real-estate-transaction/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-real-estate-transaction/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>不動産売買・賃貸で確認するアスベスト調査記録、重要事項説明、改修履歴、契約条件を解説。記録なしと非含有の違い、任意調査・工事前調査、共用部、引渡後の台帳管理まで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-real-estate-transaction.webp" medium="image" />
-    </item>
-    <item>
-      <title>石綿飛散で作業停止命令が出た公式事例｜茶石綿露出から命令解除まで</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-release-administrative-order-case/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-release-administrative-order-case/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>茶石綿吹付け材の露出・落下で行政命令が出た公式事例を基に、作業停止、隔離・固化、敷地境界150本/Lの読み方、再処分、命令解除までの時系列と、現行制度での再発防止策を解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-administrative-order-case.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト除去後の完了確認｜取り残し・清掃・隔離解除・発注者報告</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-completion-inspection/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-completion-inspection/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト除去後の完了確認を、施工範囲との照合、取り残し確認、仕上清掃、工具除染、廃棄物梱包、隔離解除の順に解説。発注者が受け取る写真・点検記録・完了報告書も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-completion-inspection.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト除去業者の選び方｜施工計画・隔離管理・完了記録の確認項目</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-contractor-selection/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-contractor-selection/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト除去業者を選ぶ際の資格・教育・許可、施工計画、隔離・保護具、下請体制、廃棄物処理を解説。見積前から完了時まで、発注者が確認すべき書類と記録を整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-contractor-selection.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト除去・封じ込め・囲い込みの違い｜建材・劣化状態・工事条件で選ぶ</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-method-comparison/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-method-comparison/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト対策の除去、封じ込め、囲い込みについて、対象建材、劣化状態、工事目的、関係法令、施工中の飛散防止、完了確認、施工後の維持管理を比較。発注者が専門業者と工法を選ぶ際の確認点を解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-removal-methods.webp" medium="image" />
-    </item>
-    <item>
-      <title>石綿除去の計画届・隔離・集じん排気を怠った疑いの送検事例｜元請と下請の役割</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-plan-containment-referral/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-plan-containment-referral/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>吹付け石綿除去で計画届、隔離、負圧、集じん・排気が問題とされた東京・鹿児島の書類送検事例を基に、14日前ルール、元請・下請・作業主任者の役割、着工を止める判断と監査記録を解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-violation-case.webp" medium="image" />
-    </item>
-    <item>
-      <title>石綿事前調査結果報告システムの使い方｜対象工事・GビズID・入力・訂正</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-reporting-system-guide/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-reporting-system-guide/</guid>
-      <pubDate>Sun, 12 Jul 2026 00:00:00 GMT</pubDate>
-      <description>石綿事前調査結果報告システムについて、報告対象となる80㎡・税込100万円の基準、GビズIDの準備、入力・送信前の確認、一括申請、訂正・変更・取下げ、報告後の掲示と保存まで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-reporting-system.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト作業の呼吸用保護具・保護衣｜選定・装着確認・脱衣手順</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-respiratory-protection/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-respiratory-protection/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト調査・成形板作業・隔離内除去で用いる呼吸用保護具と保護衣を解説。全面形・半面形、PAPR、フィット確認、テープ固定、バディチェック、脱衣、記録を作業別に整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-respiratory-protection.webp" medium="image" />
-    </item>
-    <item>
-      <title>スレート屋根・外壁サイディングのアスベスト調査｜葺き替え・塗装・太陽光工事</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-roof-slate-solar-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-roof-slate-solar-renovation/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>スレート屋根・外壁サイディングのアスベスト調査を、葺き替え、カバー工法、塗装・洗浄、太陽光パネル設置ごとに解説。対象建材、原形撤去、穿孔、廃棄、残置後の台帳管理を整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-roof-slate-solar-renovation.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト工事の掲示・備付け・近隣周知｜記載事項と説明資料の作り方</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-site-signage-risk-communication/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-site-signage-risk-communication/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト工事で必要な事前調査結果の掲示、現場備付け、作業表示、近隣周知を解説。A3標識の記載事項・設置場所、説明資料、問い合わせ対応、変更時の更新記録まで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-site-signage-risk-communication.webp" medium="image" />
-    </item>
-    <item>
       <title>石綿特別教育とは？対象者・4.5時間の科目・記録保存を解説</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-special-education/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-special-education/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>石綿特別教育の対象業務、現行5科目と計4.5時間、科目省略の条件、3年間の記録保存を解説。外部講習と社内教育の使い分け、元請・下請の役割、就業前の現場固有教育も整理します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-special-education.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト調査の流れ完全ガイド｜相談・書面調査・採取・分析・報告書まで</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-flow/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-flow/</guid>
-      <pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト事前調査を工事範囲の確定、書面調査、現地目視、試料分析、総合判定、発注者説明、行政報告まで9工程で整理。各工程の必要資料、担当者、成果物、完了条件と施工への引継ぎを解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-survey-flow.webp" medium="image" />
     </item>
     <item>
       <title>アスベスト調査報告書の見方｜発注者・施工者が確認する7項目と不備例</title>
@@ -3230,30 +3334,6 @@
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>ひる石・バーミキュライト・パーライト吹付け材とアスベストの関係を解説。外観だけで断定できない理由、試料採取・分析の注意、維持管理、改修・除去時の専門的な飛散防止措置を整理します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-vermiculite-perlite.webp" medium="image" />
-    </item>
-    <item>
-      <title>工作物石綿事前調査者とは？2026年の対象設備と資格の選び方</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-work-structure-surveyor-2026/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-work-structure-surveyor-2026/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>工作物石綿事前調査者の役割と、2026年1月から資格者調査が必要な設備・作業を解説。特定工作物17種類、建築物との境界、資格区分、発注前の確認事項まで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-work-structure-surveyor-2026.webp" medium="image" />
-    </item>
-    <item>
-      <title>石綿作業者の健康診断と記録｜40年保存・離職後管理の実務</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-worker-health-records/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-worker-health-records/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>石綿作業者に必要な6か月以内ごとの健康診断、月次作業記録、40年保存の起算日を解説。工事記録・特別教育の3年保存、離職後の健康管理手帳との違い、元請と雇用事業者の記録連携も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-worker-health-records.webp" medium="image" />
-    </item>
-    <item>
-      <title>千葉市のアスベスト調査・除去手続き｜四方向測定・完了後報告・令和8年度補助</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/chiba-city-asbestos-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/chiba-city-asbestos-renovation/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>千葉市のアスベスト手続きを、市環境規制課への14日前届、作業前・中・後の敷地境界四方向測定、排気口・前室の確認、完了後の写真・測定結果報告、令和8年度補助まで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-chiba.webp" medium="image" />
     </item>
     <item>
       <title>マンションのアスベスト調査｜専有部・共用部・大規模修繕の進め方</title>
@@ -3280,38 +3360,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-disaster-asbestos.webp" medium="image" />
     </item>
     <item>
-      <title>工場・倉庫のアスベスト調査｜工作物・設備・建築物を分ける実務ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/factory-equipment-asbestos/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/factory-equipment-asbestos/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>工場・倉庫のアスベスト事前調査を、建築物・工作物・機械部品の区分、2026年施行の資格要件、設備停止、配管保温材・ガスケットの採取、台帳と施工への引継ぎまで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-factory-equipment.webp" medium="image" />
-    </item>
-    <item>
-      <title>病院・介護施設のアスベスト調査｜稼働中工事・患者動線・再開確認</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/hospital-asbestos-management/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/hospital-asbestos-management/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>病院・介護施設を稼働しながら行うアスベスト調査・改修を解説。建材台帳、患者・職員動線、設備停止、感染対策との調整、工区分け、工事中の監視、復旧後の再開確認を整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-hospital-asbestos-management.webp" medium="image" />
-    </item>
-    <item>
-      <title>川崎市のアスベスト調査・除去手続き｜市条例の届出・濃度測定・完了報告</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/kawasaki-asbestos-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/kawasaki-asbestos-renovation/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>川崎市のアスベスト事前調査と、市条例の石綿排出等作業実施届、住民周知、濃度測定計画・結果報告を解説。対象建材・規模による書類の違い、作業後30日以内の完了報告、事前相談も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-kawasaki-asbestos-renovation.webp" medium="image" />
-    </item>
-    <item>
-      <title>店舗・オフィス原状回復のアスベスト調査｜短工期でも漏らさない確認手順</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/office-store-restoration-asbestos/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/office-store-restoration-asbestos/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>店舗・オフィス原状回復のアスベスト調査手順を、内装解体・設備撤去の対象建材、貸主・借主・管理会社の役割、隠蔽部、短工期の追加調査・停止ルール、完了後の資料引継ぎまで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-office-restoration.webp" medium="image" />
-    </item>
-    <item>
       <title>リフォーム・設備改修のアスベスト調査｜工事別の対象建材と見落とし防止</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/column/renovation-asbestos-survey/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/renovation-asbestos-survey/</guid>
@@ -3320,60 +3368,12 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-renovation.webp" medium="image" />
     </item>
     <item>
-      <title>さいたま市のアスベスト調査・除去手続き｜濃度測定計画・近隣周知・30日完了報告</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/saitama-city-asbestos-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/saitama-city-asbestos-renovation/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>さいたま市のアスベスト手続きを、市条例の濃度測定計画と14日前届、50㎡以上で変わる測定地点、全解体等工事の近隣周知、1本/L・10本/Lの扱い、作業後30日以内の完了報告まで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-saitama.webp" medium="image" />
-    </item>
-    <item>
-      <title>札幌市のアスベスト調査・除去手続き｜完了届・市条例・2026年度補助</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/sapporo-asbestos-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/sapporo-asbestos-renovation/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>札幌市のアスベスト事前調査、14日前の実施届、作業後60日以内の市条例完了届を解説。2026年度の吹付け建材無料分析・除去補助の対象、着手前申請、受付期間、相談窓口も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-sapporo-asbestos-renovation.webp" medium="image" />
-    </item>
-    <item>
       <title>学校・保育施設のアスベスト調査｜長期休暇工事、児童動線、記録管理</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/column/school-facility-asbestos/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/school-facility-asbestos/</guid>
       <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
       <description>学校・保育施設のアスベスト調査と維持管理について、棟別台帳、文科省調査と工事前調査の違い、煙突・設備材を解説します。長期休暇中の利用者動線、施工への引継ぎ、完了確認と施設再開、保護者・教職員への説明も整理します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-school-facility.webp" medium="image" />
-    </item>
-    <item>
-      <title>エアコン・配線・配管・壁紙の小規模工事にもアスベスト調査は必要？</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/small-renovation-asbestos/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/small-renovation-asbestos/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>エアコン穴あけ、配線・配管、アンカー、壁紙、床、塗装など小規模工事のアスベスト事前調査を解説。対象部位、書面・目視・分析、100万円の報告基準、見積、未調査材発見時の対応を整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-small-renovation-asbestos.webp" medium="image" />
-    </item>
-    <item>
-      <title>東京都環境確保条例のアスベスト実務｜15㎡・500㎡の計画届と四方向測定</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/tokyo-asbestos-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/tokyo-asbestos-renovation/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>東京都環境確保条例のアスベスト手続きを、吹付け石綿15㎡・建築物等500㎡の計画届、敷地境界四方向の工事前・中・後測定、2,000㎡による窓口分岐、区市別の完了報告まで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-tokyo.webp" medium="image" />
-    </item>
-    <item>
-      <title>隔離なし・集じん装置の目詰まり・天窓開放｜石綿除去で停止命令と送検に至った公式事例</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/tomakomai-asbestos-removal-stop-order-case/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/tomakomai-asbestos-removal-stop-order-case/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>苫小牧市の旧大型商業施設解体で公表された事例を基に、隔離なし、集じん・排気装置の目詰まり、天窓開放、石綿付着がれき、停止命令から書類送検までの経過と再発防止の確認項目を解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-tomakomai-asbestos-stop-order.webp" medium="image" />
-    </item>
-    <item>
-      <title>横浜市のアスベスト調査・除去手続き｜7日前届・濃度測定・30日以内の完了届</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/yokohama-asbestos-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/yokohama-asbestos-renovation/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>横浜市条例の石綿排出作業を、開始7日前の届出、作業3日前までの掲示、濃度測定と1本/L超過時の連絡、作業後30日以内の完了届、県制度・市補助との違いまで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-yokohama.webp" medium="image" />
     </item>
   </channel>
 </rss>
