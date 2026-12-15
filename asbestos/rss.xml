@@ -5,7 +5,7 @@
     <link>https://lp.sakuraigr.co.jp/asbestos/</link>
     <description>アスベスト・事前調査・費用・法令・建材に関する専門情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://lp.sakuraigr.co.jp/asbestos/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>アスベスト工事の大気濃度測定と漏えい監視｜測定の目的・位置・結果の見方</title>
@@ -14,6 +14,414 @@
       <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
       <description>アスベスト除去工事の大気濃度測定と漏えい監視を、測定目的・位置・時機、集じん排気装置の点検との違い、1本/L・10本/L等の読み方、異常時対応、発注者が受け取る記録まで解説します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-air-monitoring.webp" medium="image" />
+    </item>
+    <item>
+      <title>築年数で見るアスベスト規制の歴史｜1975年・1995年・2004年・2006年の意味</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-building-age-history/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-building-age-history/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト規制の節目となる1975年、1995年、2004年、2006年を、禁止行為、含有率、対象製品の違いから整理します。築年・着工日・改修履歴・古い報告書を調査計画へ正しく使う方法も解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-building-history.webp" medium="image" />
+    </item>
+    <item>
+      <title>解体工事の発注者が知るべきアスベスト実務｜契約前・着工前・完了時の確認</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-demolition-owner-guide/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-demolition-owner-guide/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>解体工事の発注者が契約前から完了時まで確認するアスベスト対応を実務順に解説します。調査費と工程の見積り、結果報告と作業届出、掲示、変更契約、未知の建材への対応、除去完了資料の受取りまで整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-owner-demolition.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベストの健康影響を正しく理解する｜ばく露・潜伏期間・相談先の考え方</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-risk-basics/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-risk-basics/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベストの健康影響について、建材の存在と吸入ばく露の違い、関連疾患、長い潜伏期間、喫煙との関係を解説します。過去の作業歴の残し方、症状や心配がある場合の受診、健診・健康管理手帳・救済制度の相談先も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-health-risk.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト除去後の完了確認｜取り残し・清掃・隔離解除・発注者報告</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-completion-inspection/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-completion-inspection/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト除去後の完了確認を、施工範囲との照合、取り残し確認、仕上清掃、工具除染、廃棄物梱包、隔離解除の順に解説。発注者が受け取る写真・点検記録・完了報告書も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-completion-inspection.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト除去の費用｜見積もりで確かめる項目</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-cost-estimate/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-cost-estimate/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト除去費用の見積書を、店舗の天井を例に比較します。調査・分析、撤去、搬出・処分、復旧のうち何が含まれるか、追加費用が生じる条件と依頼前の確認事項を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-cost-estimate.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト除去・封じ込め・囲い込みの違い｜建材・劣化状態・工事条件で選ぶ</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-method-comparison/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-method-comparison/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト対策の除去、封じ込め、囲い込みについて、対象建材、劣化状態、工事目的、関係法令、施工中の飛散防止、完了確認、施工後の維持管理を比較。発注者が専門業者と工法を選ぶ際の確認点を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-removal-methods.webp" medium="image" />
+    </item>
+    <item>
+      <title>石綿除去の計画届・隔離・集じん排気を怠った疑いの送検事例｜元請と下請の役割</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-plan-containment-referral/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-plan-containment-referral/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>吹付け石綿除去で計画届、隔離、負圧、集じん・排気が問題とされた東京・鹿児島の書類送検事例を基に、14日前ルール、元請・下請・作業主任者の役割、着工を止める判断と監査記録を解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-violation-case.webp" medium="image" />
+    </item>
+    <item>
+      <title>石綿事前調査結果報告システムの使い方｜対象工事・GビズID・入力・訂正</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-reporting-system-guide/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-reporting-system-guide/</guid>
+      <pubDate>Sun, 12 Jul 2026 00:00:00 GMT</pubDate>
+      <description>石綿事前調査結果報告システムについて、報告対象となる80㎡・税込100万円の基準、GビズIDの準備、入力・送信前の確認、一括申請、訂正・変更・取下げ、報告後の掲示と保存まで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-reporting-system.webp" medium="image" />
+    </item>
+    <item>
+      <title>石綿特別教育とは？対象者・4.5時間の科目・記録保存を解説</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-special-education/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-special-education/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>石綿特別教育の対象業務、現行5科目と計4.5時間、科目省略の条件、3年間の記録保存を解説。外部講習と社内教育の使い分け、元請・下請の役割、就業前の現場固有教育も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-special-education.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト調査の流れ完全ガイド｜相談・書面調査・採取・分析・報告書まで</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-flow/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-flow/</guid>
+      <pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate>
+      <description>アスベスト事前調査を工事範囲の確定、書面調査、現地目視、試料分析、総合判定、発注者説明、行政報告まで9工程で整理。各工程の必要資料、担当者、成果物、完了条件と施工への引継ぎを解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-survey-flow.webp" medium="image" />
+    </item>
+    <item>
+      <title>アスベスト事前調査はいつ必要？対象工事・報告基準・発注者の確認事項</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-obligation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-obligation/</guid>
+      <pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate>
+      <description>解体・改修でアスベスト事前調査が必要な工事を具体例で解説。小規模工事でも原則調査が必要で、80㎡・100万円は調査免除ではなく行政報告の基準です。調査不要となる例外、資格者要件、発注者・元請の確認事項も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-survey-obligation.webp" medium="image" />
+    </item>
+    <item>
+      <title>戸建て住宅のアスベスト調査｜場所別チェック、費用、リフォーム時の対応</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/detached-house-asbestos-survey/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/detached-house-asbestos-survey/</guid>
+      <pubDate>Sun, 12 Jul 2026 00:00:00 GMT</pubDate>
+      <description>戸建て住宅の屋根、外壁、軒天、内装、床、設備を場所別・工事別に確認し、アスベスト調査の範囲を決める方法を解説。費用を左右する数量や立入条件、居住中の採取、含有判明後の対応も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-detached-house.webp" medium="image" />
+    </item>
+    <item>
+      <title>地震・水害後のアスベスト対策｜損傷建物へ入る前の確認と応急対応</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/disaster-damaged-building-asbestos/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/disaster-damaged-building-asbestos/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>地震・水害・火災で損傷した建物のアスベスト対策を、救命・構造安全を優先した立入判断、飛散防止の初動、解体前調査、公費・自費解体、災害廃棄物の分別まで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-disaster-asbestos.webp" medium="image" />
+    </item>
+    <item>
+      <title>病院・介護施設のアスベスト調査｜稼働中工事・患者動線・再開確認</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/hospital-asbestos-management/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/hospital-asbestos-management/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>病院・介護施設を稼働しながら行うアスベスト調査・改修を解説。建材台帳、患者・職員動線、設備停止、感染対策との調整、工区分け、工事中の監視、復旧後の再開確認を整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-hospital-asbestos-management.webp" medium="image" />
+    </item>
+    <item>
+      <title>店舗・オフィス原状回復のアスベスト調査｜短工期でも漏らさない確認手順</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/office-store-restoration-asbestos/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/office-store-restoration-asbestos/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>店舗・オフィス原状回復のアスベスト調査手順を、内装解体・設備撤去の対象建材、貸主・借主・管理会社の役割、隠蔽部、短工期の追加調査・停止ルール、完了後の資料引継ぎまで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-office-restoration.webp" medium="image" />
+    </item>
+    <item>
+      <title>リフォーム・設備改修のアスベスト調査｜工事別の対象建材と見落とし防止</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/renovation-asbestos-survey/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/renovation-asbestos-survey/</guid>
+      <pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate>
+      <description>内装、水回り、空調、電気、外壁、屋根のリフォームについて、施工手順からアスベスト調査の対象建材を洗い出す方法を解説。隠蔽部や追加工事への備え、行政報告、含有判明後の選択肢も整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-renovation.webp" medium="image" />
+    </item>
+    <item>
+      <title>札幌市のアスベスト調査・除去手続き｜完了届・市条例と2027年度の補助の確認時期</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/sapporo-asbestos-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/sapporo-asbestos-renovation/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>札幌市のアスベスト調査と工事の届出、完了報告を解説。2026年度の無料分析調査・除去等工事の申込期間と、2027年度の募集に備えて確認しておくことを紹介します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-sapporo-asbestos-renovation.webp" medium="image" />
+    </item>
+    <item>
+      <title>エアコン・配線・配管・壁紙の小規模工事にもアスベスト調査は必要？</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/small-renovation-asbestos/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/small-renovation-asbestos/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>エアコン穴あけ、配線・配管、アンカー、壁紙、床、塗装など小規模工事のアスベスト事前調査を解説。対象部位、書面・目視・分析、100万円の報告基準、見積、未調査材発見時の対応を整理します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-small-renovation-asbestos.webp" medium="image" />
+    </item>
+    <item>
+      <title>東京都環境確保条例のアスベスト実務｜15㎡・500㎡の計画届と四方向測定</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/tokyo-asbestos-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/tokyo-asbestos-renovation/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>東京都環境確保条例のアスベスト手続きを、吹付け石綿15㎡・建築物等500㎡の計画届、敷地境界四方向の工事前・中・後測定、2,000㎡による窓口分岐、区市別の完了報告まで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-tokyo.webp" medium="image" />
+    </item>
+    <item>
+      <title>横浜市のアスベスト調査・除去手続き｜7日前届・濃度測定・30日以内の完了届</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/column/yokohama-asbestos-renovation/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/yokohama-asbestos-renovation/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <description>横浜市条例の石綿排出作業を、開始7日前の届出、作業3日前までの掲示、濃度測定と1本/L超過時の連絡、作業後30日以内の完了届、県制度・市補助との違いまで解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-yokohama.webp" medium="image" />
+    </item>
+    <item>
+      <title>愛知県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/aichi/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/aichi/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>愛知県で解体・改修を予定している方へ。「県が届出現場の立入と周辺環境調査を実施」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>千葉県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/chiba/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/chiba/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>千葉県のアスベスト調査・届出を、千葉・船橋・柏・市川・松戸・市原の6市と県地域振興事務所に分かれる窓口、事前調査結果報告、千葉市の令和8年度分析・除去等補助まで公式情報をもとに解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>白子町のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/chiba/shirako/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/chiba/shirako/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <description>白子町で解体・改修を予定している方へ。石綿の届出窓口（千葉県 長生地域振興事務所 地域環境保全課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/chiba/shirako.webp" medium="image" />
+    </item>
+    <item>
+      <title>浦安市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/chiba/urayasu/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/chiba/urayasu/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <description>浦安市で解体・改修を予定している方へ。石綿の届出窓口（千葉県 葛南地域振興事務所 地域環境保全課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/chiba/urayasu.webp" medium="image" />
+    </item>
+    <item>
+      <title>福島県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/fukushima/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/fukushima/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>福島県で解体・改修を予定している方へ。「3市と県6地方振興局で所管を分担」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>広島県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/hiroshima/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/hiroshima/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>広島県で解体・改修を予定している方へ。「県と3市が共同で石綿資料を整備」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>兵庫県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/hyogo/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/hyogo/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>兵庫県で解体・改修を予定している方へ。「分析と除去で補助実施市が異なる」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>香川県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/kagawa/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/kagawa/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>香川県で解体・改修を予定している方へ。「多数利用建築物の所有者に使用状況届」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>伊勢原市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/kanagawa/isehara/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/kanagawa/isehara/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <description>伊勢原市で解体・改修を予定している方へ。石綿の届出窓口（神奈川県 湘南地域県政総合センター 環境部）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/kanagawa/isehara.webp" medium="image" />
+    </item>
+    <item>
+      <title>小田原市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/kanagawa/odawara/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/kanagawa/odawara/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <description>小田原市で解体・改修を予定している方へ。石綿の届出窓口（神奈川県 県西地域県政総合センター 環境部）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/kanagawa/odawara.webp" medium="image" />
+    </item>
+    <item>
+      <title>京都府のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/kyoto/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/kyoto/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>京都府で解体・改修を予定している方へ。「京都市と府保健所で提出先が分かれる」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>奈良県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/nara/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/nara/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>奈良県で解体・改修を予定している方へ。「現場条件に応じて敷地境界濃度を調査」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>大阪府のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>大阪府のアスベスト調査・届出を、府条例によるレベル3建材1,000㎡以上の14日前届、レベル1・2建材50㎡以上の濃度測定、工事住所別の窓口、補助制度の確認方法まで公式情報をもとに解説します。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>千早赤阪村のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/chihayaakasaka/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/chihayaakasaka/</guid>
+      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
+      <description>千早赤阪村で解体・改修を予定している方へ。石綿の届出窓口（河内長野市 環境政策課／提出：千早赤阪村 農林環境課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/chihayaakasaka.webp" medium="image" />
+    </item>
+    <item>
+      <title>阪南市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/hannan/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/hannan/</guid>
+      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
+      <description>阪南市で解体・改修を予定している方へ。石綿の届出窓口（阪南市 生活環境課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/hannan.webp" medium="image" />
+    </item>
+    <item>
+      <title>茨木市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/ibaraki/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/ibaraki/</guid>
+      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
+      <description>茨木市で解体・改修を予定している方へ。石綿の届出窓口（茨木市 環境保全課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/ibaraki.webp" medium="image" />
+    </item>
+    <item>
+      <title>摂津市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/settsu/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/settsu/</guid>
+      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
+      <description>摂津市で解体・改修を予定している方へ。石綿の届出窓口（大阪府 環境管理室事業所指導課 大気指導グループ）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/settsu.webp" medium="image" />
+    </item>
+    <item>
+      <title>吹田市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/suita/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/suita/</guid>
+      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
+      <description>吹田市で解体・改修を予定している方へ。石綿の届出窓口（吹田市 環境部 環境保全指導課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/suita.webp" medium="image" />
+    </item>
+    <item>
+      <title>高槻市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/takatsuki/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/takatsuki/</guid>
+      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
+      <description>高槻市で解体・改修を予定している方へ。石綿の届出窓口（高槻市 環境政策課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/takatsuki.webp" medium="image" />
+    </item>
+    <item>
+      <title>埼玉県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/saitama/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/saitama/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>埼玉県で解体・改修を予定している方へ。「周辺住民とのリスクコミュニケーション指針」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>毛呂山町のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/saitama/moroyama/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/saitama/moroyama/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <description>毛呂山町で解体・改修を予定している方へ。石綿の届出窓口（埼玉県 東松山環境管理事務所）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/saitama/moroyama.webp" medium="image" />
+    </item>
+    <item>
+      <title>滋賀県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/shiga/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/shiga/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>滋賀県で解体・改修を予定している方へ。「大津市と県6地域の窓口に分かれる」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>島根県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/shimane/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/shimane/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>島根県で解体・改修を予定している方へ。「松江市域のみ市、その他は県へ報告」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>東京都のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/tokyo/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokyo/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>東京都で解体・改修を予定している方へ。「条例計画届は15平方メートルまたは500平方メートルが基準」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>八王子市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/tokyo/hachioji/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokyo/hachioji/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <description>八王子市で解体・改修を予定している方へ。石綿の届出窓口（八王子市 環境部環境保全課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/tokyo/hachioji.webp" medium="image" />
+    </item>
+    <item>
+      <title>清瀬市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/tokyo/kiyose/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokyo/kiyose/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <description>清瀬市で解体・改修を予定している方へ。石綿の届出窓口（清瀬市 都市整備部水と緑の環境課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/tokyo/kiyose.webp" medium="image" />
+    </item>
+    <item>
+      <title>西東京市のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/tokyo/nishitokyo/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokyo/nishitokyo/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+      <description>西東京市で解体・改修を予定している方へ。石綿の届出窓口（西東京市 みどり環境部環境保全課（エコプラザ西東京））と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/tokyo/nishitokyo.webp" medium="image" />
+    </item>
+    <item>
+      <title>鳥取県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/tottori/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tottori/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>鳥取県で解体・改修を予定している方へ。「県条例が成形板・セメント管の撤去まで補完」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>和歌山県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/wakayama/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/wakayama/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>和歌山県で解体・改修を予定している方へ。「14日前の起算日は隔離・足場設置を含む」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>山口県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/yamaguchi/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/yamaguchi/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>山口県で解体・改修を予定している方へ。「7つの県窓口と下関市に所管が分かれる」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
+    </item>
+    <item>
+      <title>山梨県のアスベスト調査・届出ガイド</title>
+      <link>https://lp.sakuraigr.co.jp/asbestos/area/yamanashi/</link>
+      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/yamanashi/</guid>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>山梨県で解体・改修を予定している方へ。「建設リサイクル届にも石綿情報を具体記載」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
+      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
       <title>アスベスト分析機関の選び方｜分析調査者の資格・JIS A 1481・品質管理を確認</title>
@@ -38,22 +446,6 @@
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>アスベストを含む建物・設備の資産除去債務を、義務の有無、対象資産、技術調査、将来除去費、履行時期、割引、見積変更の順に解説。技術部門から会計担当へ渡す証拠と前提を整理します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-asset-retirement-obligation.webp" medium="image" />
-    </item>
-    <item>
-      <title>築年数で見るアスベスト規制の歴史｜1975年・1995年・2004年・2006年の意味</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-building-age-history/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-building-age-history/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト規制の節目となる1975年、1995年、2004年、2006年を、禁止行為、含有率、対象製品の違いから整理します。築年・着工日・改修履歴・古い報告書を調査計画へ正しく使う方法も解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-building-history.webp" medium="image" />
-    </item>
-    <item>
-      <title>解体工事の発注者が知るべきアスベスト実務｜契約前・着工前・完了時の確認</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-demolition-owner-guide/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-demolition-owner-guide/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>解体工事の発注者が契約前から完了時まで確認するアスベスト対応を実務順に解説します。調査費と工程の見積り、結果報告と作業届出、掲示、変更契約、未知の建材への対応、除去完了資料の受取りまで整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-owner-demolition.webp" medium="image" />
     </item>
     <item>
       <title>アスベスト工事の届出一覧｜事前調査結果報告・計画届・作業届・建設リサイクル法</title>
@@ -168,44 +560,12 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-administrative-order-case.webp" medium="image" />
     </item>
     <item>
-      <title>アスベスト除去後の完了確認｜取り残し・清掃・隔離解除・発注者報告</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-completion-inspection/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-completion-inspection/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト除去後の完了確認を、施工範囲との照合、取り残し確認、仕上清掃、工具除染、廃棄物梱包、隔離解除の順に解説。発注者が受け取る写真・点検記録・完了報告書も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-completion-inspection.webp" medium="image" />
-    </item>
-    <item>
       <title>アスベスト除去業者の選び方｜施工計画・隔離管理・完了記録の確認項目</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-contractor-selection/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-contractor-selection/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>アスベスト除去業者を選ぶ際の資格・教育・許可、施工計画、隔離・保護具、下請体制、廃棄物処理を解説。見積前から完了時まで、発注者が確認すべき書類と記録を整理します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-contractor-selection.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト除去・封じ込め・囲い込みの違い｜建材・劣化状態・工事条件で選ぶ</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-method-comparison/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-method-comparison/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト対策の除去、封じ込め、囲い込みについて、対象建材、劣化状態、工事目的、関係法令、施工中の飛散防止、完了確認、施工後の維持管理を比較。発注者が専門業者と工法を選ぶ際の確認点を解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-removal-methods.webp" medium="image" />
-    </item>
-    <item>
-      <title>石綿除去の計画届・隔離・集じん排気を怠った疑いの送検事例｜元請と下請の役割</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-plan-containment-referral/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-plan-containment-referral/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>吹付け石綿除去で計画届、隔離、負圧、集じん・排気が問題とされた東京・鹿児島の書類送検事例を基に、14日前ルール、元請・下請・作業主任者の役割、着工を止める判断と監査記録を解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-violation-case.webp" medium="image" />
-    </item>
-    <item>
-      <title>石綿事前調査結果報告システムの使い方｜対象工事・GビズID・入力・訂正</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-reporting-system-guide/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-reporting-system-guide/</guid>
-      <pubDate>Sun, 12 Jul 2026 00:00:00 GMT</pubDate>
-      <description>石綿事前調査結果報告システムについて、報告対象となる80㎡・税込100万円の基準、GビズIDの準備、入力・送信前の確認、一括申請、訂正・変更・取下げ、報告後の掲示と保存まで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-reporting-system.webp" medium="image" />
     </item>
     <item>
       <title>アスベスト作業の呼吸用保護具・保護衣｜選定・装着確認・脱衣手順</title>
@@ -240,14 +600,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-subsidy-guide.webp" medium="image" />
     </item>
     <item>
-      <title>アスベスト調査の流れ完全ガイド｜相談・書面調査・採取・分析・報告書まで</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-flow/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-flow/</guid>
-      <pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト事前調査を工事範囲の確定、書面調査、現地目視、試料分析、総合判定、発注者説明、行政報告まで9工程で整理。各工程の必要資料、担当者、成果物、完了条件と施工への引継ぎを解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-survey-flow.webp" medium="image" />
-    </item>
-    <item>
       <title>工作物石綿事前調査者とは？｜2027年の工事で確認する対象設備と資格</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-work-structure-surveyor-2026/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-work-structure-surveyor-2026/</guid>
@@ -280,28 +632,12 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-factory-equipment.webp" medium="image" />
     </item>
     <item>
-      <title>病院・介護施設のアスベスト調査｜稼働中工事・患者動線・再開確認</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/hospital-asbestos-management/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/hospital-asbestos-management/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>病院・介護施設を稼働しながら行うアスベスト調査・改修を解説。建材台帳、患者・職員動線、設備停止、感染対策との調整、工区分け、工事中の監視、復旧後の再開確認を整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-hospital-asbestos-management.webp" medium="image" />
-    </item>
-    <item>
       <title>川崎市のアスベスト調査・除去手続き｜市条例の届出・濃度測定・完了報告</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/column/kawasaki-asbestos-renovation/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/kawasaki-asbestos-renovation/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>川崎市のアスベスト事前調査と、市条例の石綿排出等作業実施届、住民周知、濃度測定計画・結果報告を解説。対象建材・規模による書類の違い、作業後30日以内の完了報告、事前相談も整理します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-kawasaki-asbestos-renovation.webp" medium="image" />
-    </item>
-    <item>
-      <title>店舗・オフィス原状回復のアスベスト調査｜短工期でも漏らさない確認手順</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/office-store-restoration-asbestos/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/office-store-restoration-asbestos/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>店舗・オフィス原状回復のアスベスト調査手順を、内装解体・設備撤去の対象建材、貸主・借主・管理会社の役割、隠蔽部、短工期の追加調査・停止ルール、完了後の資料引継ぎまで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-office-restoration.webp" medium="image" />
     </item>
     <item>
       <title>さいたま市のアスベスト調査・除去手続き｜濃度測定計画・近隣周知・30日完了報告</title>
@@ -312,52 +648,12 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-saitama.webp" medium="image" />
     </item>
     <item>
-      <title>札幌市のアスベスト調査・除去手続き｜完了届・市条例と2027年度の補助の確認時期</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/sapporo-asbestos-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/sapporo-asbestos-renovation/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>札幌市のアスベスト調査と工事の届出、完了報告を解説。2026年度の無料分析調査・除去等工事の申込期間と、2027年度の募集に備えて確認しておくことを紹介します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-sapporo-asbestos-renovation.webp" medium="image" />
-    </item>
-    <item>
-      <title>エアコン・配線・配管・壁紙の小規模工事にもアスベスト調査は必要？</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/small-renovation-asbestos/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/small-renovation-asbestos/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>エアコン穴あけ、配線・配管、アンカー、壁紙、床、塗装など小規模工事のアスベスト事前調査を解説。対象部位、書面・目視・分析、100万円の報告基準、見積、未調査材発見時の対応を整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-small-renovation-asbestos.webp" medium="image" />
-    </item>
-    <item>
-      <title>東京都環境確保条例のアスベスト実務｜15㎡・500㎡の計画届と四方向測定</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/tokyo-asbestos-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/tokyo-asbestos-renovation/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>東京都環境確保条例のアスベスト手続きを、吹付け石綿15㎡・建築物等500㎡の計画届、敷地境界四方向の工事前・中・後測定、2,000㎡による窓口分岐、区市別の完了報告まで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-tokyo.webp" medium="image" />
-    </item>
-    <item>
       <title>隔離なし・集じん装置の目詰まり・天窓開放｜石綿除去で停止命令と送検に至った公式事例</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/column/tomakomai-asbestos-removal-stop-order-case/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/tomakomai-asbestos-removal-stop-order-case/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>苫小牧市の旧大型商業施設解体で公表された事例を基に、隔離なし、集じん・排気装置の目詰まり、天窓開放、石綿付着がれき、停止命令から書類送検までの経過と再発防止の確認項目を解説します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-tomakomai-asbestos-stop-order.webp" medium="image" />
-    </item>
-    <item>
-      <title>横浜市のアスベスト調査・除去手続き｜7日前届・濃度測定・30日以内の完了届</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/yokohama-asbestos-renovation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/yokohama-asbestos-renovation/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>横浜市条例の石綿排出作業を、開始7日前の届出、作業3日前までの掲示、濃度測定と1本/L超過時の連絡、作業後30日以内の完了届、県制度・市補助との違いまで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-yokohama.webp" medium="image" />
-    </item>
-    <item>
-      <title>愛知県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/aichi/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/aichi/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>愛知県で解体・改修を予定している方へ。「県が届出現場の立入と周辺環境調査を実施」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
       <title>阿久比町のアスベスト調査・届出ガイド</title>
@@ -808,14 +1104,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
-      <title>千葉県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/chiba/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/chiba/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>千葉県のアスベスト調査・届出を、千葉・船橋・柏・市川・松戸・市原の6市と県地域振興事務所に分かれる窓口、事前調査結果報告、千葉市の令和8年度分析・除去等補助まで公式情報をもとに解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
       <title>我孫子市のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/chiba/abiko/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/chiba/abiko/</guid>
@@ -1128,14 +1416,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/chiba/shibayama.webp" medium="image" />
     </item>
     <item>
-      <title>白子町のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/chiba/shirako/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/chiba/shirako/</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>白子町で解体・改修を予定している方へ。石綿の届出窓口（千葉県 長生地域振興事務所 地域環境保全課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/chiba/shirako.webp" medium="image" />
-    </item>
-    <item>
       <title>白井市のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/chiba/shiroi/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/chiba/shiroi/</guid>
@@ -1208,14 +1488,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/chiba/tonosho.webp" medium="image" />
     </item>
     <item>
-      <title>浦安市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/chiba/urayasu/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/chiba/urayasu/</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>浦安市で解体・改修を予定している方へ。石綿の届出窓口（千葉県 葛南地域振興事務所 地域環境保全課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/chiba/urayasu.webp" medium="image" />
-    </item>
-    <item>
       <title>八街市のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/chiba/yachimata/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/chiba/yachimata/</guid>
@@ -1272,14 +1544,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
-      <title>福島県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/fukushima/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/fukushima/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>福島県で解体・改修を予定している方へ。「3市と県6地方振興局で所管を分担」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
       <title>岐阜県のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/gifu/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/gifu/</guid>
@@ -1296,27 +1560,11 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
-      <title>広島県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/hiroshima/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/hiroshima/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>広島県で解体・改修を予定している方へ。「県と3市が共同で石綿資料を整備」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
       <title>北海道のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/hokkaido/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/hokkaido/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>北海道で解体・改修を予定している方へ。「6市は北海道ではなく各市の窓口」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
-      <title>兵庫県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/hyogo/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/hyogo/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>兵庫県で解体・改修を予定している方へ。「分析と除去で補助実施市が異なる」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
@@ -1341,14 +1589,6 @@
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/iwate/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>岩手県で解体・改修を予定している方へ。「事前調査結果報告と実施届で市窓口の範囲が異なる」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
-      <title>香川県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/kagawa/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/kagawa/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>香川県で解体・改修を予定している方へ。「多数利用建築物の所有者に使用状況届」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
@@ -1448,14 +1688,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/kanagawa/hiratsuka.webp" medium="image" />
     </item>
     <item>
-      <title>伊勢原市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/kanagawa/isehara/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/kanagawa/isehara/</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>伊勢原市で解体・改修を予定している方へ。石綿の届出窓口（神奈川県 湘南地域県政総合センター 環境部）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/kanagawa/isehara.webp" medium="image" />
-    </item>
-    <item>
       <title>開成町のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/kanagawa/kaisei/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/kanagawa/kaisei/</guid>
@@ -1534,14 +1766,6 @@
       <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
       <description>二宮町で解体・改修を予定している方へ。石綿の届出窓口（神奈川県 湘南地域県政総合センター 環境部）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/kanagawa/ninomiya.webp" medium="image" />
-    </item>
-    <item>
-      <title>小田原市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/kanagawa/odawara/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/kanagawa/odawara/</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>小田原市で解体・改修を予定している方へ。石綿の届出窓口（神奈川県 県西地域県政総合センター 環境部）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/kanagawa/odawara.webp" medium="image" />
     </item>
     <item>
       <title>大井町のアスベスト調査・届出ガイド</title>
@@ -1648,14 +1872,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
-      <title>京都府のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/kyoto/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/kyoto/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>京都府で解体・改修を予定している方へ。「京都市と府保健所で提出先が分かれる」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
       <title>三重県のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/mie/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/mie/</guid>
@@ -1696,14 +1912,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
-      <title>奈良県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/nara/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/nara/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>奈良県で解体・改修を予定している方へ。「現場条件に応じて敷地境界濃度を調査」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
       <title>新潟県のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/niigata/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/niigata/</guid>
@@ -1736,22 +1944,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
-      <title>大阪府のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>大阪府のアスベスト調査・届出を、府条例によるレベル3建材1,000㎡以上の14日前届、レベル1・2建材50㎡以上の濃度測定、工事住所別の窓口、補助制度の確認方法まで公式情報をもとに解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
-      <title>千早赤阪村のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/chihayaakasaka/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/chihayaakasaka/</guid>
-      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
-      <description>千早赤阪村で解体・改修を予定している方へ。石綿の届出窓口（河内長野市 環境政策課／提出：千早赤阪村 農林環境課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/chihayaakasaka.webp" medium="image" />
-    </item>
-    <item>
       <title>大東市のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/daito/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/daito/</guid>
@@ -1776,14 +1968,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/habikino.webp" medium="image" />
     </item>
     <item>
-      <title>阪南市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/hannan/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/hannan/</guid>
-      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
-      <description>阪南市で解体・改修を予定している方へ。石綿の届出窓口（阪南市 生活環境課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/hannan.webp" medium="image" />
-    </item>
-    <item>
       <title>東大阪市のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/higashiosaka/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/higashiosaka/</guid>
@@ -1798,14 +1982,6 @@
       <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
       <description>枚方市で解体・改修を予定している方へ。石綿の届出窓口（枚方市 環境部 環境指導課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/hirakata.webp" medium="image" />
-    </item>
-    <item>
-      <title>茨木市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/ibaraki/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/ibaraki/</guid>
-      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
-      <description>茨木市で解体・改修を予定している方へ。石綿の届出窓口（茨木市 環境保全課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/ibaraki.webp" medium="image" />
     </item>
     <item>
       <title>池田市のアスベスト調査・届出ガイド</title>
@@ -1984,14 +2160,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/sennan.webp" medium="image" />
     </item>
     <item>
-      <title>摂津市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/settsu/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/settsu/</guid>
-      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
-      <description>摂津市で解体・改修を予定している方へ。石綿の届出窓口（大阪府 環境管理室事業所指導課 大気指導グループ）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/settsu.webp" medium="image" />
-    </item>
-    <item>
       <title>四條畷市のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/shijonawate/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/shijonawate/</guid>
@@ -2006,14 +2174,6 @@
       <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
       <description>島本町で解体・改修を予定している方へ。石綿の届出窓口（大阪府 環境管理室事業所指導課 大気指導グループ）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/shimamoto.webp" medium="image" />
-    </item>
-    <item>
-      <title>吹田市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/suita/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/suita/</guid>
-      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
-      <description>吹田市で解体・改修を予定している方へ。石綿の届出窓口（吹田市 環境部 環境保全指導課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/suita.webp" medium="image" />
     </item>
     <item>
       <title>忠岡町のアスベスト調査・届出ガイド</title>
@@ -2046,14 +2206,6 @@
       <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
       <description>高石市で解体・改修を予定している方へ。石綿の届出窓口（大阪府 環境管理室事業所指導課 大気指導グループ）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/takaishi.webp" medium="image" />
-    </item>
-    <item>
-      <title>高槻市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/osaka/takatsuki/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/osaka/takatsuki/</guid>
-      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
-      <description>高槻市で解体・改修を予定している方へ。石綿の届出窓口（高槻市 環境政策課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/osaka/takatsuki.webp" medium="image" />
     </item>
     <item>
       <title>富田林市のアスベスト調査・届出ガイド</title>
@@ -2093,14 +2245,6 @@
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/saga/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>佐賀県で解体・改修を予定している方へ。「県直接の分析費補助は10分の10・上限25万円」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
-      <title>埼玉県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/saitama/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/saitama/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>埼玉県で解体・改修を予定している方へ。「周辺住民とのリスクコミュニケーション指針」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
@@ -2384,14 +2528,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/saitama/miyoshi.webp" medium="image" />
     </item>
     <item>
-      <title>毛呂山町のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/saitama/moroyama/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/saitama/moroyama/</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>毛呂山町で解体・改修を予定している方へ。石綿の届出窓口（埼玉県 東松山環境管理事務所）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/saitama/moroyama.webp" medium="image" />
-    </item>
-    <item>
       <title>長瀞町のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/saitama/nagatoro/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/saitama/nagatoro/</guid>
@@ -2608,22 +2744,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/saitama/yoshimi.webp" medium="image" />
     </item>
     <item>
-      <title>滋賀県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/shiga/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/shiga/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>滋賀県で解体・改修を予定している方へ。「大津市と県6地域の窓口に分かれる」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
-      <title>島根県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/shimane/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/shimane/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>島根県で解体・改修を予定している方へ。「松江市域のみ市、その他は県へ報告」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
       <title>静岡県のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/shizuoka/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/shizuoka/</guid>
@@ -2645,14 +2765,6 @@
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokushima/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>徳島県内でアスベスト調査や除去の補助金を使いたい方へ。分析調査のみが対象の市町と、除去工事も対象の市町があります。建物の所在地から制度と相談窓口を確認できます。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
-      <title>東京都のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/tokyo/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokyo/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>東京都で解体・改修を予定している方へ。「条例計画届は15平方メートルまたは500平方メートルが基準」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
@@ -2760,14 +2872,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/tokyo/hachijo.webp" medium="image" />
     </item>
     <item>
-      <title>八王子市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/tokyo/hachioji/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokyo/hachioji/</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>八王子市で解体・改修を予定している方へ。石綿の届出窓口（八王子市 環境部環境保全課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/tokyo/hachioji.webp" medium="image" />
-    </item>
-    <item>
       <title>羽村市のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/tokyo/hamura/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokyo/hamura/</guid>
@@ -2854,14 +2958,6 @@
       <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
       <description>北区で解体・改修を予定している方へ。石綿の届出窓口（北区 生活環境部 環境課 環境規制調査係）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/tokyo/kita.webp" medium="image" />
-    </item>
-    <item>
-      <title>清瀬市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/tokyo/kiyose/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokyo/kiyose/</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>清瀬市で解体・改修を予定している方へ。石綿の届出窓口（清瀬市 都市整備部水と緑の環境課）と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/tokyo/kiyose.webp" medium="image" />
     </item>
     <item>
       <title>小平市のアスベスト調査・届出ガイド</title>
@@ -3016,14 +3112,6 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/tokyo/niijima.webp" medium="image" />
     </item>
     <item>
-      <title>西東京市のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/tokyo/nishitokyo/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokyo/nishitokyo/</guid>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
-      <description>西東京市で解体・改修を予定している方へ。石綿の届出窓口（西東京市 みどり環境部環境保全課（エコプラザ西東京））と補助制度、着工前に準備する資料を確認できます。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/tokyo/nishitokyo.webp" medium="image" />
-    </item>
-    <item>
       <title>小笠原村のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/tokyo/ogasawara/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tokyo/ogasawara/</guid>
@@ -3152,27 +3240,11 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/areas/tokyo/toshima.webp" medium="image" />
     </item>
     <item>
-      <title>鳥取県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/tottori/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/tottori/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>鳥取県で解体・改修を予定している方へ。「県条例が成形板・セメント管の撤去まで補完」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
       <title>富山県のアスベスト調査・届出ガイド</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/area/toyama/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/toyama/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>富山県で解体・改修を予定している方へ。「周辺住民とのリスクコミュニケーションを明示」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
-      <title>和歌山県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/wakayama/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/wakayama/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>和歌山県で解体・改修を予定している方へ。「14日前の起算日は隔離・足場設置を含む」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
     </item>
     <item>
@@ -3182,30 +3254,6 @@
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
       <description>山形県で解体・改修を予定している方へ。「山形市と4総合支庁で所管を分担」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
-      <title>山口県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/yamaguchi/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/yamaguchi/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>山口県で解体・改修を予定している方へ。「7つの県窓口と下関市に所管が分かれる」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
-      <title>山梨県のアスベスト調査・届出ガイド</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/area/yamanashi/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/area/yamanashi/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>山梨県で解体・改修を予定している方へ。「建設リサイクル届にも石綿情報を具体記載」など、地域ごとの手続きと補助制度を解説します。アスベスト調査ナビの事前調査は税込12,000円〜。分析は別料金、お見積もりは無料です。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/categories/category-area-v2.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト除去の費用｜見積もりで確かめる項目</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-cost-estimate/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-removal-cost-estimate/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベスト除去費用は、建材の種類、施工範囲、養生、運搬・処分などで変わります。見積もりで比較する項目と、工場・店舗などの稼働中の工事で伝えておきたい条件を解説。調査済みの方も、除去工事の無料見積もりを全国からご依頼いただけます。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-removal-cost-estimate.webp" medium="image" />
     </item>
     <item>
       <title>アスベスト調査は何検体必要？｜採取箇所と検体数の決め方</title>
@@ -3238,14 +3286,6 @@
       <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
       <description>大阪市で解体・改修する際の石綿の届出先を、工事場所の区から確認できます。外壁の仕上塗材や成形板の届出、吹付け材などの除去で敷地境界の測定が必要になる条件も解説します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-area-osaka.webp" medium="image" />
-    </item>
-    <item>
-      <title>アスベスト事前調査はいつ必要？対象工事・報告基準・発注者の確認事項</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-obligation/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-survey-obligation/</guid>
-      <pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate>
-      <description>解体・改修でアスベスト事前調査が必要な工事を具体例で解説。小規模工事でも原則調査が必要で、80㎡・100万円は調査免除ではなく行政報告の基準です。調査不要となる例外、資格者要件、発注者・元請の確認事項も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-survey-obligation.webp" medium="image" />
     </item>
     <item>
       <title>アスベスト廃棄物の処理実務｜廃石綿等・石綿含有産業廃棄物・一般廃棄物の区分</title>
@@ -3296,28 +3336,12 @@
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-contractor.webp" medium="image" />
     </item>
     <item>
-      <title>アスベストの健康影響を正しく理解する｜ばく露・潜伏期間・相談先の考え方</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-risk-basics/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-health-risk-basics/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>アスベストの健康影響について、建材の存在と吸入ばく露の違い、関連疾患、長い潜伏期間、喫煙との関係を解説します。過去の作業歴の残し方、症状や心配がある場合の受診、健診・健康管理手帳・救済制度の相談先も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-health-risk.webp" medium="image" />
-    </item>
-    <item>
       <title>アスベスト含有建材の維持管理｜工事をしない期間の点検・台帳・劣化対応</title>
       <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-maintenance-management/</link>
       <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-maintenance-management/</guid>
       <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
       <description>建物内に残すアスベスト含有建材の維持管理を、位置図・台帳、状態を比較できる点検、劣化・損傷時の初動、設備工事への情報提供、封じ込め・囲い込み後の管理まで解説します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-maintenance-management.webp" medium="image" />
-    </item>
-    <item>
-      <title>石綿特別教育とは？対象者・4.5時間の科目・記録保存を解説</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/asbestos-special-education/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/asbestos-special-education/</guid>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>石綿特別教育の対象業務、現行5科目と計4.5時間、科目省略の条件、3年間の記録保存を解説。外部講習と社内教育の使い分け、元請・下請の役割、就業前の現場固有教育も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-asbestos-special-education.webp" medium="image" />
     </item>
     <item>
       <title>アスベスト調査報告書の見方｜発注者・施工者が確認する7項目と不備例</title>
@@ -3342,30 +3366,6 @@
       <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
       <description>マンションのアスベスト事前調査について、専有部・共用部の境界、住戸リフォーム、大規模修繕、調査者資格を解説。管理規約と工事範囲の重ね方、居住中の安全・説明、利用再開の判定、管理組合が残す台帳まで整理します。</description>
       <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-condominium.webp" medium="image" />
-    </item>
-    <item>
-      <title>戸建て住宅のアスベスト調査｜場所別チェック、費用、リフォーム時の対応</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/detached-house-asbestos-survey/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/detached-house-asbestos-survey/</guid>
-      <pubDate>Sun, 12 Jul 2026 00:00:00 GMT</pubDate>
-      <description>戸建て住宅の屋根、外壁、軒天、内装、床、設備を場所別・工事別に確認し、アスベスト調査の範囲を決める方法を解説。費用を左右する数量や立入条件、居住中の採取、含有判明後の対応も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-detached-house.webp" medium="image" />
-    </item>
-    <item>
-      <title>地震・水害後のアスベスト対策｜損傷建物へ入る前の確認と応急対応</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/disaster-damaged-building-asbestos/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/disaster-damaged-building-asbestos/</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description>地震・水害・火災で損傷した建物のアスベスト対策を、救命・構造安全を優先した立入判断、飛散防止の初動、解体前調査、公費・自費解体、災害廃棄物の分別まで解説します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-disaster-asbestos.webp" medium="image" />
-    </item>
-    <item>
-      <title>リフォーム・設備改修のアスベスト調査｜工事別の対象建材と見落とし防止</title>
-      <link>https://lp.sakuraigr.co.jp/asbestos/column/renovation-asbestos-survey/</link>
-      <guid isPermaLink="true">https://lp.sakuraigr.co.jp/asbestos/column/renovation-asbestos-survey/</guid>
-      <pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate>
-      <description>内装、水回り、空調、電気、外壁、屋根のリフォームについて、施工手順からアスベスト調査の対象建材を洗い出す方法を解説。隠蔽部や追加工事への備え、行政報告、含有判明後の選択肢も整理します。</description>
-      <media:content url="https://lp.sakuraigr.co.jp/asbestos/assets/images/articles/thumb-renovation.webp" medium="image" />
     </item>
     <item>
       <title>学校・保育施設のアスベスト調査｜長期休暇工事、児童動線、記録管理</title>
