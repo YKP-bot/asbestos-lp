@@ -2188,6 +2188,8 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
   background-color: var(--navy);
   background-image: repeating-linear-gradient(125deg,transparent 0 13px,#ffffff05 13px 14px);
 }
+/* The header compacts as the browser jumps here from the guide. */
+#consultation { scroll-margin-top: -24px; }
 .contact-lead, .repeat-inner { max-width: 930px; padding-block: clamp(39px,4.1vw,65px); text-align: center; }
 .visit-page .contact-lead h2, .visit-page .repeat-inner h2 { color: white; font-size: clamp(30px,3vw,47px); }
 .contact-lead h2 em, .repeat-hero h2 em { color: var(--yellow); }

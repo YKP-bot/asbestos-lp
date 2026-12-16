@@ -123,7 +123,7 @@ reducedMotionQuery.addEventListener?.('change', applyMotionPreference);
     } catch (_error) {
       return;
     }
-    if (destination.origin !== origin || destination.pathname !== '/' || destination.hash !== '#contact') return;
+    if (destination.origin !== origin || destination.pathname !== '/' || !['#consultation', '#contact'].includes(destination.hash)) return;
 
     const target = new URL(`${origin}/`);
     target.searchParams.set('src', context.src);
@@ -131,7 +131,7 @@ reducedMotionQuery.addEventListener?.('change', applyMotionPreference);
     target.searchParams.set('intent', context.intent);
     target.searchParams.set('cta', context.cta);
     target.searchParams.set('path', context.sourcePath);
-    target.hash = 'contact';
+    target.hash = destination.hash;
     anchor.href = target.href;
 
     anchor.addEventListener('click', () => saveContext({ ...context, createdAt: Date.now() }));

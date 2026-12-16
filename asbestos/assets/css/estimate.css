@@ -68,91 +68,220 @@
   display: block; width: 100%; height: 100%; max-width: none;
   object-fit: contain; object-position: right bottom;
 }
-@container (min-width: 920px) {
-  .estimate-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(290px, 30%); }
-  .estimate-layout .estimate-order { display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; align-content: center; gap: 11px; padding: 20px 28px; }
-  .estimate-layout .estimate-price { text-align: center; }
-  .estimate-layout .estimate-actions { gap: 6px; }
-  .estimate-layout .estimate-button { width: 100%; }
+/* Use the same local typeface, handset, button colours and pressed state as the LP. */
+/* Barlow Condensed, copyright 2017 The Barlow Project Authors. OFL license: /fonts/barlow-condensed/OFL.txt */
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url("data:font/woff2;base64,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") format("woff2");
+  unicode-range: U+0025, U+002B-003A;
 }
+.estimate-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  min-width: 0;
+  gap: clamp(6px, .8vw, 12px);
+  container: estimate-actions / inline-size;
+  --estimate-sea: #006d69;
+  --estimate-yellow: #ffda57;
+}
+.estimate-actions a:is(.estimate-phone, .estimate-button) {
+  display: grid;
+  grid-template: "icon title" auto "icon hours" auto / max-content max-content;
+  place-content: center;
+  align-items: center;
+  min-width: 0;
+  min-height: 66px;
+  gap: 2px 11px;
+  padding: 8px 6px 10px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  box-shadow: inset 0 -3px 0 #102e4824;
+  text-decoration: none;
+  white-space: nowrap;
+  text-align: start;
+  line-height: 1.25;
+  letter-spacing: .025em;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .17s, transform .14s;
+}
+.estimate-actions a.estimate-phone { color: #fff; background: var(--estimate-sea); }
+.estimate-actions a.estimate-button { color: #183347; background: var(--estimate-yellow); }
+:is(.estimate-close, .estimate-footer, .article-follow-cta) .estimate-actions .estimate-phone { border-color: #81bcb4; }
+.estimate-actions a::before { content: ""; grid-area: icon; display: block; }
+.estimate-actions a.estimate-phone::before {
+  width: 27px;
+  height: 27px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.24.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.estimate-actions a.estimate-button::before {
+  width: 21px;
+  height: 16px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 18'%3E%3Crect x='1' y='1' width='22' height='16' fill='none' stroke='black' stroke-width='2' rx='1'/%3E%3Cpath d='m2 2 10 9 10-9' fill='none' stroke='black' stroke-width='1.7'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.estimate-actions a .estimate-number {
+  grid-area: title;
+  font: 700 clamp(24px,5.35cqi,32px)/1.02 "Barlow Condensed",sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.estimate-actions a .estimate-label { grid-area: title; font-size: clamp(15px,3.1cqi,18px); font-weight: 800; }
+.estimate-actions a small { grid-area: hours; color: inherit; font-size: 12px; font-weight: 650; line-height: 1.25; }
+.estimate-actions a:focus-visible, a.estimate-guide-link:focus-visible {
+  outline: 3px solid #1977b6;
+  outline-offset: 3px;
+}
+:is(.estimate-close, .article-follow-cta, .estimate-footer) .estimate-actions a:focus-visible { outline-color: white; }
+@media (min-width:641px) and (hover:hover) and (pointer:fine) {
+  .estimate-actions a:hover { transform: translateY(-1px); text-decoration: none; }
+  .estimate-actions a.estimate-phone:hover { background: #09594e; color: #fff; }
+  .estimate-actions a.estimate-button:hover { background: #ffe77b; color: #183347; }
+}
+.estimate-actions a:is(.estimate-phone, .estimate-button):active { transform: translateY(2px); }
+@media (prefers-reduced-motion:reduce) {
+  .estimate-actions a:is(.estimate-phone,.estimate-button) { transition: none; transform: none; }
+}
+@container estimate-actions (max-width: 465px) {
+  .estimate-actions a:is(.estimate-phone, .estimate-button) {
+    grid-template-areas: "icon title" "hours hours";
+    justify-items: center;
+    min-height: 58px;
+    gap: 3px 6px;
+    padding: 6px 3px 8px;
+    text-align: center;
+  }
+  .estimate-actions a.estimate-phone::before { width: 1.25em; height: 1.25em; font-size: clamp(13px,4.6cqi,18px); }
+  .estimate-actions a.estimate-button::before { width: 1.12em; height: .84em; font-size: clamp(12px,4.3cqi,16px); }
+  .estimate-actions a .estimate-number { font-size: clamp(16px, 5.85cqi, 25px); }
+  .estimate-actions a .estimate-label { font-size: clamp(12px, 4.55cqi, 17px); }
+  .estimate-actions a small { font-size: clamp(10px,3.42cqi,12px); }
+  .estimate-actions .estimate-long { display: none; }
+}
+@container estimate-actions (max-width: 269px) {
+  .estimate-actions a:is(.estimate-phone,.estimate-button) {
+    grid-column: 1 / -1;
+    min-height: 55px;
+  }
+  .estimate-actions a .estimate-number { font-size: 22px; }
+  .estimate-actions a .estimate-label { font-size: 14px; }
+  .estimate-actions a small { font-size: 11px; }
+  .estimate-actions a.estimate-phone::before { font-size: 17px; }
+  .estimate-actions a.estimate-button::before { font-size: 15px; }
+}
+
+/* The price belongs to the service link, both ways of contacting us stay together. */
 .estimate-order {
-  display: flex; justify-content: space-between; align-items: center;
-  gap: 18px; flex-wrap: wrap; padding: 17px clamp(20px, 2.4vw, 34px) 19px;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  gap: 22px;
+  padding: 18px clamp(18px, 2.4vw, 34px);
 }
+.estimate-summary { display: grid; justify-items: center; align-content: center; gap: 3px; }
 .estimate-offer .estimate-price { margin: 0; color: var(--estimate-navy); font-size: 13px; line-height: 1.5; }
 .estimate-price strong { display: inline-block; margin-left: .3em; color: var(--estimate-teal); font-size: 23px; line-height: 1.2; font-variant-numeric: tabular-nums; }
-.estimate-price small { display: block; margin-top: 2px; font-size: 12px; }
-.estimate-actions { display: grid; justify-items: center; gap: 8px; }
-a.estimate-button, .seo-nav a.estimate-button {
-  display: inline-flex; justify-content: center; align-items: center; gap: .9em;
-  min-height: 46px; padding: 10px 22px; border: 0; border-radius: 5px;
-  color: #112e4a; background: #ffda55; text-decoration: none;
-  font-size: 16px; font-weight: 800; line-height: 1.5; text-align: center;
+a.estimate-guide-link { color: #00686a; font-size: 13px; font-weight: 700; line-height: 1.55; text-decoration: underline; text-underline-offset: 3px; }
+@container (min-width: 1000px) {
+  .estimate-layout { display: grid; grid-template-columns: 1.13fr 1fr; }
+  .estimate-layout .estimate-order { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 14px; padding: 20px clamp(18px, 2.3cqi, 36px); }
+  .estimate-layout .estimate-summary { display:flex; justify-content: space-between; align-items: center; gap: 10px; }
 }
-a.estimate-button::after { content: '→'; font-weight: 700; line-height: 1; }
-a.estimate-button:active { transform: translateY(1px); }
-a.estimate-guide-link { color: #00686a; font-size: 13px; font-weight: 700; text-underline-offset: 3px; }
+@container (max-width: 625px) {
+  .estimate-order { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 14px clamp(12px,4.3cqi,20px) 17px; }
+  .estimate-summary { display:flex; justify-content: space-between; align-items: center; gap: 5px; }
+  .estimate-price strong { font-size: clamp(18px,6.1cqi,22px); }
+  .estimate-offer .estimate-price, .estimate-summary .estimate-guide-link { font-size: clamp(11px,3.55cqi,13px); }
+}
+@container (max-width: 296px) {
+  .estimate-offer .estimate-summary { display: grid; grid-template-columns: 1fr; }
+}
 .estimate-close {
+  container: estimate-close / inline-size;
   display: flex; align-items: center; justify-content: space-between;
   flex-wrap: wrap; gap: 20px; margin: clamp(28px, 4vw, 64px) 0;
   padding: clamp(20px, 2.4vw, 34px);
   border-radius: 6px; border-inline-start: 5px solid #008e83; color: #fff; background: var(--estimate-navy);
 }
-.estimate-close .estimate-detail { color: #dce9ed; }
-.estimate-close .estimate-actions small { color: #e0eff0; font-size: 12px; line-height: 1.5; }
-.estimate-close .estimate-title { font-size: clamp(19px, 1.7vw, 26px); }
-.estimate-close > div:first-child { flex: 1 1 300px; }
-.estimate-shortcut { margin: 16px 0 0; }
-.estimate-shortcut .estimate-button, .estimate-header .estimate-button { min-height: 42px; padding: 8px 16px; font-size: 14px; }
-.estimate-header { flex: 0 0 auto; }
-.estimate-footer { display: grid; justify-items: center; align-content: center; gap: 8px; }
+.estimate-close > div:first-child { flex: 1 1 325px; }
+.estimate-close p.estimate-detail { color: #dce9ed; line-height: 1.7; text-wrap: balance; font-size: 14px; }
+.estimate-close .estimate-title { font-size: clamp(19px, 2.45cqi, 26px); }
+.estimate-close .estimate-actions { flex: 1 1 410px; max-width: 575px; }
+@container estimate-close (max-width: 885px) {
+  .estimate-close > div:first-child, .estimate-close .estimate-actions { flex-basis: 100%; max-width: none; text-align: center; }
+}
+.estimate-shortcut { margin: 18px 0 0; max-width: 510px; }
+.estimate-footer { display: grid; width: 100%; align-content: center; justify-items: center; gap: 10px; }
 .estimate-footer a.estimate-guide-link { color: #fff; }
 .estimate-strip { display: flow-root; background: #f1f6f6; }
 .estimate-strip .estimate-offer { margin-block: clamp(20px,3vw,38px); }
 .estimate-offer[id], .estimate-close[id] { scroll-margin-block-start: 20px; }
+.area-hero-actions { grid-template-columns: minmax(0,1fr) minmax(300px,1.55fr) minmax(0,1fr); }
+.area-hero-actions .estimate-actions a::after { content: none; }
+
+/* Compact header and article reading controls. */
+.estimate-header { flex: 0 0 clamp(305px,23vw,370px); }
+.estimate-header .estimate-actions { gap: 7px; }
+.estimate-header .estimate-actions a:is(.estimate-phone,.estimate-button) { min-height: 48px; padding-block: 4px 6px; gap: 2px 5px; }
+.estimate-header .estimate-actions a .estimate-number { font-size: clamp(17px,5.8cqi,22px); }
+.estimate-header .estimate-actions a .estimate-label { font-size: clamp(13px,4.4cqi,15px); }
+.estimate-header .estimate-actions a small { font-size: clamp(10px,3.3cqi,11px); }
 .article-follow-cta[data-estimate-slot] { background: #102f54; border-radius: 7px; box-shadow: none; }
 .article-follow-cta-copy strong > span { display: inline-block; }
-.article-follow-cta[data-estimate-slot] > .estimate-button {
-  min-height: 44px; border: 0; border-radius: 5px; background: #ffda55; box-shadow: none;
-}
 .article-follow-cta--rail .article-follow-cta-copy strong { font-size: 16px; line-height: 1.5; }
-.article-follow-cta--rail .estimate-button { width: 100%; }
-.estimate-shortcut .estimate-button, .estimate-header .estimate-button, .estimate-footer .estimate-button { width: auto; }
-.area-hero-actions a.estimate-button { color: #112e4a; background: #ffda55; border-color: #ffda55; }
-.estimate-button:focus-visible, .estimate-guide-link:focus-visible,
-.estimate-shortcut a:focus-visible { outline: 3px solid #146eae; outline-offset: 3px; }
-@media (hover: hover) and (pointer: fine) {
-  a.estimate-button:hover, .seo-nav a.estimate-button:hover, .article-follow-cta[data-estimate-slot] > .estimate-button:hover { color: #112e4a; background: #ffe37d; text-decoration: none; }
+.article-follow-cta--rail .estimate-actions { grid-template-columns: minmax(0,1fr); gap: 8px; }
+.article-follow-cta--rail .estimate-actions a .estimate-number { font-size: 24px; }
+.article-follow-cta--rail .estimate-actions a .estimate-label { font-size: 15px; }
+.article-follow-cta--rail .estimate-actions a small { font-size: 11px; }
+@media (min-width: 641px) and (max-width: 1180px) {
+  .seo-header-inner { position: relative; flex-wrap: wrap; row-gap: 8px; padding-block: 10px; }
+  .seo-header .seo-brand { min-height: 48px; }
+  .seo-header .seo-nav { flex: 0 0 100%; gap: 6px; justify-content: space-between; padding-bottom: 0; }
+  .estimate-header { position: absolute; top: 10px; right: var(--media-pad); width: clamp(305px,34vw,360px); }
 }
-@media (min-width: 641px) and (max-width: 1199px) {
-  .seo-nav { gap: clamp(5px,.8vw,11px); flex-wrap: wrap; }
-  .seo-nav .estimate-header .estimate-button { padding: 7px 10px; min-height: 36px; font-size: 12px; }
+@media (min-width:1181px) and (max-width:1320px) {
+  .seo-nav { gap: clamp(6px,.85vw,11px); }
 }
 @media (max-width: 640px) {
   .estimate-article .article-header .article-title-main,
   .estimate-article .article-header .article-title-detail { display: block; text-wrap: balance; }
   .estimate-article .article-header .article-title-divider { display: none; }
   .estimate-cover {
+    position: relative; overflow: hidden;
     grid-template-columns: minmax(0, 1fr) clamp(75px, 24vw, 117px);
     background-size: cover, auto 165%;
     background-position: center, right 52%;
   }
-  .estimate-copy { padding: 18px 0 18px 17px; }
-  .estimate-offer .estimate-title { font-size: 20px; }
-  .estimate-offer .estimate-detail, .estimate-close .estimate-detail { font-size: 13px; }
-  .estimate-photo { min-height: 108px; }
-  .estimate-order { display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; gap: 13px; padding: 14px 17px 18px; }
-  .estimate-cover { position: relative; overflow: hidden; }
-  .estimate-photo { position: absolute; right: 0; bottom: 0; width: clamp(75px, 24vw, 117px); height: 88%; }
-  .estimate-copy { grid-column: 1; position: relative; z-index: 1; }
-  .estimate-actions, a.estimate-button { width: 100%; }
-  .estimate-close { gap: 14px; padding: 18px; }
-  .estimate-close > div:first-child { flex-basis: 100%; }
-  .estimate-footer, .estimate-header { width: 100%; }
-  .estimate-footer .estimate-button, .estimate-header .estimate-button { width: 100%; min-height: 46px; }
-  .article-follow-cta--floating .article-follow-cta-copy > strong { display: block; overflow: visible; }
-  .article-follow-cta--floating[data-estimate-slot] { grid-template-columns: minmax(0,1fr) auto; }
-  .article-follow-cta--floating[data-estimate-slot] > .estimate-button { width: auto; min-height: 44px; font-size: clamp(11px,2.9vw,13px); }
+  .estimate-copy { grid-column: 1; position: relative; z-index: 1; padding: 18px 0 18px 17px; }
+  .estimate-offer .estimate-title { font-size: clamp(16px,6.25cqi,20px); }
+  .estimate-offer .estimate-provider { white-space: nowrap; font-size: clamp(10px,3.45cqi,12px); letter-spacing: .035em; }
+  .estimate-offer p.estimate-detail, .estimate-close p.estimate-detail { font-size: 13px; }
+  .estimate-offer p.estimate-detail { text-wrap: balance; }
+  .estimate-close .estimate-title { font-size: clamp(17px, 6.1cqi, 20px); }
+  .estimate-close .estimate-title > .estimate-keep { display: block; }
+  .estimate-photo { min-height: 108px; position: absolute; right: 0; bottom: 0; width: clamp(75px, 24vw, 117px); height: 88%; }
+  .estimate-close { gap: 14px; padding: 18px 14px; }
+  .estimate-header { flex: 0 0 auto; width: 100%; margin-top: 10px; }
+  .estimate-shortcut { margin-inline: auto; }
+  .area-hero-actions { grid-template-columns: 1fr; }
+  .article-follow-cta--floating[data-estimate-slot] {
+    grid-template-columns: minmax(0,1fr); min-height: 0; padding: 6px;
+    border: 1px solid #d8e2e5; background: #fff;
+  }
+  .article-follow-cta--floating .article-follow-cta-copy { position:absolute; width:1px; height:1px; overflow:hidden; clip-path: inset(50%); }
+  .article-follow-cta--floating .estimate-actions a:is(.estimate-phone,.estimate-button) { min-height: 52px; }
+  .article-follow-cta--floating .estimate-actions .estimate-phone { border-color: transparent; }
+}
+.article-body [data-estimate-slot="middle"] .estimate-summary { flex-wrap:wrap; row-gap:5px; }
+.article-body [data-estimate-slot="middle"] .estimate-price { margin:0; white-space:nowrap; font-size:13px; line-height:1.5; }
+.article-body [data-estimate-slot="middle"] .estimate-guide-link { white-space:nowrap; }
+@container (max-width:625px) {
+  .article-body [data-estimate-slot="middle"] .estimate-price,
+  .article-body [data-estimate-slot="middle"] .estimate-guide-link { font-size:clamp(11px,3.55cqi,13px); }
+  .article-body [data-estimate-slot="middle"] .estimate-price strong { margin-inline-start:.16em; }
 }
 @media print {
   [data-estimate-slot], .estimate-strip { display: none !important; }

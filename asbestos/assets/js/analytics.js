@@ -376,7 +376,7 @@
   const isContactDestination = (anchor) => {
     try {
       const url = new URL(anchor.getAttribute('href') || '', window.location.href);
-      return url.origin === ORIGIN && url.pathname === '/' && url.hash === '#contact';
+      return url.origin === ORIGIN && url.pathname === '/' && ['#contact', '#consultation'].includes(url.hash);
     } catch (_) {
       return false;
     }
@@ -415,7 +415,7 @@
     if (!anchor) return;
     const href = anchor.getAttribute('href');
     if (typeof href !== 'string') return;
-    if (href.startsWith('tel:')) send('phone_click', { cta_location: locationFor(anchor) });
+    if (href.startsWith('tel:') && (!window.location.pathname.startsWith('/asbestos/') || anchor.matches('.estimate-phone'))) send('phone_click', { cta_location: locationFor(anchor) });
     else if (isContactDestination(anchor)) send('consultation_cta_click', ctaDimensionsFor(anchor));
   }), { capture: true, passive: true });
 
