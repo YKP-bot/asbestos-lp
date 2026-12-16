@@ -49,7 +49,7 @@
       if (face.family.includes('Barlow') || /^U\+0*20-0*7E(?:,|$)/i.test(face.unicodeRange)) face.load().catch(() => {});
     }
   </script>
-  <link rel="stylesheet" href="estimate.css?v=lp-speed-20261212" data-lp-sheet />
+  <link rel="stylesheet" href="estimate.css?v=consult-20261216" data-lp-sheet />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -185,7 +185,10 @@
       <div><h2 id="inquiry-intro">ご相談・お見積もりは<span class="word-keep"><em>全て無料</em>です</span></h2><p>「いつ来てもらえる？」「調査はいくらかかる？」<br class="sp-line">お急ぎの方は、お電話でご相談ください。</p></div><a class="visit-action phone-action" href="tel:0362615585" data-cta-location="contact"><span class="action-icon handset" aria-hidden="true"></span><span class="action-words"><small>お電話でのご相談</small><strong class="phone-number">03-6261-5585</strong><small class="action-hours">平日 9:00〜18:00</small></span></a>
     </div></section>
     <section class="form-surface" aria-labelledby="form-title"><div class="visit-wrap form-layout" id="contact" tabindex="-1" aria-labelledby="form-title">
-      <div class="form-intro"><h2 id="form-title">簡単フォームお問い合わせ</h2></div>
+      <div class="form-intro">
+        <h2 id="form-title">簡単フォームお問い合わせ</h2>
+        <p class="form-advice">お名前と連絡先だけでご相談いただけます。</p>
+      </div>
       <div class="visit-form-shell"><form class="contact-form" name="asbestos-consultation" method="post" action="/" data-netlify="true" data-netlify-honeypot="bot-field" data-netlify-recaptcha="true" data-navi-message-prefill="off">
           <input type="hidden" name="form-name" value="asbestos-consultation" />
           <input type="hidden" name="lead_source" value="" />
@@ -196,10 +199,7 @@
           <p class="netlify-honeypot" aria-hidden="true">
             <label>この項目は入力しないでください<input name="bot-field" tabindex="-1" autocomplete="off" /></label>
           </p>
-          <div class="form-row">
-            <label class="contact-field">お名前 <span>必須</span><input type="text" name="name" autocomplete="name" required /></label>
-            <label class="contact-field">会社名 <span class="optional">任意</span><input type="text" name="company" autocomplete="organization" /></label>
-          </div>
+          <label class="contact-field">お名前 <span>必須</span><input type="text" name="name" autocomplete="name" required /></label>
 
           <div class="radio-group contact-methods">
             <p>ご希望の連絡方法 <span>必須</span></p>
@@ -208,36 +208,40 @@
             <label><input type="radio" name="contact_method" value="どちらでも可" />どちらでも可</label>
           </div>
 
-          <div class="form-row">
+          <div class="form-row" data-contact-primary>
             <label class="contact-field" data-contact-field="tel">電話番号 <span data-required-status>必須</span><input type="tel" name="tel" autocomplete="tel" inputmode="tel" required /></label>
             <label class="contact-field" data-contact-field="email">メールアドレス <span data-required-status>必須</span><input type="email" name="email" autocomplete="email" inputmode="email" required /></label>
           </div>
 
-          <div class="form-row">
-            <label class="contact-field">建物の所在地 <span class="optional">任意</span><input type="text" name="site_location" autocomplete="address-level2" placeholder="例：東京都千代田区" /></label>
-            <label class="contact-field">
-              建物の種類 <span class="optional">任意</span>
-              <select name="building">
-                <option value="">選択してください</option>
-                <option>戸建て住宅</option>
-                <option>マンション・アパート</option>
-                <option>オフィスビル・商業施設</option>
-                <option>店舗・テナント</option>
-                <option>病院・クリニック</option>
-                <option>工場・プラント</option>
-                <option>倉庫・物流施設</option>
-                <option>学校・公共施設</option>
-                <option>その他</option>
-                <option>不明・わからない</option>
-              </select>
-            </label>
-          </div>
-
-
-          <label class="contact-field">
-            ご相談内容
-            <textarea name="message" placeholder="ご希望の訪問日、着工予定日、調査したい箇所などを分かる範囲でご記入ください。"></textarea>
-          </label>
+          <details class="contact-extras">
+            <summary><span>ご相談内容・会社名・建物情報<small>（任意）</small></span></summary>
+            <div class="contact-extras-fields">
+              <label class="contact-field">
+                ご相談内容 <span class="optional">任意</span>
+                <textarea name="message" placeholder="ご希望の訪問日、着工予定日、調査したい箇所などを分かる範囲でご記入ください。"></textarea>
+              </label>
+              <label class="contact-field">会社名 <span class="optional">任意</span><input type="text" name="company" autocomplete="organization" /></label>
+              <div class="form-row">
+                <label class="contact-field">建物の所在地 <span class="optional">任意</span><input type="text" name="site_location" autocomplete="address-level2" placeholder="例：東京都千代田区" /></label>
+                <label class="contact-field">
+                  建物の種類 <span class="optional">任意</span>
+                  <select name="building">
+                    <option value="">選択してください</option>
+                    <option>戸建て住宅</option>
+                    <option>マンション・アパート</option>
+                    <option>オフィスビル・商業施設</option>
+                    <option>店舗・テナント</option>
+                    <option>病院・クリニック</option>
+                    <option>工場・プラント</option>
+                    <option>倉庫・物流施設</option>
+                    <option>学校・公共施設</option>
+                    <option>その他</option>
+                    <option>不明・わからない</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+          </details>
 
           <div class="privacy-box">
             <details class="lp-privacy-policy">
@@ -618,7 +622,7 @@
 
 
 
-  <script src="script.js?v=lp-speed-20261212" defer></script>
+  <script src="script.js?v=consult-20261216" defer></script>
   <script src="/lp-analytics.js?v=20261211-1" data-analytics-policy="jp-notice" data-measurement-id="G-2PMJ2J4FD7" defer fetchpriority="low"></script>
 </body>
 </html>

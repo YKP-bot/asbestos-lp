@@ -2240,6 +2240,69 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
 .visit-form-shell .contact-form :is(input:not([type=radio]):not([type=checkbox]):not([type=hidden]),select) { min-height: 44px; }
 .visit-form-shell .contact-form button[type=submit] { min-height: 52px; border-radius: 5px; background: var(--yellow); color: #183347; box-shadow: inset 0 -3px 0 #112d4a20; }
 
+/* Keep the primary contact and the consent controls visible at all times. */
+.form-intro .form-advice {
+  margin: 12px auto 0;
+  color: #35576b;
+  font-size: clamp(13px, 1vw, 15px);
+  line-height: 1.75;
+  font-weight: 500;
+  letter-spacing: .015em;
+  text-wrap: balance;
+}
+.visit-form-shell .form-row > .contact-field:only-child { grid-column: 1 / -1; }
+.visit-form-shell .contact-methods label:has(input:checked) {
+  background: #e6f7f4;
+  border-color: #008980;
+  color: #00605b;
+  box-shadow: none;
+}
+.visit-form-shell .contact-methods label:has(input:focus-visible) {
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+}
+.contact-extras {
+  min-width: 0;
+  border: 1px solid #cddde3;
+  border-radius: 7px;
+  background: #fff;
+}
+.contact-extras > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 10px 16px;
+  min-height: 48px;
+  border-radius: 6px;
+  background: #f1f7f7;
+  color: #006d68;
+  font-size: clamp(13px, 1.05vw, 16px);
+  font-weight: 700;
+  line-height: 1.6;
+  list-style: none;
+  cursor: pointer;
+}
+.contact-extras > summary::-webkit-details-marker { display: none; }
+.contact-extras > summary::after { content: "＋"; font-size: 17px; line-height: 1; }
+.contact-extras[open] > summary::after { content: "−"; }
+.contact-extras > summary small { display: inline; margin: 0; color: inherit; font-size: .92em; font-weight: 500; white-space: nowrap; }
+.contact-extras > summary:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+.contact-extras-fields { display: grid; min-width: 0; gap: 16px; padding: 18px; }
+.contact-extras-fields > .contact-field { min-width: 0; display: block; }
+@media (max-width: 640px) {
+  .visit-form-shell .contact-methods { grid-template-columns: 1fr 1fr 1.35fr; gap: 6px; }
+  .visit-form-shell .contact-methods p { margin-bottom: 2px; }
+  .visit-form-shell .contact-methods label { padding-inline: 2px; min-height: 46px; letter-spacing: normal; font-size: 13px; }
+  .contact-extras > summary { padding-inline: 13px; }
+  .contact-extras-fields { padding: 14px 13px; }
+}
+@media (max-width: 355px) {
+  .form-intro .form-advice, .visit-form-shell .contact-methods label, .contact-extras > summary { font-size: 12px; }
+  .contact-extras > summary { padding-inline: 9px; }
+  .contact-extras-fields { padding-inline: 10px; }
+}
+
 /* The headings, photographs, and reading width vary with the question being answered. */
 .concerns-layout { max-width: calc(970px + var(--desktop-spread)); display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 26px clamp(20px,3vw,50px); }
 .concerns-layout > div { display: contents; }

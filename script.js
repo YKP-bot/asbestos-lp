@@ -343,9 +343,29 @@ if (contactForm) {
     statusNode.classList.toggle("optional", optional);
   };
 
+  // Move the same controls so typed values, labels, and form names stay intact.
+  const primary = contactForm.querySelector("[data-contact-primary]");
+  const extras = contactForm.querySelector(".contact-extras");
+  const extraFields = extras?.querySelector(".contact-extras-fields");
+  const telField = telInput?.closest("[data-contact-field]");
+  const emailField = emailInput?.closest("[data-contact-field]");
+  const arrangeContactFields = (method) => {
+    if (!primary || !extraFields || !telField || !emailField) return;
+    const secondary = method === "電話" ? emailField : method === "メール" ? telField : null;
+    if (secondary && secondary.parentElement === primary) {
+      // A previously entered number or address must stay visible when switching methods.
+      const input = secondary.querySelector("input");
+      if (!input.value && document.activeElement !== input) extraFields.append(secondary);
+    }
+    if (secondary !== telField && telField.parentElement !== primary) primary.prepend(telField);
+    if (secondary !== emailField && emailField.parentElement !== primary) primary.append(emailField);
+  };
+  extras?.addEventListener("invalid", () => { extras.open = true; }, true);
+
   const syncContactRequirements = () => {
     if (!telInput || !emailInput) return;
     const method = contactMethodInputs.find((input) => input.checked)?.value || "";
+    arrangeContactFields(method);
     telInput.setCustomValidity("");
     emailInput.setCustomValidity("");
 
@@ -373,7 +393,10 @@ if (contactForm) {
   }
   // The browser resets/restores control values after dispatching these events.
   const syncRestoredContact = () => window.setTimeout(syncContactRequirements, 0);
-  contactForm.addEventListener("reset", syncRestoredContact);
+  contactForm.addEventListener("reset", () => {
+    if (extras) extras.open = false;
+    syncRestoredContact();
+  });
   window.addEventListener("pageshow", syncRestoredContact);
   syncContactRequirements();
 
