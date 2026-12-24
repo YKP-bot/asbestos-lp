@@ -72,12 +72,31 @@ function schemaType(value) {
   return Array.isArray(type) ? type : [type].filter(Boolean);
 }
 
-function websiteSchemas(value) {
+function schemaNodes(value, type) {
   if (!value || typeof value !== 'object') return [];
   return [
-    ...(schemaType(value).includes('WebSite') ? [value] : []),
-    ...Object.values(value).flatMap(websiteSchemas),
+    ...(schemaType(value).includes(type) ? [value] : []),
+    ...Object.values(value).flatMap((item) => schemaNodes(item, type)),
   ];
+}
+
+function checkHomepageIdentity(html, title, schemas, website) {
+  const header = match(html, /<header\b[^>]*>([\s\S]*?)<\/header>/i);
+  const footer = match(html, /<footer\b[^>]*>([\s\S]*?)<\/footer>/i);
+  for (const [place, content] of [['header', header], ['footer', footer]]) {
+    const logo = match(content, /<a\b[^>]*\bclass=["'](?:logo|visit-footer-logo)["'][^>]*>([\s\S]*?)<\/a>/i);
+    if (stripHtml(logo) !== SITE_NAME) errors.push(`index.html: ${place} logo must read ${SITE_NAME}`);
+  }
+  const page = schemaNodes(schemas, 'WebPage').find((node) => node.url === ORIGIN + '/');
+  const service = schemaNodes(schemas, 'Service').find((node) => node['@id'] === page?.mainEntity?.['@id']);
+  const operator = schemaNodes(schemas, 'Organization').find((node) => node['@id'] === website?.publisher?.['@id']);
+  if (!title.includes(SITE_NAME) || page?.name !== title || page?.isPartOf?.['@id'] !== website?.['@id']) {
+    errors.push('index.html: check homepage title and WebPage.isPartOf');
+  }
+  if (!operator?.['@id'] || operator.name !== SITE_NAME || operator.legalName !== '株式会社SAKURAI'
+    || service?.provider?.['@id'] !== operator['@id'] || service?.brand?.name !== SITE_NAME) {
+    errors.push('index.html: check site publisher, service brand and legal operator');
+  }
 }
 
 function classification(route) {
@@ -136,8 +155,9 @@ for (const file of htmlFiles) {
   const schemas = parseJsonLd(html);
   const invalidSchemaCount = [...html.matchAll(/<script\s+type=["']application\/ld\+json["'][^>]*>/gi)].length - schemas.length;
   if (invalidSchemaCount) errors.push(`${local}: invalid JSON-LD (${invalidSchemaCount})`);
-  const websites = schemas.flatMap(websiteSchemas);
+  const websites = schemaNodes(schemas, 'WebSite');
   if (route === '/' && websites.length !== 1) errors.push(`${local}: homepage must define exactly one WebSite`);
+  if (route === '/') checkHomepageIdentity(html, title, schemas, websites[0]);
   for (const website of websites) {
     if (website.name !== SITE_NAME || website.url !== `${ORIGIN}/` || website['@id'] !== `${ORIGIN}/#website`) {
       errors.push(`${local}: WebSite must use the shared root URL and site name`);

@@ -3182,3 +3182,45 @@ html:has(.visit-page) { overflow-x: clip; scroll-padding-top: calc(var(--visit-h
 @media (max-width:390px) {
   :root { --visit-header-start: 83px; }
 }
+
+/* Keep the service name distinct from the company contact details. */
+.site-header .logo .site-name {
+  font-size: clamp(18px, calc(22 * var(--pc, 1px)), 28px);
+  line-height: 1.32;
+  font-weight: 800;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+.site-header .logo-mark { flex: none; }
+.visit-footer .visit-footer-logo { gap: 13px; }
+.visit-footer .visit-footer-logo img { width: 32px; }
+.visit-footer .visit-footer-logo strong {
+  font-size: clamp(22px, 2.05vw, 30px);
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+.visit-footer .visit-footer-company {
+  flex-direction: row;
+  gap: 4px 16px;
+  margin-top: 16px;
+}
+.visit-footer-company > span { font-size: 14px; font-weight: 700; }
+.visit-footer-company > a { white-space: nowrap; }
+.visit-footer-company > address { flex-basis: 100%; }
+@media (max-width: 640px) {
+  .site-header .logo { gap: 9px; }
+  .site-header .logo .site-name { font-size: clamp(14px, calc((100vw - 196px) / 9.4), 21px); }
+  .visit-footer .visit-footer-logo { gap: 11px; }
+  .visit-footer .visit-footer-logo img { width: 27px; }
+  .visit-footer .visit-footer-logo strong { font-size: clamp(21px, 6.2vw, 25px); }
+  .visit-footer .visit-footer-company { gap: 5px 14px; }
+}
+@media (max-width: 360px) {
+  .site-header .logo { gap: 7px; }
+  .site-header .logo .logo-mark { width: 34px; height: 34px; border-radius: 9px; }
+  .site-header .logo .site-name { font-size: clamp(14px, calc((100vw - 182px) / 9.4), 18px); }
+  .visit-footer .visit-footer-company { column-gap: 10px; }
+  .visit-footer-company > span { font-size: 13px; }
+}
+/* Keep the service name and the reason count intact on narrow screens. */
+#reason-title > span { display: inline-block; white-space: nowrap; }
