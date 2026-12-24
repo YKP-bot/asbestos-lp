@@ -1,0 +1,86 @@
+/* Keep the subject and the supporting phrase on separate lines, as in the subsidy guide. */
+.article-page .article-header .article-title-main,
+.article-page .article-header .article-title-detail {
+  display:block;
+  text-wrap:balance;
+  letter-spacing:normal;
+  line-height:1.42;
+}
+.article-page .article-header .article-title-divider {display:none;}
+.article-page .article-header .article-title-detail {margin-top:4px;color:#154a6e;font-size:.84em;}
+.article-page .article-lead .price-unit { white-space:nowrap; }
+@media (max-width:560px) {
+  .article-page .article-header h1 {font-size:clamp(17px,5.26vw,26px); line-height:1.45;}
+  .area-prefecture-hero h1 {font-size:min(31px,6.83vw);letter-spacing:normal;}
+  .municipality-hero h1 {font-size:min(28px,7.85vw);letter-spacing:normal;}
+}
+.article-body h2[id] {scroll-margin-top:110px;}
+.article-detail .article-lead a.article-jump {
+  display: block;
+  margin-top:.75em;
+  width: fit-content;
+  color:#006d65;
+  text-decoration:underline;
+  text-underline-offset:.27em;
+  font-size:.96em;
+  font-weight:700;
+  line-height:1.75;
+}
+.article-jump span {white-space:nowrap;}
+.survey-rows {
+  border-block: 1px solid #c7d8e3;
+}
+.survey-rows .survey-row {
+  display:grid;
+  grid-template-columns: minmax(9.4em,1fr) minmax(0,2.3fr);
+  gap: .35em 1.65em;
+  padding: 1.16em .3em;
+  font-size:clamp(14px,1.04vw,18px);
+  align-items:start;
+}
+.survey-row + .survey-row { border-top:1px solid #d6e3ea; }
+.survey-row h3,.survey-row p {margin:0; letter-spacing:normal; line-height:1.8;}
+.survey-row h3 {grid-row: span 2; color:#103859; font-size:1.1em; font-weight:800}
+.survey-row p {color:#39536a;font-size:1em;}
+.survey-row a { color:#006d65; font-weight:700; line-height:1.65; width:fit-content; text-decoration:underline; text-underline-offset:.2em; }
+.survey-row a span { white-space:nowrap; }
+@media (max-width: 940px) {
+  .survey-rows .survey-row { grid-template-columns: minmax(0,1fr);gap:.45em;padding:1em .1em; }
+  .survey-row h3 {grid-row:auto;}
+  .survey-row a {padding-block:4px;}
+}
+#analysis-fee {
+  scroll-margin-top:110px;
+  margin:clamp(20px,2.1vw,36px) 0;
+  border-top:4px solid #007e76;
+  background:#f2f8f8;
+  padding:clamp(18px,2.05vw,34px);
+  font-size:clamp(14px,1.04vw,18px);
+  color:#123653;
+  letter-spacing:normal;
+}
+#analysis-fee h2 {border:none; background:none; padding:0; margin:0 0 .5em;font-weight:800;font-size:clamp(18px,1.65vw,28px);line-height:1.5; color:#123653;}
+#analysis-fee p { line-height:1.8; font-size:1em; margin:0; color:#324c62;}
+.analysis-fee-controls:not([hidden]) {display:grid;grid-template-columns:1.2fr 1fr;gap:1.25em;margin:1.2em 0 0;}
+.analysis-fee-controls[hidden] {display:none;}
+.analysis-fee-controls label {font-size:1em;font-weight:700;line-height:1.6;min-width:0;display:grid;gap:.35em}
+#analysis-fee input,#analysis-fee select {border:1px solid #8ba9b8; border-radius:5px; background:#fff; padding:0 .75em; font:inherit; font-size:max(1em,16px); width:100%; min-width:0; min-height:46px; line-height:1.4; color:#103859; box-sizing:border-box;}
+#analysis-fee input:focus-visible,#analysis-fee select:focus-visible {outline:3px solid #00887d;outline-offset:2px;}
+#analysis-fee input[aria-invalid="true"] { border-color:#a0341c; }
+#analysis-fee .fee-count {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.55em;}
+.fee-result {display:flex;flex-wrap:wrap; align-items:center;justify-content:space-between; margin:1.25em 0 .7em; gap:.5em 1em; background:#fff; border:1px solid #c3dbdc; padding:1em;}
+.fee-result b {line-height:1.55;font-size:1em;color:#21425c;}
+.fee-result output {font-size:clamp(19px,1.7vw,28px);font-weight:800; line-height:1.4; color:#006d65;font-variant-numeric:tabular-nums; overflow-wrap:anywhere;}
+.fee-result output.fee-error {font-size:1em;color:#993519}
+#analysis-fee p.fee-note {font-size:max(.9em,13px)}
+@media (max-width: 560px) {
+  #analysis-fee {scroll-margin-top:85px; padding:16px; }
+  .analysis-fee-controls:not([hidden]) { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; }
+  #analysis-fee input,#analysis-fee select {padding-inline:.5em;}
+  #analysis-fee .fee-count {gap:5px;}
+  .fee-result {display:grid; grid-template-columns: minmax(0,1fr); gap:4px; padding:12px;}
+  .fee-result output {font-size:clamp(17px,4.7vw,24px); }
+}
+@media (max-width:360px) {
+  .analysis-fee-controls:not([hidden]) {grid-template-columns:minmax(0,1fr);}
+}
